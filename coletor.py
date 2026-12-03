@@ -3,7 +3,8 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-import re, time
+import re, time, unicodedata
+from difflib import SequenceMatcher
 from urllib.error import HTTPError
 
 SOURCES = [
@@ -95,8 +96,30 @@ def gdelt():
             rows.append(("N5",a.get("domain","GDELT"),a["title"],clean_url(a["url"]),d,"indexed"))
         return rows,{"source":"GDELT health","status":"ok","count":len(rows)}
     except Exception as e: return [],{"source":"GDELT health","status":"error","error":str(e)}
+def norm(t):
+    return " ".join(re.findall(r"\w+",unicodedata.normalize("NFKD",t.casefold()).encode("ascii","ignore").decode()))
+def classify(row):
+    if row["module"]=="E": return "E"
+    t=norm(row["title"])
+    if re.search(r"\b(hospital|hospitais|healthcare|health|saude|medicina|medicare|nhs|anvisa|sus|vaccine|vacina|patient|paciente)\b",t): return "N5"
+    if re.search(r"\b(ceo|merger|acquisition|aquisicao|fusao|empresa|empresas|earnings|lucro|ipo)\b",t): return "N3"
+    return row["module"]
+def cluster(rows):
+    groups=[]
+    for row in rows:
+        row["module"]=classify(row)
+        t=norm(row["title"])
+        match=next((g for g in groups if t and (t==g["_norm"] or (len(t)>45 and SequenceMatcher(None,t,g["_norm"]).ratio()>=.91))),None)
+        if match:
+            match["related"].append({k:row[k] for k in ("source","title","url","date","date_kind")})
+        else:
+            groups.append(dict(row,_norm=t,related=[]))
+    for g in groups:
+        g.pop("_norm")
+        g["evidence"]="candidate_only"
+    return groups
 def main():
-    now=datetime.now(timezone.utc); local=now.astimezone(timezone(timedelta(hours=-3))); cutoff=now-timedelta(days=3 if local.weekday()==0 else 1)
+    now=datetime.now(timezone.utc); local=now.astimezone(timezone(timedelta(hours=-3))); cutoff=now-timedelta(days=3 if local.weekday()==0 else 1); editorial_cutoff=now-timedelta(days=3)
     db=sqlite3.connect("news.sqlite")
     db.execute("CREATE TABLE IF NOT EXISTS news(module TEXT,source TEXT,title TEXT,url TEXT PRIMARY KEY,date TEXT,date_kind TEXT)")
     with ThreadPoolExecutor(max_workers=6) as pool: results=list(pool.map(rss,SOURCES))
@@ -107,9 +130,9 @@ def main():
         db.executemany("INSERT OR IGNORE INTO news VALUES(?,?,?,?,?,?)",rows)
     db.execute("DELETE FROM news WHERE date < ?",((now-timedelta(days=30)).isoformat(),))
     db.commit(); db.row_factory=sqlite3.Row
-    candidates=[dict(r) for r in db.execute("SELECT * FROM news WHERE date >= ? AND date <= ? ORDER BY date DESC",(cutoff.isoformat(),now.isoformat()))]
+    candidates=[dict(r) for r in db.execute("SELECT * FROM news WHERE date >= ? AND date <= ? ORDER BY date DESC",(editorial_cutoff.isoformat(),now.isoformat())) if r["module"]=="E" or r["date"]>=cutoff.isoformat()]; raw_count=len(candidates); candidates=cluster(candidates)
     db.close()
-    Path("latest.json").write_text(json.dumps({"cutoff":now.isoformat(),"start":cutoff.isoformat(),"audit":audit,"candidates":candidates,"warning":"Candidates only; indexed dates are not publication dates. N7 official numeric indicators pending. E editorial candidates require verification. Source URLs are provisional until audited."},ensure_ascii=False,indent=2),encoding="utf-8")
+    Path("latest.json").write_text(json.dumps({"cutoff":now.isoformat(),"start":cutoff.isoformat(),"audit":audit,"raw_count":raw_count,"cluster_count":len(candidates),"candidates":candidates,"warning":"Candidates only; indexed dates are not publication dates. N7 official numeric indicators pending. E editorial candidates require verification. Source URLs are provisional until audited."},ensure_ascii=False,indent=2),encoding="utf-8")
     print(json.dumps(audit,ensure_ascii=False))
     if not any(a["status"]=="ok" for a in audit): raise SystemExit(1)
 if __name__=="__main__": main()
