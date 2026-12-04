@@ -3,7 +3,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-import re, time, unicodedata
+import re, time, unicodedata, html
 from difflib import SequenceMatcher
 from urllib.error import HTTPError
 
@@ -35,7 +35,14 @@ SOURCES = [
 
 ("N4","Agencia SP","https://www.agenciasp.sp.gov.br/feed/"),
 ("N5","STAT","https://www.statnews.com/feed/"),
-("N5","BMJ","https://www.bmj.com/rss/recent.xml"),
+("N5","BMJ","https://www.bmj.com/rss/current.xml"),
+("N5","Ministerio da Saude","https://www.gov.br/saude/pt-br/assuntos/noticias/RSS"),
+("N1","Camara","https://www.camara.leg.br/noticias/rss/"),
+("N1","Poder360","https://www.poder360.com.br/feed/"),
+("N4","CNN Brasil SP","https://www.cnnbrasil.com.br/tudo-sobre/sao-paulo/feed/"),
+("N5","Anvisa","https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/RSS"),
+("E","Estadao editoriais","https://www.estadao.com.br/opiniao/rss/"),
+("E","Folha opiniao","https://feeds.folha.uol.com.br/opiniao/rss091.xml"),
 ("N5","Fierce Healthcare","https://www.fiercehealthcare.com/rss/xml"),
 ("N5","Healthcare IT News","https://www.healthcareitnews.com/home/feed"),
 ("N5","Fiocruz","https://portal.fiocruz.br/rss.xml"),
@@ -73,7 +80,11 @@ def rss(source):
     module,name,url=source
     rows=[]
     try:
-        root=ET.fromstring(get(url))
+        raw=get(url)
+        try: root=ET.fromstring(raw)
+        except ET.ParseError:
+            raw=re.sub(rb"&([A-Za-z][A-Za-z0-9]+);",lambda m: m.group(0) if m.group(1) in (b"amp",b"lt",b"gt",b"quot",b"apos") else html.unescape(m.group(0).decode()).encode("utf-8") if html.unescape(m.group(0).decode())!=m.group(0).decode() else b"&amp;"+m.group(1)+b";",raw)
+            root=ET.fromstring(raw)
         for item in root.findall(".//{*}item")+root.findall(".//{*}entry"):
             def val(*keys):
                 for k in keys:
@@ -107,9 +118,10 @@ def classify(row):
 def cluster(rows):
     groups=[]
     for row in rows:
+        row["url"]=clean_url(row["url"])
         row["module"]=classify(row)
         t=norm(row["title"])
-        match=next((g for g in groups if t and (t==g["_norm"] or (len(t)>45 and SequenceMatcher(None,t,g["_norm"]).ratio()>=.91))),None)
+        match=next((g for g in groups if t and (row["url"]==g["url"] or t==g["_norm"] or (len(t)>45 and SequenceMatcher(None,t,g["_norm"]).ratio()>=.91))),None)
         if match:
             match["related"].append({k:row[k] for k in ("source","title","url","date","date_kind")})
         else:
