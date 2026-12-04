@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-04T02:40:21.378289+00:00",
-  "start": "2026-12-03T02:40:21.378289+00:00",
+  "cutoff": "2026-12-04T05:29:36.161513+00:00",
+  "start": "2026-12-03T05:29:36.161513+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -169,8 +169,8 @@
     },
     {
       "source": "Federal Reserve",
-      "status": "ok",
-      "count": 20
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "IBGE",
@@ -194,13 +194,561 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 641,
-  "cluster_count": 615,
+  "raw_count": 681,
+  "cluster_count": 655,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "date": "2026-12-04T05:24:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "date": "2026-12-04T05:24:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+      "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-04T05:22:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Cathay Pacific Airways launches direct flights between Hong Kong and Harbin",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
+      "date": "2026-12-04T05:18:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+      "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+      "date": "2026-12-04T05:00:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+      "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+      "date": "2026-12-04T05:00:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "The UK’s divided working class: the legacy of transatlantic slavery? – podcast",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
+      "date": "2026-12-04T05:00:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+      "date": "2026-12-04T05:00:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "What Philippine coffee tax outrage reveals about industry’s brewing woes",
+      "url": "https://www.scmp.com/week-asia/people/article/3376747/what-philippine-coffee-tax-outrage-reveals-about-industrys-brewing-woes",
+      "date": "2026-12-04T05:00:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+      "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-04T04:54:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+      "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+      "date": "2026-12-04T04:49:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+      "date": "2026-12-04T04:38:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Man shot dead at suburban Sydney pub",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+      "date": "2026-12-04T04:36:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+      "date": "2026-12-04T04:36:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+      "date": "2026-12-04T04:33:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "After 134 years, France returns remains of people kept like animals in Paris ‘human zoo’",
+      "url": "https://www.scmp.com/news/world/americas/article/3376812/after-134-years-france-returns-remains-people-kept-animals-paris-human-zoo",
+      "date": "2026-12-04T04:33:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "pymnts.com",
+      "title": "PYMNTS | Resolvd Raises $7M for AI Agents Targeting Hospital Expenses",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/resolvd-raises-7-million-for-ai-agents-that-police-hospital-supply-chain-costs/",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tienphong.vn",
+      "title": "Nam sinh 10 tuổi mắc não mô cầu , hơn 300 người tiếp xúc",
+      "url": "https://tienphong.vn/nam-sinh-10-tuoi-mac-nao-mo-cau-hon-300-nguoi-tiep-xuc-post1900010.tpo",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "jx.ifeng.com",
+      "title": "江西医疗卫生领域集中整治成效显著 二级以上公立医院平均住院总费用下降16 % ",
+      "url": "https://jx.ifeng.com/c/8yYebYLS8hV",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "hea.china.com",
+      "title": "新瑞鹏联合勃林格启动  老伙伴关爱计划 ， 为中老年宠物构建健康管理闭环 _ 中华网",
+      "url": "https://hea.china.com/articles/20261204/202612041990517.html",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "freemalaysiatoday.com",
+      "title": "England hospitals report sharp rise in flu patients",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/england-s-hospitals-report-sharp-rise-in-flu-patients",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ettoday.net",
+      "title": "連喝10餘日排毒反高血鉀急洗腎 營養師籲避精力湯 、 菜湯與楊桃",
+      "url": "https://www.ettoday.net/news/20261204/3283269.htm",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Tưởng cảm cúm , đến ngày thứ 5 tim gần như ngừng bơm máu",
+      "url": "https://baomoi.com/tuong-cam-cum-den-ngay-thu-5-tim-gan-nhu-ngung-bom-mau-c56669413.epi",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Ümraniyede bariyerlere çarpan otomobilde sıkışan sürücü kurtarıldı , 1 kişi yaralandı",
+      "url": "https://www.haberler.com/3-sayfa/umraniye-de-bariyerlere-carpan-otomobilde-sikisan-20489486-haberi/",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "travel.ettoday.net",
+      "title": "宮城縣 「 圓通院 」 秋季限定夜楓點燈 必朝聖祭祀伊達光宗靈廟 | ETtoday旅遊雲",
+      "url": "https://travel.ettoday.net/article/3282224.htm",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tienphong.vn",
+      "title": "Không tiêm vắc xin vì thấy chó vẫn khỏe , bé gái 5 tuổi tử vong vì bệnh dại",
+      "url": "https://tienphong.vn/khong-tiem-vac-xin-vi-thay-cho-van-khoe-be-gai-5-tuoi-tu-vong-vi-benh-dai-post1899967.tpo",
+      "date": "2026-12-04T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+      "date": "2026-12-04T04:22:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chinese flier removed from first class, Hong Kong astronaut returns: SCMP’s 7 highlights",
+      "url": "https://www.scmp.com/news/world/article/3376705/chinese-flier-removed-first-class-hong-kong-astronaut-returns-scmps-7-highlights",
+      "date": "2026-12-04T04:20:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "AI enables mass surveillance and profiling of the public, study warns",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+      "date": "2026-12-04T04:20:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "How soaring insurance costs threaten China’s new-energy truck revolution",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376746/how-soaring-insurance-costs-threaten-chinas-new-energy-truck-revolution",
+      "date": "2026-12-04T04:19:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Ex-husband, 2 former in-laws found guilty of murdering Abby Choi",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+      "date": "2026-12-04T04:04:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
+      "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+      "date": "2026-12-04T04:00:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+      "date": "2026-12-04T04:00:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fatal gold mine flood exposes why Indonesia’s crackdown is failing",
+      "url": "https://www.scmp.com/week-asia/politics/article/3376763/fatal-gold-mine-flood-exposes-why-indonesias-crackdown-failing",
+      "date": "2026-12-04T04:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Could a Chinese team’s engineered probiotic help treat severe fatty liver disease?",
+      "url": "https://www.scmp.com/news/china/science/article/3376757/could-chinese-teams-engineered-probiotic-help-treat-severe-fatty-liver-disease",
+      "date": "2026-12-04T04:00:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+      "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+      "date": "2026-12-04T03:50:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Venezuela opposition figure González Urrutia returns home from exile",
+      "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "date": "2026-12-04T03:49:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong’s 5-year plan shows autonomy under constitution, justice chief says",
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3376800/hong-kongs-5-year-plan-shows-autonomy-under-constitution-justice-chief-says",
+      "date": "2026-12-04T03:44:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chinese mum, 75, walks 4km on a crutch to visit hospitalised son, moving millions of netizens",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376799/chinese-mum-75-walks-4km-crutch-visit-hospitalised-son-moving-millions-netizens",
+      "date": "2026-12-04T03:40:21+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+      "date": "2026-12-04T03:39:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Guatemala unveils discovery of rare intact Maya royal tombs",
+      "url": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-04T03:32:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.people.cn",
+      "title": "China donates medicines , medical equipment to Lesotho hospitals",
+      "url": "http://en.people.cn/n3/2026/1204/c90000-20526093.html",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.people.cn",
+      "title": "China , Tanzania deepen cooperation on child healthcare - People Daily Online",
+      "url": "http://en.people.cn/n3/2026/1204/c90000-20526131.html",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "aol.com",
+      "title": "Providence Boomers Are Moving To This Charming New England City Known As The  Insurance Capital Of The World  ",
+      "url": "https://www.aol.com/articles/providence-boomers-moving-charming-england-002500000.html",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "hznews.hangzhou.com.cn",
+      "title": "锚定均衡可及 筑就优质高地 杭州市一向东布新局 领航市域医疗高质量发展",
+      "url": "https://hznews.hangzhou.com.cn/kejiao/content/2026-12/04/content_9380894.htm",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "corriereadriatico.it",
+      "title": "Sanità picena in buona salute , alte valutazioni ai due ospedali nel dossier Agenas",
+      "url": "https://www.corriereadriatico.it:443/ascoli_piceno/agenas_sanita_picena_buona_salute_alte_valutazioni_ospedali-9929660.html",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "chinatimes.com",
+      "title": " 《 電週邊 》 華碩攜手北榮導入臨床AI Agent 代理人分擔醫護工作 - 產業",
+      "url": "https://www.chinatimes.com/realtimenews/20261204001999-260410",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ilgiorno.it",
+      "title": "Diagnosi e cura da premio :  Humanitas Mater Domini scala la classifica degli ospedali eccellenti",
+      "url": "https://www.ilgiorno.it/varese/cronaca/humanitas-mater-domini-classifica-ospedali-likyrkrk",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "corriereadriatico.it",
+      "title": "Protesta del sindacato degli anestesisti « Salesi , il nuovo bando è discriminatorio . Va cambiato o finisce in tribunale » ",
+      "url": "https://www.corriereadriatico.it/ancona/salesi_nuovo_bando_discriminatorio_se_non_puoi_lavorare_la_notte_resti_fuori-9929769.html",
+      "date": "2026-12-04T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "corriereadriatico.it",
+          "title": "Protesta del sindacato degli anestesisti « Salesi , il nuovo bando è discriminatorio . Va cambiato o finisce in tribunale » ",
+          "url": "https://www.corriereadriatico.it:443/ancona/salesi_nuovo_bando_discriminatorio_se_non_puoi_lavorare_la_notte_resti_fuori-9929769.html",
+          "date": "2026-12-04T03:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
+      "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
+      "date": "2026-12-04T03:27:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
+      "date": "2026-12-04T03:19:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "A US$16 bag of fried dough twists offers a rare glimpse into Kim Jong-un’s marriage",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376796/us16-bag-fried-dough-twists-offers-rare-glimpse-kim-jong-uns-marriage",
+      "date": "2026-12-04T03:18:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Forces in Haiti breach gang stronghold with boats, choppers and a robot dog",
+      "url": "https://www.scmp.com/news/world/americas/article/3376795/forces-secure-key-base-and-power-facility-gangs-near-haitis-capital",
+      "date": "2026-12-04T03:10:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+      "date": "2026-12-04T03:07:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "BBC Brasil",
@@ -208,6 +756,116 @@
       "url": "https://www.bbc.com/portuguese/watch/cmg46eeqz7zxo",
       "date": "2026-12-04T02:34:03+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "wtaq.com",
+      "title": "UW - Green Bay lands $8M grant to boost rural healthcare staffing in Northeast Wisconsin",
+      "url": "https://wtaq.com/2026/12/03/uw-green-bay-lands-8m-grant-to-boost-rural-healthcare-staffing-in-northeast-wisconsin/",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "wkyc.com",
+      "title": "University Hospitals opens first specialty care location in Rocky River",
+      "url": "https://www.wkyc.com/article/news/local/cuyahoga-county/university-hospitals-rocky-river-health-center-first-specialty-care-location-cuyahoga-county/95-8861177a-ae5d-45a5-a124-4f955848e438",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dantri.com.vn",
+      "title": "Sở Y tế TPHCM thông tin về bệnh viện gần 5 năm thiếu máy MRI",
+      "url": "https://dantri.com.vn/suc-khoe/so-y-te-tphcm-thong-tin-ve-benh-vien-gan-5-nam-thieu-may-mri-20261204075540358.htm",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dudleynews.co.uk",
+      "title": "Dudley Community Awards 2026 winners revealed at ceremony",
+      "url": "https://www.dudleynews.co.uk/news/26770842.dudley-community-awards-2026-winners-revealed-ceremony/",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baijiahao.baidu.com",
+      "title": "30 . 17亿条数据 ， 1 . 6亿次AI诊断 ！ 台州 ： 迈向数智医疗时代",
+      "url": "https://baijiahao.baidu.com/s?id=1883605877057289924",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tinnhanhchungkhoan.vn",
+      "title": "trợ giúp cộng đồng | Tin nhanh chứng khoán",
+      "url": "https://www.tinnhanhchungkhoan.vn/dia-phuong-tang-toc-tro-giup-cong-dong-post402583.html",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dantri.com.vn",
+      "title": "Bệnh viện Ung bướu TPHCM dự kiến mở thêm hai cơ sở , quy mô 1 . 000 giường",
+      "url": "https://dantri.com.vn/suc-khoe/benh-vien-ung-buou-tphcm-du-kien-mo-them-hai-co-so-quy-mo-1000-giuong-20261203151924351.htm",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "edaily.co.kr",
+      "title": "윌스기념병원 , 지역사회 병 · 의원 초청 간담회 개최",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02564966645675240&mediaCodeNo=257",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.people.com.cn",
+      "title": "  最美医生  讲述医疗卫生新变化 -- 健康 · 生活 -- 人民网",
+      "url": "http://health.people.com.cn/n1/2026/1204/c14739-40845479.html",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "deccanchronicle.com",
+      "title": "Tamil Nadu CM C Joseph Vijay Meets Vaiko at Hospital",
+      "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/cm-c-joseph-vijay-meets-vaiko-at-hospital-2010657",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "setn.com",
+      "title": "父母失智子女也會得 ？ 醫曝遺傳機率 「 做1事 」 降3成風險 | 健康 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1949363",
+      "date": "2026-12-04T02:30:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -237,6 +895,16 @@
       "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
       "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
       "date": "2026-12-04T02:21:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+      "date": "2026-12-04T02:14:15+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -342,6 +1010,94 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "citizensvoice.com",
+      "title": "Employee of closed Sharon hospital sues parent firm Tenor and its NEPA hospitals for wages , benefits",
+      "url": "https://www.citizensvoice.com/2026/12/03/employee-of-closed-sharon-hospital-sues-parent-firm-tenor-and-its-nepa-hospitals-for-wages-benefits/",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "thetimes-tribune.com",
+          "title": "Employee of closed Sharon hospital sues parent firm Tenor and its NEPA hospitals for wages , benefits",
+          "url": "https://www.thetimes-tribune.com/2026/12/03/employee-of-closed-sharon-hospital-sues-parent-firm-tenor-and-its-nepa-hospitals-for-wages-benefits/",
+          "date": "2026-12-03T21:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "wivk.com",
+      "title": "Parkwest Medical Center Expanding Emergency and Trauma Services to Meet East Tennessee Growth",
+      "url": "https://www.wivk.com/2026/12/03/parkwest-medical-center-expanding-emergency-and-trauma-services-to-meet-east-tennessee-growth/",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "gdnonline.com",
+      "title": "Bahrain News : Expanded Kuwait Health Centre opened",
+      "url": "https://www.gdnonline.com:443/Details/1414822",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "chicago.suntimes.com",
+      "title": "HIV cases reach 40 - year low in Chicago , but racial , economic disparities persist",
+      "url": "https://chicago.suntimes.com/health/2026/12/03/chicago-hiv-sti-cases-drop-2025",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thereporter.com",
+      "title": "Experts expound on the state of Solano County higher education",
+      "url": "https://www.thereporter.com/2026/12/03/experts-expound-on-the-state-of-solano-county-higher-education/",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "home.nzcity.co.nz",
+      "title": "  Nobody sees the whole child : disjointed services lead to record asthma hospitalisations - 04 - Dec - 2026",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459247",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baijiahao.baidu.com",
+      "title": "以AI赋能就医提质 台州数智医疗平台建设跑出加速度",
+      "url": "https://baijiahao.baidu.com/s?id=1883604750764795222",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thanhnien.vn",
+      "title": "Run For The Heart 2026 : Vinasoy lan tỏa dưỡng chất lành vì trái tim trẻ thơ",
+      "url": "https://thanhnien.vn/run-for-the-heart-2026-vinasoy-lan-toa-duong-chat-lanh-vi-trai-tim-tre-tho-185261203113142111.htm",
+      "date": "2026-12-04T01:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Trump issues 63 pardons and commutations, White House says",
@@ -442,12 +1198,32 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
+      "date": "2026-12-04T00:42:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Clashes in Beirut as Hezbollah protests enter third day",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
       "date": "2026-12-04T00:35:06+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "udn.com",
+      "title": "新光醫院攜手日本中部國際醫療中心 深化智慧醫療及人才培訓 | 產業綜合 | 產經",
+      "url": "https://udn.com/news/story/7241/9919377",
+      "date": "2026-12-04T00:30:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -1221,16 +1997,6 @@
     },
     {
       "module": "N5",
-      "source": "thetimes-tribune.com",
-      "title": "Employee of closed Sharon hospital sues parent firm Tenor and its NEPA hospitals for wages , benefits",
-      "url": "https://www.thetimes-tribune.com/2026/12/03/employee-of-closed-sharon-hospital-sues-parent-firm-tenor-and-its-nepa-hospitals-for-wages-benefits/",
-      "date": "2026-12-03T21:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
       "source": "newsradiowkcy.iheart.com",
       "title": "Many Americans Skip Healthcare Due To Cost Concerns | NewsRadio WKCY",
       "url": "https://newsradiowkcy.iheart.com/content/2026-12-03-many-americans-skip-healthcare-due-to-cost-concerns/",
@@ -1541,6 +2307,24 @@
       "date": "2026-12-03T21:09:00+00:00",
       "date_kind": "published",
       "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
+      "date": "2026-12-03T21:00:00+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "BBC Science",
+          "title": "BBC Inside Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p",
+          "date": "2026-12-03T17:00:00+00:00",
+          "date_kind": "published"
+        }
+      ],
       "evidence": "candidate_only"
     },
     {
@@ -2709,16 +3493,6 @@
       "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
       "date": "2026-12-03T17:02:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p",
-      "date": "2026-12-03T17:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6137,380 +6911,6 @@
       "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
       "url": "https://www.theguardian.com/australia-news/2026/dec/03/grace-tame-says-resignations-of-ex-murdoch-media-executive-a-vindication-after-looking-to-be-raped-comments-ntwnfb",
       "date": "2026-12-03T05:37:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Former district councillor Chu Kong-wai fined for promoting MPF retirement plans",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376675/former-district-councillor-chu-kong-wai-fined-promoting-mpf-retirement-plans",
-      "date": "2026-12-03T05:22:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T05:11:47+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "BBC World",
-          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
-          "date": "2026-12-03T05:11:47+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Trump wants the ICC to change Rome Statute rules: Why that’s controversial",
-      "url": "https://www.aljazeera.com/news/2026/12/3/trump-wants-the-icc-to-change-rome-statute-rules-why-thats-controversial?traffic_source=rss",
-      "date": "2026-12-03T05:06:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
-      "url": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-03T05:03:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "AI boom in Europe could create as much annual pollution as Belgium",
-      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-      "date": "2026-12-03T05:00:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "date": "2026-12-03T05:00:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
-      "url": "https://www.theguardian.com/world/2026/dec/03/czech-christmas-carp-tradition-risk-politicians-consider-banning-sale-of-live-fish-to-public",
-      "date": "2026-12-03T05:00:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China’s corruption watchdog investigates former party chief of Hunan and Hainan",
-      "url": "https://www.scmp.com/news/china/politics/article/3376663/chinas-corruption-watchdog-investigates-former-party-chief-hunan-and-hainan",
-      "date": "2026-12-03T05:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
-      "url": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
-      "date": "2026-12-03T05:00:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
-      "date": "2026-12-03T04:58:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "How a Pakistani love song brought Indians and Pakistanis together",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/how-a-pakistani-love-song-brought-indians-and-pakistanis-together?traffic_source=rss",
-      "date": "2026-12-03T04:58:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Pochettino makes worst Man Utd start in 105 years",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/pochettino-makes-worst-man-utd-start-in-105-years?traffic_source=rss",
-      "date": "2026-12-03T04:58:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Al Jazeera",
-      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss",
-      "date": "2026-12-03T04:54:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Chi McBride, actor in Pushing Daisies, House and Hawaii Five-O, dies aged 65",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o",
-      "date": "2026-12-03T04:50:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-      "url": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
-      "date": "2026-12-03T04:48:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "‘Betrayal of trust’: paper leak scandal rocks Malaysia’s SPM exam",
-      "url": "https://www.scmp.com/week-asia/people/article/3376670/betrayal-trust-paper-leak-scandal-rocks-malaysias-spm-exam",
-      "date": "2026-12-03T04:42:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong hawker officers who abused leave may be suspended, with new rules on the cards",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376667/hong-kong-hawker-officers-who-abused-leave-may-be-suspended-new-rules-cards",
-      "date": "2026-12-03T04:25:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Philippines’ Sara Duterte tipped to deliver ‘drag-me-to-hell’ speech at impeachment trial",
-      "url": "https://www.scmp.com/week-asia/people/article/3376664/philippines-sara-duterte-tipped-deliver-drag-me-hell-speech-impeachment-trial",
-      "date": "2026-12-03T04:10:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Archaeologists find China’s oldest iron scale body armour in Qin Shi Huang’s mausoleum",
-      "url": "https://www.scmp.com/news/china/science/article/3376530/archaeologists-find-chinas-oldest-iron-scale-body-armour-qin-shi-huangs-mausoleum",
-      "date": "2026-12-03T04:00:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Female leaders’ shared vision for more inclusive future champions opportunity and competitiveness",
-      "url": "https://www.scmp.com/native/news/hong-kong/topics/championing-female-leaders/article/3375861/female-leaders-shared-vision-more-inclusive-future-champions-opportunity-and-competitiveness",
-      "date": "2026-12-03T04:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T03:46:06+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "BBC World",
-          "title": "Trump condemns decision to strip John Wayne's name from California airport",
-          "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
-          "date": "2026-12-03T03:46:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T03:32:31+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "BBC World",
-          "title": "Afghans face deportation from US despite fears for their safety",
-          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
-          "date": "2026-12-03T03:32:31+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "ominecaexpress.com",
-      "title": "Artemis Gold , Wheaton donate $163K to Northern B . C . hospitals | Vanderhoof Omineca Express",
-      "url": "https://ominecaexpress.com/2026/12/02/artemis-gold-wheaton-donate-163k-to-northern-b-c-hospitals/",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "sggp.org.vn",
-      "title": "Các bước đặt lịch khám , chữa bệnh qua VNeID",
-      "url": "https://www.sggp.org.vn/cac-buoc-dat-lich-kham-chua-benh-qua-vneid-post884842.html",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "news.fznews.com.cn",
-      "title": "2026  鼓岭医缘 · 福州都市圈医脉共鸣医学院士专家闽都行  侧记 _ 福州 _ 新闻频道 _ 福州新闻网",
-      "url": "https://news.fznews.com.cn/fzyw/20261203/3cy5Vs3v5G.shtml",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "nbcmontana.com",
-      "title": "Montana State Hospital takes steps towards recertification",
-      "url": "https://nbcmontana.com/news/local/montana-state-hospital-takes-steps-towards-recertification",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "health.ettoday.net",
-      "title": "健康幣折抵少挨批難用 石崇良 ： 目的不是撒幣 | ETtoday健康雲",
-      "url": "https://health.ettoday.net/news/3282634",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "baijiahao.baidu.com",
-      "title": "药师提升专业能力 ， 供给优质健康服务",
-      "url": "https://baijiahao.baidu.com/s?id=1883521528925422810",
-      "date": "2026-12-03T03:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
-      "date": "2026-12-03T03:24:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
-      "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-03T03:20:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-      "date": "2026-12-03T03:00:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-      "date": "2026-12-03T02:59:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
-      "url": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
-      "date": "2026-12-03T02:57:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
-      "url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-03T02:55:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-      "date": "2026-12-03T02:48:06+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
