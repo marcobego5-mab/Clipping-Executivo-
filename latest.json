@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-04T11:17:32.239611+00:00",
-  "start": "2026-12-03T11:17:32.239611+00:00",
+  "cutoff": "2026-12-04T11:32:35.422884+00:00",
+  "start": "2026-12-03T11:32:35.422884+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -39,8 +39,8 @@
     },
     {
       "source": "WHO",
-      "status": "ok",
-      "count": 83
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "BBC Science",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "undefined entity: line 24, column 12"
+      "error": "mismatched tag: line 178, column 2"
     },
     {
       "source": "BBC Brasil",
@@ -138,6 +138,41 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "source": "Ministerio da Saude",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "source": "Camara",
+      "status": "error",
+      "error": "syntax error: line 1, column 0"
+    },
+    {
+      "source": "Poder360",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "source": "CNN Brasil SP",
+      "status": "error",
+      "error": "not well-formed (invalid token): line 1, column 6251"
+    },
+    {
+      "source": "Anvisa",
+      "status": "error",
+      "error": "HTTP Error 404: "
+    },
+    {
+      "source": "Estadao editoriais",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Folha opiniao",
+      "status": "ok",
+      "count": 100
+    },
+    {
       "source": "Fierce Healthcare",
       "status": "empty",
       "count": 0
@@ -198,9 +233,119 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 677,
-  "cluster_count": 663,
+  "raw_count": 764,
+  "cluster_count": 751,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Rússia acusa Reino Unido e França de plano contra Kaliningrado e ameaça Otan",
+      "url": "https://www.infomoney.com.br/mundo/russia-acusa-reino-unido-e-franca-de-plano-contra-kaliningrado-e-ameaca-otan/",
+      "date": "2026-12-04T11:31:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
+      "date": "2026-12-04T11:30:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "OCDE eleva previsão do PIB global em 2026 para 3,2% apesar de guerra e inflação alta",
+      "url": "https://www.infomoney.com.br/economia/ocde-eleva-previsao-do-pib-global-em-2026-para-32-apesar-de-guerra-e-inflacao-alta/",
+      "date": "2026-12-04T11:28:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Teatro Sérgio Cardoso anuncia edição histórica do Concurso Brasileiro de Canto Maria Callas",
+      "url": "https://www.agenciasp.sp.gov.br/cultura/teatro-sergio-cardoso-canto/",
+      "date": "2026-12-04T11:27:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Itaú Unibanco (ITUB4) emite Letras Financeiras Perpétuas no montante de R$ 1,9 bilhão",
+      "url": "https://www.infomoney.com.br/mercados/itau-unibanco-itub4-emite-letras-financeiras-perpetuas-no-montante-de-r-19-bilhao/",
+      "date": "2026-12-04T11:25:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Justiça determina bloqueio de até R$ 2,2 bi em operações em SP",
+      "url": "https://www.poder360.com.br/poder-justica/justica-determina-bloqueio-de-ate-r-22-bi-em-operacoes-em-sp/",
+      "date": "2026-12-04T11:22:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Senado deve votar regulamentação econômica das big techs na semana que vem",
+      "url": "https://www.infomoney.com.br/politica/senado-deve-votar-regulamentacao-economica-das-big-techs-na-semana-que-vem/",
+      "date": "2026-12-04T11:22:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Oi suspende assembleia de acionistas por determinação judicial",
+      "url": "https://www.infomoney.com.br/mercados/oi-suspende-assembleia-de-acionistas-por-determinacao-judicial/",
+      "date": "2026-12-04T11:19:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
+      "url": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
+      "date": "2026-12-04T11:19:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
+      "url": "https://www.infomoney.com.br/mercados/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia/",
+      "date": "2026-12-04T11:18:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Jogadores pedem 2 vagas com direito a voto no Conselho da Fifa",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/jogadores-pedem-2-vagas-com-direito-a-voto-no-conselho-da-fifa/",
+      "date": "2026-12-04T11:16:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -243,10 +388,40 @@
     },
     {
       "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Italy’s right has made Islam itself the enemy",
+      "url": "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss",
+      "date": "2026-12-04T11:09:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+      "date": "2026-12-04T11:09:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "BBC Brasil",
       "title": "A nova punição do Vaticano contra grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'",
       "url": "https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o",
       "date": "2026-12-04T11:09:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+      "url": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss",
+      "date": "2026-12-04T11:07:12+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -302,6 +477,26 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Penetração que dói e dúvidas em torno dela: como lidar com isso?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-muller/2026/12/penetracao-que-doi-e-duvidas-em-torno-dela-como-lidar-com-isso.shtml",
+      "date": "2026-12-04T11:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Recebemos uma mensagem de ETs? Calma, a ciência ainda está investigando",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/bibi-bailas/2026/12/recebemos-uma-mensagem-de-ets-calma-a-ciencia-ainda-esta-investigando.shtml",
+      "date": "2026-12-04T11:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "France 24",
       "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
@@ -337,6 +532,16 @@
       "title": "Japanese court backs overseas same-sex marriage for first time",
       "url": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-04T10:55:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Opositor de Maduro, Edmundo González volta à Venezuela",
+      "url": "https://www.poder360.com.br/poder-internacional/opositor-de-maduro-edmundo-gonzalez-volta-a-venezuela/",
+      "date": "2026-12-04T10:54:50+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -440,6 +645,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Enamed 2026: resultados individuais serão divulgados nesta sexta",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
+      "date": "2026-12-04T10:42:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N4",
       "source": "Agencia SP",
       "title": "Fazenda de SP amplia atendimento digital e mantém 54 unidades presenciais no interior, litoral e Grande São Paulo ",
@@ -530,6 +745,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Jogadores do Corinthians gritam “salário” após vitória sobre o Remo",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/jogadores-do-corinthians-gritam-salario-apos-vitoria-sobre-o-remo/",
+      "date": "2026-12-04T10:16:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
@@ -585,6 +810,16 @@
       "title": "Day Trade hoje (4): Ibovespa ameaça suportes e dólar ganha força antes do payroll",
       "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-04122026/",
       "date": "2026-12-04T10:03:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Governo publica lista de 27 minerais críticos e estratégicos",
+      "url": "https://www.poder360.com.br/poder-governo/governo-publica-lista-de-27-minerais-criticos-e-estrategicos/",
+      "date": "2026-12-04T10:02:39+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -680,6 +915,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Empresas que entregam algo ao espaço público",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mauro-calliari/2026/12/empresas-que-entregam-algo-ao-espaco-publico.shtml",
+      "date": "2026-12-04T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "BBC World",
       "title": "Young Africans increasingly keen to study and work in China, report shows",
@@ -735,6 +980,16 @@
       "title": "Cigarro apreendido pela Receita Federal vai virar fertilizante ",
       "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante",
       "date": "2026-12-04T09:45:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Nike e CBF lançam camisa branca da seleção brasileira feminina",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/nike-e-cbf-lancam-camisa-branca-da-selecao-brasileira-feminina/",
+      "date": "2026-12-04T09:44:20+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -890,6 +1145,36 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
+      "url": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-18/",
+      "date": "2026-12-04T09:15:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
+      "url": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-8/",
+      "date": "2026-12-04T09:15:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Saiba quais ações estão na pauta do STF nesta 6ª feira",
+      "url": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira/",
+      "date": "2026-12-04T09:15:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Guardian World",
       "title": "UK to allow some countries fewer than 1,500 places on EU youth mobility scheme",
@@ -975,6 +1260,16 @@
       "title": "Middle-income families in Hong Kong receive least support for having babies: study",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3376868/middle-income-families-hong-kong-receive-least-support-having-babies-study",
       "date": "2026-12-04T09:02:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Saiba quais indicadores e balanços saem nesta 6ª feira",
+      "url": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-e-balancos-saem-nesta-6a-feira-15/",
+      "date": "2026-12-04T09:00:34+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2068,6 +2363,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O petróleo pode pagar parte do ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/o-petroleo-pode-pagar-parte-do-ajuste-fiscal.shtml",
+      "date": "2026-12-04T03:31:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N5",
       "source": "en.people.cn",
       "title": "China donates medicines , medical equipment to Lesotho hospitals",
@@ -2396,6 +2701,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "'Pablo e Luisão' volta com seu puro suco de Brasil para segunda temporada",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lucianacoelho/2026/12/pablo-e-luisao-volta-com-seu-puro-suco-de-brasil-para-segunda-temporada.shtml",
+      "date": "2026-12-04T02:03:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "SCMP",
       "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
@@ -2411,6 +2726,16 @@
       "title": "North Korea’s money-printing spree deepens China trade reliance",
       "url": "https://www.scmp.com/week-asia/economics/article/3376724/north-koreas-money-printing-spree-deepens-china-trade-reliance",
       "date": "2026-12-04T02:00:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Aos perdedores, a democracia como método",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-greenhalgh/2026/12/aos-perdedores-a-democracia-como-metodo.shtml",
+      "date": "2026-12-04T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2604,6 +2929,46 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Divergir sobre as causas da dívida pública não é negar sua trajetória",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/divergir-sobre-as-causas-da-divida-publica-nao-e-negar-sua-trajetoria.shtml",
+      "date": "2026-12-04T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Por uma ponte na luta contra o câncer",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/por-uma-ponte-na-luta-contra-o-cancer.shtml",
+      "date": "2026-12-04T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Lições do Guru de Omaha",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/licoes-do-guru-de-omaha.shtml",
+      "date": "2026-12-04T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "STF ameaça garantia à independência do Congresso",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/stf-ameaca-garantia-a-independencia-do-congresso.shtml",
+      "date": "2026-12-04T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N6",
       "source": "BBC Science",
       "title": "How 2026 became one of the most extraordinary weather years on record",
@@ -2680,6 +3045,16 @@
       "url": "https://udn.com/news/story/7241/9919377",
       "date": "2026-12-04T00:30:00+00:00",
       "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Precisamos dedicar tempo a celebrar as mulheres que nos fazem bem",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/djamila-ribeiro/2026/12/precisamos-dedicar-tempo-a-celebrar-as-mulheres-que-nos-fazem-bem.shtml",
+      "date": "2026-12-04T00:30:00+00:00",
+      "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -2884,6 +3259,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Pragmatismo de planos de Lula 4 herda irrealismos e inércias de Lula 3",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pragmatismo-de-planos-de-lula-4-herda-irrealismos-e-inercias-de-lula-3.shtml",
+      "date": "2026-12-03T23:37:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Guardian World",
       "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
@@ -2979,6 +3364,16 @@
       "title": "US Muslim groups report bomb threat against mosques in North Carolina",
       "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
       "date": "2026-12-03T23:10:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Inflação dos alimentos desacelera em novembro em São Paulo",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/inflacao-dos-alimentos-desacelera-em-novembro-em-sao-paulo.shtml",
+      "date": "2026-12-03T23:10:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -3297,6 +3692,16 @@
       "title": "Silveira diz que Lula ainda não comunicou decisão sobre seu futuro em Minas e Energia",
       "url": "https://www.infomoney.com.br/politica/silveira-diz-que-lula-ainda-nao-comunicou-decisao-sobre-seu-futuro-em-minas-e-energia/",
       "date": "2026-12-03T22:21:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Teatro Brasileiro de Comédia vai passar por retrofit antes de receber novo Sesc",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/andancas-na-metropole/2026/12/teatro-brasileiro-de-comedia-vai-passar-por-retrofit-antes-de-receber-novo-sesc.shtml",
+      "date": "2026-12-03T22:20:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -3766,6 +4171,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Poucas empresas concluíram análise de impacto financeiro da reforma tributária",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/poucas-empresas-concluiram-analise-de-impacto-financeiro-da-reforma-tributaria.shtml",
+      "date": "2026-12-03T21:09:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N6",
       "source": "BBC Science",
       "title": "BBC Inside Science",
@@ -3791,6 +4206,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Estamos uma sociedade grande demais para nosso próprio bem",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/suzanaherculanohouzel/2026/12/estamos-uma-sociedade-grande-demais-para-nosso-proprio-bem.shtml",
+      "date": "2026-12-03T21:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "NeoFeed",
       "title": "Gigante americana compra Next Fit e dá saída para DOMO.VC e Cloud9 Capital",
@@ -3811,6 +4236,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Escritoras que são referência na ficção científica coreana fazem debates grátis em SP",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/k-cultura/2026/12/escritoras-que-sao-referencia-na-ficcao-cientifica-coreana-fazem-debates-gratis-em-sp.shtml",
+      "date": "2026-12-03T20:50:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
@@ -3826,6 +4261,16 @@
       "title": "Diretor encara tabu da vida sexual de pessoas com deficiência em livro e filme: 'Masturbação foi uma libertação'",
       "url": "https://www.bbc.com/portuguese/articles/c680815593r9o",
       "date": "2026-12-03T20:47:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A herança do Lula 3     ",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/a-heranca-do-lula-3.shtml",
+      "date": "2026-12-03T20:46:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4291,6 +4736,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Tribunais do Crime: a ponta do iceberg",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/gabriel-feltran/2026/12/tribunais-do-crime-a-ponta-do-iceberg.shtml",
+      "date": "2026-12-03T19:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Startups: LiveMode, da CazéTV, lidera rodada de US$ 10 mi em empresa de cartoons",
@@ -4466,6 +4921,16 @@
       "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
       "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
       "date": "2026-12-03T18:29:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Quem pode avançar na vida acadêmica?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/priscilla-bacalhau/2026/12/quem-pode-avancar-na-vida-academica.shtml",
+      "date": "2026-12-03T18:27:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4971,6 +5436,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Omissão estratégica",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/omissao-estrategica.shtml",
+      "date": "2026-12-03T16:41:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N1",
       "source": "Agencia Brasil politica",
       "title": "Lula assina medida provisória que cria Ministério da Segurança Pública",
@@ -4986,6 +5461,16 @@
       "title": "Hong Kong warns of absconders ‘using disaster to stir up chaos’",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376780/hong-kong-warns-absconders-using-disaster-stir-chaos",
       "date": "2026-12-03T16:37:46+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Xlov, grupo agênero de k-pop, celebra diversidade e amor-próprio em show",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/k-cultura/2026/12/xlov-grupo-agenero-de-k-pop-celebra-diversidade-e-amor-proprio-em-show.shtml",
+      "date": "2026-12-03T16:30:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5891,6 +6376,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Montagem em São Paulo encena cuidados paliativos com clareza e afeto",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/12/montagem-em-sao-paulo-encena-cuidados-paliativos-com-clareza-e-afeto.shtml",
+      "date": "2026-12-03T14:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N4",
       "source": "Agencia SP",
       "title": "Sanidade Vegetal: Governo de SP divulga mapa de monitoramento da ferrugem-asiática da soja",
@@ -6186,6 +6681,16 @@
       "title": "Denmark to sign nuclear deterrence scheme with France",
       "url": "https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france",
       "date": "2026-12-03T13:04:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Troca-troca de interesses conduz indicação ao STF",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/troca-troca-de-interesses-conduz-indicacao-ao-stf.shtml",
+      "date": "2026-12-03T13:04:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6711,189 +7216,251 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "date": "2026-12-03T11:31:36+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Bolsonaro, politicamente, já era",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/bolsonaro-politicamente-ja-era.shtml",
+      "date": "2026-12-03T11:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N5",
-      "source": "Guardian World",
-      "title": "Flu hospital admissions in England more than double those of last year",
-      "url": "https://www.theguardian.com/society/2026/dec/03/hospital-admissions-flu-england-twice-as-high-compared-with-last-year-nhs",
-      "date": "2026-12-03T11:31:10+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Por que os homens brasileiros se casam tão pouco com estrangeiras?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rodrigo-tavares/2026/12/por-que-os-homens-brasileiros-se-casam-tao-pouco-com-estrangeiras.shtml",
+      "date": "2026-12-03T10:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N5",
-      "source": "STAT",
-      "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
-      "url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/",
-      "date": "2026-12-03T11:30:00+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Aviso",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/jorge-abrahao/2026/12/aviso.shtml",
+      "date": "2026-12-03T10:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Atletas do Time São Paulo levam Sesi ao título de campeão brasileiros de vôlei sentado",
-      "url": "https://www.agenciasp.sp.gov.br/esportes/time-sao-paulo-volei-sentado/",
-      "date": "2026-12-03T11:29:00+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Donald Trump e seus comparsas decidiram se aliar ao mal maior",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/donald-trump-e-seus-comparsas-decidiram-se-aliar-ao-mal-maior.shtml",
+      "date": "2026-12-03T09:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "France 24",
-      "title": "REPLAY: French President Macron addresses Adopt AI summit participants in Paris",
-      "url": "https://www.france24.com/en/video/20261203-replay-french-president-macron-addresses-adopt-ai-summit-participants-in-paris",
-      "date": "2026-12-03T11:28:57+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Fundador do CCiF cria apostila sobre reforma tributária para juízes",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/fundador-do-ccif-cria-apostila-sobre-reforma-tributaria-para-juizes.shtml",
+      "date": "2026-12-03T07:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "Guardian World",
-      "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "date": "2026-12-03T11:28:29+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Reforma tributária mobiliza órgãos contra repasses abusivos de preços",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/reforma-tributaria-mobiliza-orgaos-contra-repasses-abusivos-de-precos.shtml",
+      "date": "2026-12-03T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "Cremerj cancela registro de organização social por falta de pagamento ",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
-      "date": "2026-12-03T11:28:00+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Debate sobre direito de acesso a armas de padrão militar volta à Suprema Corte dos EUA",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/debate-sobre-direito-de-acesso-a-armas-de-padrao-militar-volta-a-suprema-corte-dos-eua.shtml",
+      "date": "2026-12-03T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
-      "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss",
-      "date": "2026-12-03T11:26:56+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Anvisa aprova lenacapavir contra HIV, mas preço alto limita possível uso no SUS",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/drauziovarella/2026/12/anvisa-aprova-lenacapavir-contra-hiv-mas-preco-alto-limita-possivel-uso-no-sus.shtml",
+      "date": "2026-12-03T01:50:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Produtores de São Sebastião da Grama dominam pódio de concurso estadual de café",
-      "url": "https://www.agenciasp.sp.gov.br/agro/podio-de-concurso-estadual-de-cafe/",
-      "date": "2026-12-03T11:26:48+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Política de Lula para data centers exige corrigir cinco pontos",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/politica-de-lula-para-data-centers-exige-corrigir-cinco-pontos.shtml",
+      "date": "2026-12-03T01:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Meet the people working to save NI's coastline from climate change",
-      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T11:26:27+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "BBC Science",
-          "title": "Meet the people working to save NI's coastline from climate change",
-          "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo",
-          "date": "2026-12-03T11:26:27+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "FRANCE 24 marks 20 years on air: Sarah Morris' most memorable stories from Madrid",
-      "url": "https://www.france24.com/en/video/20261203-france-24-marks-20-years-on-air-sarah-morris-most-memorable-stories-from-madrid",
-      "date": "2026-12-03T11:26:08+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Expansão de data centers no Brasil é passo fundamental na era da IA",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/expansao-de-data-centers-no-brasil-e-passo-fudamental-na-era-da-ia.shtml",
+      "date": "2026-12-03T01:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Eisenkot ally throws last-minute doubt on new Israeli government",
-      "url": "https://www.france24.com/en/video/20261203-eisenkot-ally-throws-last-minute-doubt-on-new-israeli-government",
-      "date": "2026-12-03T11:23:36+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Entre a desaceleração e a recessão",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/entre-a-desaceleracao-e-a-recessao.shtml",
+      "date": "2026-12-03T01:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
-      "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
-      "date": "2026-12-03T11:21:51+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "El Niño inflama a amazônia",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/el-nino-inflama-a-amazonia.shtml",
+      "date": "2026-12-03T01:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "France 24",
-      "title": "Nvidia grilled by US Congress: Top lawyer contradicts CEO Jensen Huang on key issues",
-      "url": "https://www.france24.com/en/video/20261203-nvidia-grilled-by-us-congress-top-lawyer-contradicts-ceo-jensen-huang-on-key-issues",
-      "date": "2026-12-03T11:21:48+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Com desaceleração do PIB, a agenda de crescimento de Trabuco",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/com-desacelaracao-do-pib-a-agenda-de-crescimento-de-trabuco.shtml",
+      "date": "2026-12-03T00:05:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Cem jovens da Fundação CASA se preparam para participar dos processos seletivos das Etecs e Fatecs em 2027",
-      "url": "https://www.agenciasp.sp.gov.br/educacao/cem-jovens-da-fundacao-casa-se-preparam-para-participar-dos-processos-seletivos-das-etecs-e-fatecs-em-2027/",
-      "date": "2026-12-03T11:20:44+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Destinos para o viajante que já conhece tudo visitar em 2027",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/zecacamargo/2026/12/destinos-para-o-viajante-que-ja-conhece-tudo-visitar-em-2027.shtml",
+      "date": "2026-12-02T23:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
-      "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
-      "date": "2026-12-03T11:20:28+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O pibinho de Lula     ",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/o-pibinho-de-lula.shtml",
+      "date": "2026-12-02T22:56:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Frente fria aumenta volume de chuvas no Centro-Oeste e Sudeste do país",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais",
-      "date": "2026-12-03T11:19:00+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Melhor vinho de 2026 é feito por enólogo que tem hiperfoco no detalhe e neurose agrícola",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/isabelle-moreira-lima/2026/12/melhor-vinho-de-2026-e-feito-por-enologo-que-tem-hiperfoco-no-detalhe-e-neurose-agricola.shtml",
+      "date": "2026-12-02T22:12:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "7 lições de Warren Buffett, que começou a investir aos 11 e se aposentou com US$ 144 bi",
-      "url": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo",
-      "date": "2026-12-03T11:18:32+00:00",
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Após investir R$ 700 milhões, empresa chinesa lança biotecnologia para soja",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/apos-investir-r-700-milhoes-empresa-chinesa-lanca-biotecnologia-para-soja.shtml",
+      "date": "2026-12-02T21:45:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Nota de Repúdio do JusPorn Awards",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/nota-de-repudio-do-jusporn-awards.shtml",
+      "date": "2026-12-02T21:06:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Shows e documentários de k-pop são exibidos de graça a céu aberto em SP",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/k-cultura/2026/12/shows-e-documentarios-de-k-pop-sao-exibidos-de-graca-a-ceu-aberto-em-sp.shtml",
+      "date": "2026-12-02T21:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Entre mulher negra no STF e Alcolumbre, Lula vai de pizza",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/entre-mulher-negra-no-stf-e-alcolumbre-lula-vai-de-pizza.shtml",
+      "date": "2026-12-02T20:48:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Abel Ferreira não deu muito ao futebol brasileiro",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marcelo-bechler/2026/12/abel-ferreira-nao-deu-muito-ao-futebol-brasileiro.shtml",
+      "date": "2026-12-02T20:32:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Governo cria programa para proteger empresas de multas na adaptação à reforma tributária",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-cria-programa-para-proteger-empresas-de-multas-na-adaptacao-a-reforma-tributaria.shtml",
+      "date": "2026-12-02T19:56:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O que há em um nome?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/caetano-w-galindo/2026/12/o-que-ha-em-um-nome.shtml",
+      "date": "2026-12-02T19:53:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A tirania do presente",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/maria-herminia-tavares/2026/12/a-tirania-do-presente.shtml",
+      "date": "2026-12-02T19:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Como o Reino Unido tenta conter a onda de golpes on-line",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/como-o-reino-unido-tenta-conter-a-onda-de-golpes-on-line.shtml",
+      "date": "2026-12-02T19:18:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6910,10 +7477,270 @@
     },
     {
       "module": "E",
+      "source": "Folha opiniao",
+      "title": "Aniversário de Ulysses Guimarães não é lembrado pelo país que ele ajudou a democratizar",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/tom-farias/2026/12/aniversario-de-ulysses-guimaraes-nao-e-lembrado-pelo-pais-que-ele-ajudou-a-democratizar.shtml",
+      "date": "2026-12-02T18:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
       "source": "Guardian editorials",
       "title": "The Guardian view on Rodrigo Duterte’s trial: a test for the international criminal court as victims seek justice | Editorial",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/02/the-guardian-view-on-rodrigo-dutertes-trial-a-test-for-the-international-criminal-court-as-victims-seek-justice",
       "date": "2026-12-02T18:25:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pib-do-brasil-foi-fraco-no-trimestre-e-esta-fraco-faz-uns-40-anos.shtml",
+      "date": "2026-12-02T17:53:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Dona Flor, Finnegans Wake e a bebida dos defuntos",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/daniel-de-mesquita-benevides/2026/12/dona-flor-finnegans-wake-e-a-bebida-dos-defuntos.shtml",
+      "date": "2026-12-02T17:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Cansei de ir às festas de fim de ano tendo que me justificar e ficar incomodada por estar solteira",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/amor-cronico/2026/12/cansei-de-ir-as-festas-de-fim-de-ano-tendo-que-me-justificar-e-ficar-incomodada-por-estar-solteira.shtml",
+      "date": "2026-12-02T16:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "GM apresenta elétrico Joy EV, que vai concorrer com BYD Dolphin e Geely EX2",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eduardosodre/2026/12/gm-apresenta-eletrico-joy-ev-que-vai-concorrer-com-byd-dolphin-e-geely-ex2.shtml",
+      "date": "2026-12-02T15:08:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O mercado quer mulheres no comando, mas não quer ser comandado por elas",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/natalia-beauty/2026/12/o-mercado-quer-mulheres-no-comando-mas-nao-quer-ser-comandado-por-elas.shtml",
+      "date": "2026-12-02T15:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Trabuco e a ameaça de mudar as regras da aposentadoria",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/trabuco-e-a-ameaca-de-mudar-as-regras-da-aposentadoria.shtml",
+      "date": "2026-12-02T13:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Redução da maioridade penal é um retrocesso civilizatório",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/papo-de-responsa/2026/12/reducao-da-maioridade-penal-e-um-retrocesso-civilizatorio.shtml",
+      "date": "2026-12-02T11:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "De repente, o Diabo",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/de-repente-o-diabo.shtml",
+      "date": "2026-12-02T11:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Pontes sem dono",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/pontes-sem-dono.shtml",
+      "date": "2026-12-02T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Quando é mais vantajoso trocar o Simples Nacional por outros regimes",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/quando-e-mais-vantajoso-trocar-o-simples-nacional-por-outros-regimes.shtml",
+      "date": "2026-12-02T07:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Como uma série e uma novela falam da homofobia de formas diferentes",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mauriciostycer/2026/12/como-uma-serie-e-uma-novela-falam-da-homofobia-de-formas-diferentes.shtml",
+      "date": "2026-12-02T04:22:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Lula oferece normalidade",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-oferece-normalidade.shtml",
+      "date": "2026-12-02T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Minoria na Europa, esquerda não pode ficar lambendo feridas",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/minoria-na-europa-esquerda-nao-pode-ficar-lambendo-feridas.shtml",
+      "date": "2026-12-02T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Temos que parar de querer regular o 'big' e voltar a olhar para o 'tech'",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/temos-que-parar-de-querer-regular-o-big-e-voltar-a-olhar-para-o-tech.shtml",
+      "date": "2026-12-02T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O STJ e a construção do futuro",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/o-stj-e-a-construcao-do-futuro.shtml",
+      "date": "2026-12-02T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Supremo censor",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/supremo-censor.shtml",
+      "date": "2026-12-02T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Alckmin terá de ir além do simbolismo na segurança",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/alckmin-tera-de-ir-alem-do-simbolismo-na-seguranca.shtml",
+      "date": "2026-12-02T01:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Os títulos dos livros",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/socorro-acioli/2026/12/os-titulos-dos-livros.shtml",
+      "date": "2026-12-02T00:55:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Trabuco tenta fazer amigos e cavar trincheiras para defender ideias econômicas",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-tenta-fazer-amigos-e-cavar-trincheiras-para-defender-ideias-economicas.shtml",
+      "date": "2026-12-01T23:48:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "As privatizações de Lula e Alcolumbre     ",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/as-privatizacoes-de-lula-e-alcolumbre.shtml",
+      "date": "2026-12-01T23:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Publi do Talibã",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/publi-do-taliba.shtml",
+      "date": "2026-12-01T22:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Cuidado com as comemorações partidárias",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/deirdre-nansen-mccloskey/2026/12/cuidado-com-as-comemoracoes-partidarias.shtml",
+      "date": "2026-12-01T21:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Preço dos produtos agropecuários cai no atacado, mas ainda tem alta acumulada no ano",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/preco-dos-produtos-agropecuarios-cai-no-atacado-mas-ainda-tem-alta-acumulada-no-ano.shtml",
+      "date": "2026-12-01T20:15:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Não me ensinaram a gostar de futebol",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/nao-me-ensinaram-a-gostar-de-futebol.shtml",
+      "date": "2026-12-01T19:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Descrever a polarização não é igual a normalizar a extrema direita",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/wilson-gomes/2026/12/descrever-a-polarizacao-nao-e-igual-a-normalizar-a-extrema-direita.shtml",
+      "date": "2026-12-01T19:16:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6934,6 +7761,86 @@
       "title": "The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise",
       "date": "2026-12-01T18:31:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O resultado não basta",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/tostao/2026/12/o-resultado-nao-basta.shtml",
+      "date": "2026-12-01T18:26:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Associação Brasileira de Psiquiatria publica guia para tratamento de transtornos alimentares",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/nao-tem-cabimento/2026/12/associacao-brasileira-de-psiquiatria-publica-guia-para-tratamento-de-transtornos-alimentares.shtml",
+      "date": "2026-12-01T18:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Trabuco, expectativas e juros",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/bernardo-guimaraes/2026/12/trabuco-expectativas-e-juros.shtml",
+      "date": "2026-12-01T17:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Aos amigos, as agências",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/aos-amigos-as-agencias.shtml",
+      "date": "2026-12-01T15:52:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Miriam Mehler conduz em 'Prova de Vida' embate sobre exclusão digital",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/12/miriam-mehler-conduz-em-prova-de-vida-embate-sobre-exclusao-digital.shtml",
+      "date": "2026-12-01T14:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Congresso e governo abrem as portas ao loteamento do Estado",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-e-governo-abrem-as-portas-ao-loteamento-do-estado.shtml",
+      "date": "2026-12-01T13:54:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A próxima mudança estrutural do trabalho",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/bruno-funchal/2026/12/a-proxima-mudanca-estrutural-do-trabalho.shtml",
+      "date": "2026-12-01T13:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Governo do Rio propõe tributar heranças e doações no exterior",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-do-rio-propoe-tributar-herancas-e-doacoes-no-exterior.shtml",
+      "date": "2026-12-01T12:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
