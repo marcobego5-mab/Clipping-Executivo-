@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-05T01:48:08.390201+00:00",
-  "start": "2026-12-04T01:48:08.390201+00:00",
+  "cutoff": "2026-12-05T03:20:56.667053+00:00",
+  "start": "2026-12-04T03:20:56.667053+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -59,8 +59,8 @@
     },
     {
       "source": "G1 geral",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "source": "Agencia Brasil geral",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8346"
+      "error": "not well-formed (invalid token): line 1, column 6251"
     },
     {
       "source": "Anvisa",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -229,13 +229,233 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 809,
-  "cluster_count": 800,
+  "raw_count": 797,
+  "cluster_count": 788,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Trump renames California forest after John Wayne following airport removal",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal",
+      "date": "2026-12-05T03:15:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong governor Sir Edward Youde dies in Beijing in 1986 – SCMP archive",
+      "url": "https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive",
+      "date": "2026-12-05T03:15:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "date": "2026-12-05T03:04:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Japan’s bid to hang a ‘Luffy’ gangster aims to deter a new breed of criminal",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3376912/japans-bid-hang-luffy-gangster-aims-deter-new-breed-criminal",
+      "date": "2026-12-05T03:00:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula se reúne com presidente da Bolívia e discute acesso ao Pacífico",
+      "url": "https://www.poder360.com.br/poder-governo/lula-se-reune-com-presidente-da-bolivia-e-discute-acesso-ao-pacifico/",
+      "date": "2026-12-05T02:41:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "Poder360",
+      "title": "Anvisa suspende suplementos e determina apreensão de produtos",
+      "url": "https://www.poder360.com.br/poder-saude/anvisa-suspende-suplementos-e-determina-apreensao-de-produtos/",
+      "date": "2026-12-05T02:38:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Trump strongly defends war with Iran even after midterms drubbing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "date": "2026-12-05T02:37:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Major sails pitch: Hong Kong yacht economy draws overseas, mainland Chinese builders",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376951/major-sails-pitch-hong-kong-yacht-economy-draws-overseas-mainland-chinese-builders",
+      "date": "2026-12-05T02:32:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "date": "2026-12-05T02:32:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "date": "2026-12-05T02:27:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "MP-RJ aciona Acadêmicos de Niterói por discriminação contra evangélicos",
+      "url": "https://www.poder360.com.br/poder-justica/mp-rj-aciona-academicos-de-niteroi-por-discriminacao-contra-evangelicos/",
+      "date": "2026-12-05T02:26:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Pakistan app SheDrives offers women, transgender community safer rides",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
+      "date": "2026-12-05T02:22:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "No Uruguai, Lula e Orsi discutem nova ponte na fronteira",
+      "url": "https://www.poder360.com.br/poder-governo/no-uruguai-lula-e-orsi-discutem-nova-ponte-na-fronteira/",
+      "date": "2026-12-05T02:15:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "date": "2026-12-05T02:14:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "date": "2026-12-05T02:04:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China mum locks girl at home over ‘unfriendly’ school to set ‘homeschool example for humanity’",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
+      "date": "2026-12-05T02:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Life after the K-pop dream dies for South Korea’s teen hopefuls",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3376890/life-after-k-pop-dream-dies-south-koreas-teen-hopefuls",
+      "date": "2026-12-05T02:00:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Lula ameaça romper regra do Mercosul para fazer acordo com a China",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
+      "date": "2026-12-05T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A proteção do consumidor termina na fronteira?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/sergio-zimerman/2026/12/a-protecao-do-consumidor-termina-na-fronteira.shtml",
+      "date": "2026-12-05T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Adorei o nome do novo ministro da Fazenda indicado por Lula",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/josesimao/2026/12/adorei-o-nome-do-novo-ministro-da-fazenda-indicado-por-lula.shtml",
+      "date": "2026-12-05T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Por unanimidade, TSE aprova contas da chapa de Lula e Alckmin",
+      "url": "https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin/",
+      "date": "2026-12-05T01:59:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Poder360",
+      "title": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
+      "url": "https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo/",
+      "date": "2026-12-05T01:54:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -7359,286 +7579,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
-      "date": "2026-12-04T03:19:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "A US$16 bag of fried dough twists offers a rare glimpse into Kim Jong-un’s marriage",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376796/us16-bag-fried-dough-twists-offers-rare-glimpse-kim-jong-uns-marriage",
-      "date": "2026-12-04T03:18:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Forces in Haiti breach gang stronghold with boats, choppers and a robot dog",
-      "url": "https://www.scmp.com/news/world/americas/article/3376795/forces-secure-key-base-and-power-facility-gangs-near-haitis-capital",
-      "date": "2026-12-04T03:10:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
-      "date": "2026-12-04T03:07:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "O que acontece no cérebro quando recebemos anestesia geral",
-      "url": "https://www.bbc.com/portuguese/watch/cmg46eeqz7zxo",
-      "date": "2026-12-04T02:34:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "wtaq.com",
-      "title": "UW - Green Bay lands $8M grant to boost rural healthcare staffing in Northeast Wisconsin",
-      "url": "https://wtaq.com/2026/12/03/uw-green-bay-lands-8m-grant-to-boost-rural-healthcare-staffing-in-northeast-wisconsin/",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "wkyc.com",
-      "title": "University Hospitals opens first specialty care location in Rocky River",
-      "url": "https://www.wkyc.com/article/news/local/cuyahoga-county/university-hospitals-rocky-river-health-center-first-specialty-care-location-cuyahoga-county/95-8861177a-ae5d-45a5-a124-4f955848e438",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dantri.com.vn",
-      "title": "Sở Y tế TPHCM thông tin về bệnh viện gần 5 năm thiếu máy MRI",
-      "url": "https://dantri.com.vn/suc-khoe/so-y-te-tphcm-thong-tin-ve-benh-vien-gan-5-nam-thieu-may-mri-20261204075540358.htm",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dudleynews.co.uk",
-      "title": "Dudley Community Awards 2026 winners revealed at ceremony",
-      "url": "https://www.dudleynews.co.uk/news/26770842.dudley-community-awards-2026-winners-revealed-ceremony/",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "baijiahao.baidu.com",
-      "title": "30 . 17亿条数据 ， 1 . 6亿次AI诊断 ！ 台州 ： 迈向数智医疗时代",
-      "url": "https://baijiahao.baidu.com/s?id=1883605877057289924",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "tinnhanhchungkhoan.vn",
-      "title": "trợ giúp cộng đồng | Tin nhanh chứng khoán",
-      "url": "https://www.tinnhanhchungkhoan.vn/dia-phuong-tang-toc-tro-giup-cong-dong-post402583.html",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dantri.com.vn",
-      "title": "Bệnh viện Ung bướu TPHCM dự kiến mở thêm hai cơ sở , quy mô 1 . 000 giường",
-      "url": "https://dantri.com.vn/suc-khoe/benh-vien-ung-buou-tphcm-du-kien-mo-them-hai-co-so-quy-mo-1000-giuong-20261203151924351.htm",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "edaily.co.kr",
-      "title": "윌스기념병원 , 지역사회 병 · 의원 초청 간담회 개최",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02564966645675240&mediaCodeNo=257",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "health.people.com.cn",
-      "title": "  最美医生  讲述医疗卫生新变化 -- 健康 · 生活 -- 人民网",
-      "url": "http://health.people.com.cn/n1/2026/1204/c14739-40845479.html",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "deccanchronicle.com",
-      "title": "Tamil Nadu CM C Joseph Vijay Meets Vaiko at Hospital",
-      "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/cm-c-joseph-vijay-meets-vaiko-at-hospital-2010657",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "setn.com",
-      "title": "父母失智子女也會得 ？ 醫曝遺傳機率 「 做1事 」 降3成風險 | 健康 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1949363",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "onlinekhabar.com",
-      "title": "जनकपुरधाममा छैटौँ एनआरएन विश्व स्वास्थ्य सम्मेलन आयोजना हुने",
-      "url": "https://www.onlinekhabar.com/2026/12/2070356/6th-nrn-world-health-conference-to-be-held-in-janakpurdham",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "yeniasya.com.tr",
-      "title": "Kamu kaynakları şehir hastanelerine akıyor",
-      "url": "https://www.yeniasya.com.tr/ekonomi/kamu-kaynaklari-sehir-hastanelerine-akiyor_629110",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dantri.com.vn",
-      "title": "Cụ ông 106 tuổi là lão thành cách mạng được phẫu thuật thay khớp háng",
-      "url": "https://dantri.com.vn/suc-khoe/cu-ong-106-tuoi-la-lao-thanh-cach-mang-duoc-phau-thuat-thay-khop-hang-20261204082831740.htm",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "clickondetroit.com",
-      "title": "City of Detroit opens new WIC clinic to help moms and babies in need",
-      "url": "https://www.clickondetroit.com/news/local/2026/12/03/city-of-detroit-opens-new-wic-clinic-to-help-moms-and-babies-in-need/",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "haber7.com",
-      "title": "Batmanda 7  nci kattan asansör boşluğuna düşen işçi öldü",
-      "url": "https://www.haber7.com/guncel/haber/3682074-batmanda-7nci-kattan-asansor-bosluguna-dusen-isci-oldu",
-      "date": "2026-12-04T02:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Police arrest 13 on suspicion of fraud over hawker control officers’ union leave",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376792/police-arrest-13-suspicion-fraud-over-hawker-control-officers-union-leave",
-      "date": "2026-12-04T02:29:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-      "date": "2026-12-04T02:23:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
-      "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
-      "date": "2026-12-04T02:21:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-      "date": "2026-12-04T02:14:15+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Paraguay begins second round of refund payments after banking scandal",
-      "url": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal",
-      "date": "2026-12-04T02:13:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Mortgages, fraud, ghosts: South Korea’s housing trauma becomes horror hits",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3376791/mortgages-fraud-ghosts-south-koreas-housing-trauma-becomes-horror-hits",
-      "date": "2026-12-04T02:07:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss",
-      "date": "2026-12-04T02:03:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "'Pablo e Luisão' volta com seu puro suco de Brasil para segunda temporada",
@@ -7649,51 +7589,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-      "date": "2026-12-04T02:00:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "North Korea’s money-printing spree deepens China trade reliance",
-      "url": "https://www.scmp.com/week-asia/economics/article/3376724/north-koreas-money-printing-spree-deepens-china-trade-reliance",
-      "date": "2026-12-04T02:00:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Aos perdedores, a democracia como método",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-greenhalgh/2026/12/aos-perdedores-a-democracia-como-metodo.shtml",
       "date": "2026-12-04T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Number of billionaires hits record high, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
-      "date": "2026-12-04T01:51:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Twenty years of France 24: different times, different journalism?",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261204-twenty-years-of-france-24-different-times-different-journalism",
-      "date": "2026-12-04T01:51:05+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -8284,26 +8184,6 @@
       "title": "Como uma série e uma novela falam da homofobia de formas diferentes",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mauriciostycer/2026/12/como-uma-serie-e-uma-novela-falam-da-homofobia-de-formas-diferentes.shtml",
       "date": "2026-12-02T04:22:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Lula oferece normalidade",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-oferece-normalidade.shtml",
-      "date": "2026-12-02T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Minoria na Europa, esquerda não pode ficar lambendo feridas",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/minoria-na-europa-esquerda-nao-pode-ficar-lambendo-feridas.shtml",
-      "date": "2026-12-02T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
