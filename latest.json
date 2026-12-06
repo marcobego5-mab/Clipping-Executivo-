@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-06T17:05:46.859270+00:00",
-  "start": "2026-12-05T17:05:46.859270+00:00",
+  "cutoff": "2026-12-06T19:14:54.492765+00:00",
+  "start": "2026-12-05T19:14:54.492765+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 29
+      "count": 34
     },
     {
       "source": "Guardian World",
@@ -229,13 +229,489 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 562,
-  "cluster_count": 545,
+  "raw_count": 575,
+  "cluster_count": 557,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Manchester City officials misled inquiry into club finances, commission says",
+      "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
+      "date": "2026-12-06T19:10:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "'Horrenda': a polêmica em torno da pintura mais chocante de Picasso",
+      "url": "https://www.bbc.com/portuguese/articles/ck9d79j91pj8o",
+      "date": "2026-12-06T19:00:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ansiedade de domingo: por que tantos jovens têm dificuldade para dormir?",
+      "url": "https://www.infomoney.com.br/saude/ansiedade-domingo-sunday-scaries-dificuldade-dormir/",
+      "date": "2026-12-06T18:55:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+      "date": "2026-12-06T18:53:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
+      "url": "https://www.poder360.com.br/poder-eleicoes/sem-citar-nomes-flavio-cobra-trairas-e-ingratos-nas-redes-sociais/",
+      "date": "2026-12-06T18:47:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "STAT",
+      "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+      "date": "2026-12-06T18:46:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+      "date": "2026-12-06T18:44:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "STAT",
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "url": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/",
+      "date": "2026-12-06T18:39:07+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "kob.com",
+          "title": "Luigi Mangione says he  not a hero , apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.kob.com/ap-top-news/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+          "date": "2026-12-05T21:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "wthr.com",
+          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.wthr.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
+          "date": "2026-12-05T21:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "10tv.com",
+          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.10tv.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
+          "date": "2026-12-05T21:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "kens5.com",
+          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
+          "url": "https://www.kens5.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
+          "date": "2026-12-05T21:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "SCMP",
+          "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
+          "date": "2026-12-05T19:40:59+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "date": "2026-12-06T18:38:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Chuck Schumer aims to use the next two years to usher in ‘Rooseveltian’ era",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+      "date": "2026-12-06T18:36:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Por que uma 'mentalidade de fluxo' seria a chave para a felicidade — e como destravá-la",
+      "url": "https://www.bbc.com/portuguese/articles/c5n4ed7ddw7lo",
+      "date": "2026-12-06T18:27:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "date": "2026-12-06T18:25:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil politica",
+      "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
+      "date": "2026-12-06T18:24:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riad",
+      "url": "https://www.infomoney.com.br/mundo/houthis-assumem-autoria-do-ataque-que-atingiu-a-torre-faisaliah-em-riad/",
+      "date": "2026-12-06T18:20:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Iran allows women to get motorcycle licenses, with hijab mandatory",
+      "url": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-06T18:17:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+      "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+      "date": "2026-12-06T18:14:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "InfoMoney",
+      "title": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+      "url": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
+      "date": "2026-12-06T18:11:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Gambia: President Adama Barrow wins re-election",
+      "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-06T18:11:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Final da Copa do Brasil em Brasília terá teste para ações antidrone  ",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/final-da-copa-do-brasil-em-brasilia-tera-teste-para-acoes-antidrone",
+      "date": "2026-12-06T18:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Leite materno ativa produção de calor em recém-nascidos e protege contra hipotermia",
+      "url": "https://www.agenciasp.sp.gov.br/saude/leite-materno-producao-calor/",
+      "date": "2026-12-06T18:09:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": " IA é o que mais vai criar e deslocar empregos até 2032, diz Fórum Econômico Mundial",
+      "url": "https://www.infomoney.com.br/economia/ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-diz-forum-economico-mundial/",
+      "date": "2026-12-06T18:01:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "date": "2026-12-06T18:00:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Todo minério de ferro é igual?",
+      "url": "https://www.infomoney.com.br/mercados/todo-minerio-de-ferro-e-igual/",
+      "date": "2026-12-06T17:55:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "STF forma maioria a favor da Lei da Dosimetria",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
+      "date": "2026-12-06T17:50:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula: ‘Fazenda que se prepare porque vamos precisar de dinheiro na Segurança Pública’",
+      "url": "https://www.infomoney.com.br/politica/lula-fazenda-que-se-prepare-porque-vamos-precisar-de-dinheiro-na-seguranca-publica/",
+      "date": "2026-12-06T17:48:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "Agencia SP",
+      "title": "Governo de SP anuncia três novas Unidades de Saúde da Família e um Centro TEA em São Vicente",
+      "url": "https://www.agenciasp.sp.gov.br/saude/governo-de-sp-anuncia-tres-novas-unidades-de-saude-da-familia-e-um-centro-tea-em-sao-vicente/",
+      "date": "2026-12-06T17:45:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula diz estar livre de câncer de pele após retirar 5 manchas",
+      "url": "https://www.poder360.com.br/poder-governo/lula-diz-estar-livre-de-cancer-de-pele-apos-retirar-5-manchas/",
+      "date": "2026-12-06T17:43:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Le Pen meets Meloni in Rome as Europe’s conservatives and far-right weigh their next moves",
+      "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+      "date": "2026-12-06T17:43:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Deixei um agente de IA organizar minha vida, e ele ficou estranhamente protetor comigo",
+      "url": "https://www.bbc.com/portuguese/articles/cj04wxlp4rddo",
+      "date": "2026-12-06T17:38:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais",
+      "url": "https://www.infomoney.com.br/mundo/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais/",
+      "date": "2026-12-06T17:34:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Guardian editorials",
+      "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+      "date": "2026-12-06T17:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "date": "2026-12-06T17:29:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil politica",
+      "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+      "date": "2026-12-06T17:27:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Guardian editorials",
+      "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+      "date": "2026-12-06T17:25:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "Agencia SP",
+      "title": "Governo de SP inaugura Hospital MÃE, com mais de 90 leitos, e reforça atendimento a gestantes na Baixada",
+      "url": "https://www.agenciasp.sp.gov.br/saude/governo-de-sp-inaugura-maior-complexo-materno-infantil-da-baixada-santista-2/",
+      "date": "2026-12-06T17:23:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Saiba quanto vai ganhar o campeão da Copa do Brasil",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/saiba-quanto-vai-ganhar-o-campeao-da-copa-do-brasil/",
+      "date": "2026-12-06T17:20:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
+      "date": "2026-12-06T17:18:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+      "date": "2026-12-06T17:18:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Gleisi cobra votação de MP que proíbe bets e cita aumento do consumo das famílias",
+      "url": "https://www.infomoney.com.br/politica/gleisi-cobra-votacao-mp-proibicao-bets/",
+      "date": "2026-12-06T17:17:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Pesquisas em Fatecs usam IA para prevenir incêndios, detectar Alzheimer e proteger abelhas",
+      "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/pesquisas-em-fatecs-usam-ia/",
+      "date": "2026-12-06T17:11:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer",
+      "url": "https://www.infomoney.com.br/politica/lula-diz-que-governo-promove-ajustes-no-orcamento-para-brasil-voltar-a-crescer/",
+      "date": "2026-12-06T17:10:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
+      "date": "2026-12-06T17:09:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
+      "url": "https://www.france24.com/en/video/20261206-replay-rapha%C3%ABl-glucksmann-holds-major-rally-in-paris-full-speech",
+      "date": "2026-12-06T17:08:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028",
+      "date": "2026-12-06T17:08:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -338,10 +814,40 @@
     },
     {
       "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "date": "2026-12-06T16:49:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "BBC Brasil",
       "title": "Por que não existe uma palavra para 'por favor' nas línguas nórdicas",
       "url": "https://www.bbc.com/portuguese/articles/c6ewv717pd5wo",
       "date": "2026-12-06T16:48:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+      "date": "2026-12-06T16:45:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+      "date": "2026-12-06T16:45:33+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -352,6 +858,16 @@
       "title": "Mega-Sena: prêmio no Ceará renderia até R$ 1,2 milhão por mês; veja CDB e Tesouro",
       "url": "https://www.infomoney.com.br/consumo/mega-sena-premio-ceara-128-milhoes-quanto-rende-poupanca-cdb-tesouro/",
       "date": "2026-12-06T16:44:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Commission says Manchester City officials misled inquiry into club finances",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+      "date": "2026-12-06T16:43:23+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4197,45 +4713,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "kob.com",
-      "title": "Luigi Mangione says he  not a hero , apologizes for killing UnitedHealthcare CEO",
-      "url": "https://www.kob.com/ap-top-news/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
-      "date": "2026-12-05T21:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "wthr.com",
-          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.wthr.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
-          "date": "2026-12-05T21:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "10tv.com",
-          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.10tv.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
-          "date": "2026-12-05T21:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "kens5.com",
-          "title": "Luigi Mangione says he  not a hero  and apologizes for killing UnitedHealthcare CEO",
-          "url": "https://www.kens5.com/article/news/nation-world/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo-sentencing-letter/507-5ecc1f18-ed19-481a-b2fb-7c90b7731f58",
-          "date": "2026-12-05T21:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "SCMP",
-          "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
-          "date": "2026-12-05T19:40:59+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "N5",
       "source": "otempo.com.br",
       "title": "Juiz de Fora atualiza estado de saúde dos feridos",
@@ -5028,321 +5505,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Homem está em estado grave após ser baleado por agente do ICE no Texas",
-      "url": "https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/",
-      "date": "2026-12-05T19:12:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-      "date": "2026-12-05T19:09:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Massive fire engulfs two warehouses in St Louis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-      "date": "2026-12-05T19:06:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Governo de SP leva atendimento de ouvidoria à Praça da República neste domingo (6)",
-      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/governo-de-sp-leva-atendimento-de-ouvidoria-a-praca-da-republica-neste-domingo-6/",
-      "date": "2026-12-05T19:03:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Como o desaparecimento de Agatha Christie se tornou seu maior mistério",
-      "url": "https://www.bbc.com/portuguese/articles/c6n4k285ez35o",
-      "date": "2026-12-05T19:01:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Lula fará live neste domingo sob expectativa de anunciar ministros",
-      "url": "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/",
-      "date": "2026-12-05T19:01:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-      "date": "2026-12-05T19:00:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-      "date": "2026-12-05T19:00:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-      "date": "2026-12-05T18:58:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Houthis ameaçam atacar Aramco e Torre Faisaliah se Arábia Saudita atingir Sanaa",
-      "url": "https://www.infomoney.com.br/mundo/houthis-ameacam-atacar-aramco-e-torre-faisaliah-se-arabia-saudita-atingir-sanaa/",
-      "date": "2026-12-05T18:57:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Kit Mega da Virada: como jogar e (sonhar) com prêmio de R$ 1 bilhão",
-      "url": "https://www.infomoney.com.br/mercados/mega-da-virada-2026-premio-1-bilhao/",
-      "date": "2026-12-05T18:57:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-      "date": "2026-12-05T18:55:01+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Urna eletrônica ou cédula em papel? Em Gâmbia, voto é com bolinha de gude",
-      "url": "https://www.infomoney.com.br/mundo/urna-eletronica-ou-cedula-em-papel-em-gambia-voto-e-com-bolinha-de-gude/",
-      "date": "2026-12-05T18:35:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Gonet e PF jogam juntos para adiar exame da suspeição de ministros",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/gonet-e-pf-jogam-juntos-para-adiar-exame-da-suspeicao-de-ministros.shtml",
       "date": "2026-12-05T18:35:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "“Guerreiros de fim de semana”: treinar só no sábado e domingo funciona?",
-      "url": "https://www.infomoney.com.br/saude/exercicios-fim-de-semana-risco-264-doencas/",
-      "date": "2026-12-05T18:31:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Moraes pede vista em julgamento sobre escola cívico-militar",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
-      "date": "2026-12-05T18:27:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Criptografia sob pressão: Itália pede que empresas se preparem para mudanças",
-      "url": "https://www.infomoney.com.br/mercados/italia-recomenda-criptografia-pos-quantica/",
-      "date": "2026-12-05T18:22:58+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "O experimento que tentou criar um 'supercão' — e por que fracassou",
-      "url": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o",
-      "date": "2026-12-05T18:18:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Yemen: Saudi coalition launches operation against Houthis",
-      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-05T18:17:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
-      "date": "2026-12-05T18:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Projeto Mais Médicos Especialistas supera meta e chega a mais de 2 mil contratos",
-      "url": "https://www.infomoney.com.br/brasil/projeto-mais-medicos-especialistas-supera-meta-e-chega-a-mais-de-2-mil-contratos/",
-      "date": "2026-12-05T18:08:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Google e Mozilla vão abandonar padrão de criptografia após alerta de agência",
-      "url": "https://www.infomoney.com.br/mercados/google-mozilla-abandonam-criptografia-p256/",
-      "date": "2026-12-05T17:58:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Verão e festas de final de ano exigem dos idosos atenção redobrada com a hidratação",
-      "url": "https://www.agenciasp.sp.gov.br/saude/verao-e-festas-de-final-de-ano-exigem-dos-idosos-atencao-redobrada-com-a-hidratacao/",
-      "date": "2026-12-05T17:50:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Catar perde bilhões com crise em Ormuz e prevê atrasos em projetos de gás",
-      "url": "https://www.infomoney.com.br/mundo/catar-perdas-bilhoes-crise-estreito-ormuz/",
-      "date": "2026-12-05T17:49:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-      "url": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo",
-      "date": "2026-12-05T17:47:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Comitiva da líder da oposição na Venezuela é alvo de pedras e garrafas",
-      "url": "https://www.infomoney.com.br/mundo/comitiva-da-lider-da-oposicao-na-venezuela-e-alvo-de-pedras-e-garrafas/",
-      "date": "2026-12-05T17:45:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-      "date": "2026-12-05T17:42:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
-      "date": "2026-12-05T17:34:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
-      "url": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o",
-      "date": "2026-12-05T17:33:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-      "date": "2026-12-05T17:15:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "New York City chef dies after being beaten by youths in subway station",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
-      "date": "2026-12-05T17:09:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Atlas mapeia manguezais do Pará e orienta preservação ambiental",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/atlas-mapeia-manguezais-do-para-e-orienta-preservacao-ambiental",
-      "date": "2026-12-05T17:08:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5771,46 +5938,6 @@
       "title": "A herança do Lula 3     ",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/a-heranca-do-lula-3.shtml",
       "date": "2026-12-03T20:46:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Tribunais do Crime: a ponta do iceberg",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/gabriel-feltran/2026/12/tribunais-do-crime-a-ponta-do-iceberg.shtml",
-      "date": "2026-12-03T19:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Guardian editorials",
-      "title": "The Guardian view on prisons: ministers must push back against Tory expansion plans | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-prisons-ministers-must-push-back-against-tory-expansion-plans",
-      "date": "2026-12-03T18:54:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Guardian editorials",
-      "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
-      "date": "2026-12-03T18:54:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Quem pode avançar na vida acadêmica?",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/priscilla-bacalhau/2026/12/quem-pode-avancar-na-vida-academica.shtml",
-      "date": "2026-12-03T18:27:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
