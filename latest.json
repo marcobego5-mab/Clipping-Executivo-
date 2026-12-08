@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-08T11:47:43.330952+00:00",
-  "start": "2026-12-07T11:47:43.330952+00:00",
+  "cutoff": "2026-12-08T12:00:22.535484+00:00",
+  "start": "2026-12-07T12:00:22.535484+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6251"
+      "error": "not well-formed (invalid token): line 1, column 8346"
     },
     {
       "source": "Anvisa",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 500: 500 Service unavailable (with message)"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,79 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 681,
-  "cluster_count": 678,
+  "raw_count": 690,
+  "cluster_count": 687,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Top Chinese astronomers investigated over paid access to world’s largest telescope",
+      "url": "https://www.scmp.com/news/china/science/article/3377318/top-chinese-astronomers-investigated-over-paid-access-worlds-largest-telescope",
+      "date": "2026-12-08T12:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Soldado dos EUA vai a julgamento por apostas na destituição de Maduro",
+      "url": "https://www.infomoney.com.br/mundo/soldado-dos-eua-vai-a-julgamento-por-apostas-na-destituicao-de-maduro/",
+      "date": "2026-12-08T11:59:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Minério cai com enfraquecimento das expectativas de novos estímulos na China",
+      "url": "https://www.infomoney.com.br/mercados/minerio-cai-com-enfraquecimento-das-expectativas-de-novos-estimulos-na-china/",
+      "date": "2026-12-08T11:57:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Green group warns bottle return machines could add HK$1.2 to price of drinks",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377322/green-group-warns-bottle-return-machines-could-add-hk12-price-drinks",
+      "date": "2026-12-08T11:57:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Austrália prende homem acusado de reunir informações em suposta espionagem chinesa",
+      "url": "https://www.infomoney.com.br/mundo/australia-prende-homem-acusado-de-reunir-informacoes-em-suposta-espionagem-chinesa/",
+      "date": "2026-12-08T11:56:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+      "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+      "date": "2026-12-08T11:54:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: Boulos fala a jornalistas após seminário “Governo do Povo”",
+      "url": "https://www.poder360.com.br/poder-governo/ao-vivo-boulos-fala-a-jornalistas-apos-seminario-governo-do-povo/",
+      "date": "2026-12-08T11:48:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -322,6 +392,16 @@
       "title": "Juros e reforma tributária do Brasil são riscos à aviação, diz Iata",
       "url": "https://www.poder360.com.br/poder-economia/juros-e-reforma-tributaria-do-brasil-sao-riscos-a-aviacao-diz-iata/",
       "date": "2026-12-08T11:30:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Grieving South Koreans find comfort in AI 'resurrections' of the deceased",
+      "url": "https://www.france24.com/en/tv-shows/focus/20261208-grieving-south-koreans-find-comfort-in-ai-resurrections-of-the-deceased",
+      "date": "2026-12-08T11:29:32+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -427,6 +507,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’",
+      "url": "https://www.france24.com/en/video/20261208-afd-three-votes-shy-of-taking-power-in-saxony-anhalt-we-haven-t-seen-anything-like-it-since-1945",
+      "date": "2026-12-08T11:14:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
@@ -467,11 +557,31 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "France 24",
+      "title": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
+      "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid",
+      "date": "2026-12-08T11:09:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Tesouro anuncia emissão de primeiro título soberano em iuanes",
       "url": "https://www.infomoney.com.br/mercados/tesouro-anuncia-emissao-de-primeiro-titulo-soberano-em-iuanes/",
       "date": "2026-12-08T11:08:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Syria, two years after Assad's fall: Security, justice, economy top new govt challenges",
+      "url": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges",
+      "date": "2026-12-08T11:07:52+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -492,6 +602,26 @@
       "title": "'Serious concerns' over drone factory expansion plans",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo",
       "date": "2026-12-08T11:07:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Post-war Syria: Economic hardship and security challenges persist",
+      "url": "https://www.france24.com/en/video/20261208-post-war-syria-economic-hardship-and-security-challenges-persist",
+      "date": "2026-12-08T11:06:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Military exemption remains divise issue as Israel's Eisenkot strives to keep coalition together",
+      "url": "https://www.france24.com/en/video/20261208-military-exemption-remains-divise-issue-as-israel-s-eisenkot-strives-to-keep-coalition-together",
+      "date": "2026-12-08T11:03:19+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -587,11 +717,31 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders",
+      "url": "https://www.france24.com/en/video/20261208-opinion-poll-across-eu-trump-putin-netanyahu-among-the-least-popular-leaders",
+      "date": "2026-12-08T10:59:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Méliuz (CASH3) aprova cancelamento de ações adquiridas e novo programa de recompra",
       "url": "https://www.infomoney.com.br/mercados/meliuz-cash3-aprova-cancelamento-das-acoes-e-a-criacao-de-um-novo-programa/",
       "date": "2026-12-08T10:58:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "'New era in astronomy': NASA's new Roman telescope opens its eyes, sees the big picture",
+      "url": "https://www.france24.com/en/video/20261208-new-era-in-astronomy-nasa-s-new-roman-telescope-opens-its-eyes-sees-the-big-picture",
+      "date": "2026-12-08T10:57:17+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -612,6 +762,16 @@
       "title": "Imposto sobre herança: a janela de milhões de dólares que está mobilizando as grandes fortunas brasileiras",
       "url": "https://neofeed.com.br/wealth-management/imposto-sobre-heranca-a-janela-de-milhoes-de-dolares-que-esta-mobilizando-as-grandes-fortunas-brasileiras/",
       "date": "2026-12-08T10:56:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Who is Ulrich Siegmund, the man at the forefront of Germany's far-right surge",
+      "url": "https://www.france24.com/en/video/20261208-who-is-ulrich-siegmund-the-man-at-the-forefront-of-germany-s-far-right-surge",
+      "date": "2026-12-08T10:54:55+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -642,6 +802,16 @@
       "title": "Soaring prices: Can central banks bring inflation under control?",
       "url": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-08T10:52:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Inside the battle to replace Antonio Gutteres as UN President",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261208-inside-the-battle-to-replace-antonio-gutteres-as-un-president",
+      "date": "2026-12-08T10:51:24+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1652,6 +1822,16 @@
       "title": "Marcos eyes ‘pro-Philippines’ successor ahead of Sara Duterte’s impeachment ruling",
       "url": "https://www.scmp.com/week-asia/politics/article/3377251/marcos-eyes-pro-philippines-successor-ahead-sara-dutertes-impeachment-ruling",
       "date": "2026-12-08T07:12:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Two years after Assad’s fall, rebuilding Syria remains a daunting task",
+      "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-syrians-rebuild-largely-on-their-own",
+      "date": "2026-12-08T07:04:51+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6546,96 +6726,6 @@
       "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
       "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
       "date": "2026-12-07T12:00:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Yuan bonds edge ahead of euro market to become second largest in world",
-      "url": "https://www.scmp.com/business/banking-finance/article/3377115/yuan-bonds-edge-ahead-euro-market-become-second-largest-world",
-      "date": "2026-12-07T12:00:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Family of British table football champion held by ICE criticise lack of support from UK",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/07/british-table-football-champion-callum-oakes-detained-ice",
-      "date": "2026-12-07T11:57:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "IGP-DI sobe mais que o esperado em novembro; alta de alimentos é destaque, diz FGV",
-      "url": "https://www.infomoney.com.br/economia/igp-di-sobe-mais-que-o-esperado-em-novembro-alta-de-alimentos-e-destaque-diz-fgv/",
-      "date": "2026-12-07T11:55:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-      "date": "2026-12-07T11:53:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Germany jails man for murder in ‘white tiger’ online sadism case",
-      "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
-      "date": "2026-12-07T11:53:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
-      "date": "2026-12-07T11:52:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo",
-      "date": "2026-12-07T11:52:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
-      "date": "2026-12-07T11:52:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "What do Australian teenagers think of the social media ban one year on?",
-      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
-      "date": "2026-12-07T11:51:28+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
