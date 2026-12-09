@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-09T11:56:39.463320+00:00",
-  "start": "2026-12-08T11:56:39.463320+00:00",
+  "cutoff": "2026-12-09T12:20:33.709442+00:00",
+  "start": "2026-12-08T12:20:33.709442+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6251"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,203 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 876,
-  "cluster_count": 863,
+  "raw_count": 885,
+  "cluster_count": 872,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Não tem ‘imposto da internet’. Tem imposto do Elon Musk”, diz Boulos",
+      "url": "https://www.poder360.com.br/poder-governo/nao-tem-imposto-da-internet-tem-imposto-do-elon-musk-diz-boulos/",
+      "date": "2026-12-09T12:19:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Dólar hoje recua antes de decisões de juros no Brasil e nos Estados Unidos",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
+      "date": "2026-12-09T12:18:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Saiba quanto o Palmeiras pode ganhar na Copa Intercontinental",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/saiba-quanto-o-palmeiras-pode-ganhar-na-copa-intercontinental/",
+      "date": "2026-12-09T12:16:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Se Lula fizer tudo que o mercado quer é estelionato eleitoral, diz Cajado",
+      "url": "https://www.poder360.com.br/poder-congresso/se-lula-fizer-tudo-que-o-mercado-quer-e-estelionato-eleitoral-diz-cajado/",
+      "date": "2026-12-09T12:12:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ibovespa Futuro oscila com foco em Copom, Fed e tramitação do pacote fiscal",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-foco-em-copom-fed-e-tramitacao-do-pacote-fiscal/",
+      "date": "2026-12-09T12:11:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "PM de São Paulo realiza operação contra lavagem de dinheiro do jogo do bicho em três estados",
+      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sao-paulo-realiza-operacao-contra-lavagem-de-dinheiro-do-jogo-do-bicho-em-tres-estados/",
+      "date": "2026-12-09T12:11:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Valdemar vai aos EUA tentar trazer Flávio Bolsonaro de volta ao Brasil",
+      "url": "https://www.infomoney.com.br/politica/valdemar-vai-aos-eua-tentar-trazer-flavio-bolsonaro-de-volta-ao-brasil/",
+      "date": "2026-12-09T12:07:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong mother who took cocaine near newborn must stay in drug treatment centre",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377459/hong-kong-mother-who-took-cocaine-near-newborn-must-stay-drug-treatment-centre",
+      "date": "2026-12-09T12:03:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Excitement across Cardiff as city braces for long-awaited Fury v Joshua title fight",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/cardiff-anthony-joshua-tyson-fury-fight-boxing",
+      "date": "2026-12-09T12:00:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: Lula participa de cerimônia sobre combate ao feminicídio",
+      "url": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-de-cerimonia-sobre-combate-ao-feminicidio/",
+      "date": "2026-12-09T12:00:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Medidas para conter alta do BPC falham e benefício volta a crescer",
+      "url": "https://www.poder360.com.br/poder-governo/medidas-para-conter-alta-do-bpc-falham-e-beneficio-volta-a-crescer/",
+      "date": "2026-12-09T12:00:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: Jorge Oliveira toma posse como ministro do TCU",
+      "url": "https://www.poder360.com.br/poder-justica/ao-vivo-jorge-oliveira-toma-posse-como-ministro-do-tcu/",
+      "date": "2026-12-09T12:00:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: Andrei e Janja participam de evento sobre jovens no meio digital",
+      "url": "https://www.poder360.com.br/poder-governo/ao-vivo-andrei-e-janja-participam-de-evento-sobre-jovens-no-meio-digital/",
+      "date": "2026-12-09T12:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Western ‘double standards’ hinder China’s anti-corruption push, Beijing official warns",
+      "url": "https://www.scmp.com/news/china/politics/article/3377448/western-double-standards-hinder-chinas-anti-corruption-push-beijing-official-warns",
+      "date": "2026-12-09T12:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "date": "2026-12-09T12:00:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Esperar o cenário da Bolsa melhorar é comprar no preço errado, diz XP",
+      "url": "https://www.infomoney.com.br/onde-investir/esperar-o-cenario-da-bolsa-melhorar-e-comprar-no-preco-errado-diz-xp/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Stefanini cresce em dólar com IA e consultoria e prepara avanço no Oriente Médio",
+      "url": "https://www.infomoney.com.br/business/stefanini-cresce-em-dolar-com-ia-e-consultoria-e-prepara-avanco-no-oriente-medio/",
+      "date": "2026-12-09T12:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Japanese green tea hojicha has been selected as the flavour of 2027. Will it replace matcha?",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261209-japanese-green-tea-hojicha-has-been-selected-as-the-flavour-of-2027-will-it-replace-matcha",
+      "date": "2026-12-09T11:51:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
+      "date": "2026-12-09T11:49:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N1",
       "source": "Poder360",
@@ -307,11 +497,31 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+      "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
+      "date": "2026-12-09T11:41:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N4",
       "source": "Agencia SP",
       "title": "Região de Rio Preto ganha 1.097 leitos, maior aumento no interior de SP",
       "url": "https://www.agenciasp.sp.gov.br/saude/regiao-de-rio-preto-ganha-1-097-leitos-maior-aumento-no-interior-de-sp/",
       "date": "2026-12-09T11:40:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Nepal: Rebuilding After Disaster",
+      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
+      "date": "2026-12-09T11:36:42+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -332,6 +542,16 @@
       "title": "Rumo, Cosan, WEG, Brava, Cury, São Carlos e mais ações para acompanhar hoje",
       "url": "https://www.infomoney.com.br/mercados/rumo-cosan-weg-brava-cury-sao-carlos-e-mais-acoes-para-acompanhar-hoje/",
       "date": "2026-12-09T11:34:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
+      "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
+      "date": "2026-12-09T11:33:10+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -452,6 +672,16 @@
       "title": "Motiva (MOTV3) registra alta de 3,9% no tráfego de rodovias em novembro",
       "url": "https://www.infomoney.com.br/mercados/motiva-motv3-registra-alta-de-39-no-trafego-de-rodovias-em-novembro/",
       "date": "2026-12-09T11:23:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+      "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+      "date": "2026-12-09T11:23:48+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -8413,146 +8643,6 @@
       "title": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
       "url": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
       "date": "2026-12-08T12:23:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Santos recebe Mutirão de Laudos para pessoas com deficiência nesta quarta-feira (9)",
-      "url": "https://www.agenciasp.sp.gov.br/social/santos-recebe-mutirao-de-laudos-para-pessoas-com-deficiencia-nesta-quarta-feira-9/",
-      "date": "2026-12-08T12:20:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
-      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
-      "date": "2026-12-08T12:16:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Açougueiro argentino suspende venda de carne de pombo após críticas",
-      "url": "https://www.poder360.com.br/poder-internacional/acougueiro-argentino-suspende-venda-de-carne-de-pombo-apos-criticas/",
-      "date": "2026-12-08T12:15:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Vendas do varejo sobem 0,1% em outubro, diz IBGE",
-      "url": "https://www.poder360.com.br/poder-economia/vendas-do-varejo-sobem-01-em-outubro-diz-ibge/",
-      "date": "2026-12-08T12:15:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
-      "date": "2026-12-08T12:13:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Agencia Brasil economia",
-      "title": "Governo amplia renegociação de dívida rural; entenda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-      "date": "2026-12-08T12:11:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Ethiopian athlete, 20, dies with husband named as suspect",
-      "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-08T12:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Em 7 dias, Pará registra 39,7% das queimadas de dezembro de 2025",
-      "url": "https://www.poder360.com.br/poder-sustentavel/em-7-dias-para-registra-397-das-queimadas-de-dezembro-de-2025/",
-      "date": "2026-12-08T12:08:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-      "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-      "date": "2026-12-08T12:00:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Top Chinese astronomers investigated over paid access to world’s largest telescope",
-      "url": "https://www.scmp.com/news/china/science/article/3377318/top-chinese-astronomers-investigated-over-paid-access-worlds-largest-telescope",
-      "date": "2026-12-08T12:00:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Soldado dos EUA vai a julgamento por apostas na destituição de Maduro",
-      "url": "https://www.infomoney.com.br/mundo/soldado-dos-eua-vai-a-julgamento-por-apostas-na-destituicao-de-maduro/",
-      "date": "2026-12-08T11:59:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Far-right politician elected as German state premier for first time since 1945",
-      "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-      "date": "2026-12-08T11:58:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Minério cai com enfraquecimento das expectativas de novos estímulos na China",
-      "url": "https://www.infomoney.com.br/mercados/minerio-cai-com-enfraquecimento-das-expectativas-de-novos-estimulos-na-china/",
-      "date": "2026-12-08T11:57:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Green group warns bottle return machines could add HK$1.2 to price of drinks",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377322/green-group-warns-bottle-return-machines-could-add-hk12-price-drinks",
-      "date": "2026-12-08T11:57:20+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
