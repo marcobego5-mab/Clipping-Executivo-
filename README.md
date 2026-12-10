@@ -90,3 +90,18 @@ de 08h15, cobertura insuficiente e falhas de escrita preservam a página ativa.
 - O workflow de amostra da branch `audit/clipping-executivo-2` produz
   artefatos privados ou públicos conforme a visibilidade do repositório.
   Ele usa permissões de leitura e não instala Pages nem agenda produção.
+
+### Homologação persistente no GitHub
+
+O workflow `.github/workflows/staging-pages.yml` só executa em
+`marcobego5-mab/clipping-executivo-homologacao`. No repositório separado, a
+branch padrão deve conter o workflow, `clipping_v2/`, `scripts/staging.sh` e
+`.python-version`. Configurar Pages com origem **GitHub Actions**. O repositório
+original não precisa de alteração na branch padrão ou nas configurações.
+
+A primeira tentativa está marcada para 08h12 e a recuperação para 08h25 de
+Brasília, de segunda a sexta. O calendário decide se o dia tem edição.
+O job usa runner padrão, guarda evidências em artefatos por 60 dias, recupera
+o checkpoint anterior e só promove uma edição com cobertura suficiente. A
+sonda registra a resposta efetiva após o deploy. A latência de fila, deploy
+e CDN pode ultrapassar 08h15.
