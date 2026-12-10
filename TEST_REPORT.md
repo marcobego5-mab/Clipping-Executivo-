@@ -1,0 +1,53 @@
+# Relatório de testes executados
+
+Data UTC 10/12/2026. Repositório `marcobego5-mab/Clipping-Executivo-`, commit `8ec81668d5f7482d534db35c7e6fbb8276ddce73`, branch local `audit/clipping-executivo-2`. Python 3.12.14. Nenhum workflow novo foi disparado. O coletor foi executado em duas cópias descartáveis dos artefatos rastreados. A execução em rede fez apenas consultas públicas implementadas pelo protótipo.
+
+| Teste executado | Procedimento | Resultado observado |
+|---|---|---|
+| Integridade do checkout | `git fsck --no-dangling`, `python3 -m json.tool latest.json`, SQLite somente leitura com `PRAGMA integrity_check` | Git e JSON saíram com 0; SQLite respondeu `ok`. Base de referência com 5.637 linhas. |
+| Coleta em rede | `time python3 coletor.py >stdout.json` em cópia nova, com rede habilitada | Exit 0, 53,672 s (34,658 s user), corte 11:19:10 UTC. 29 OK, quatro vazias e 13 erros. Foram escritos 821 candidatos brutos e 816 grupos. Os 13 erros foram cinco 404, um 403, um 503 e seis erros de XML. A tabela de fontes no [AUDIT.md](AUDIT.md) inclui todos os resultados. |
+| Rede inacessível | `python3 coletor.py >stdout.json` em cópia nova no sandbox sem acesso de rede | Exit 1. As 46 fontes responderam com `[Errno 1] Operation not permitted`. O novo JSON recebeu corte 11:19:04 UTC e incluiu 711 candidatos armazenados, 707 grupos. Os hashes do JSON e do SQLite mudaram mesmo com a falha. |
+| Atom com `self` antes de `alternate` | Fixture com entrada titulada A, links absolutos e data atom `published` | Saiu a URL do feed, `https://example.org/feed`, em vez de `https://example.org/a`. |
+| Atom apenas com `updated` | Fixture com link válido, `updated=2026-12-09T10:00:00Z` | Retornou `2026-12-09T10:00:00+00:00` como `published`. |
+| Data sem fuso | Fixture RSS com URL válida e `pubDate=2026-12-09T10:00:00` | Zero itens, `empty`, sem motivo do descarte no status. |
+| Data inválida em feed misto | Fixture RSS com dois itens válidos nos outros campos e datas `2026-12-09T10:00:00Z` e `invalid` | Um item, status `ok`, sem contador de rejeição. |
+| Mesmo evento em português e inglês | `cluster()` sobre “Copom mantém Selic em 15% na última reunião do ano” e “Brazil central bank holds benchmark rate at 15%” | Dois grupos sem relacionados. |
+| Fatos incompatíveis | `cluster()` sobre “Banco Central mantém a taxa de juros em 15 por cento nesta quarta-feira” e o mesmo título com 16 | Um grupo com um relacionado. Resultado reduzido ao título de 15 como representante. |
+| Tema e região | `cluster()` sobre “Hospital recebe investimento estadual”, módulo inicial N4 | Módulo final N5. |
+| Push concorrente | Repositório bare local, dois clones com base comum, commits divergentes em `main`. Push de B, seguido pelo push de A. | Segundo push rejeitado com `main -> main (fetch first)` e exit 1. Nenhum remoto externo. |
+| Histórico de execução | API pública de runs do workflow com `per_page=100`; inspeção de jobs dos runs `48504540242` e `47326169651`; leitura do log do job `145018381978` | 90 runs de 03/12 11:46:15 UTC a 10/12 08:25:55 UTC. 85 agendados com sucesso, quatro pushes com sucesso, um push com falha. Na falha, `Collect` passou e `Persist public metadata` falhou em non-fast-forward. |
+| URL pública do site | GET sem credencial na URL padrão e no endpoint de configuração do Pages | Ambos retornaram 404. Domínio próprio e configuração administrativa não verificados. |
+
+## Reprodução
+
+Executar a partir da raiz do checkout auditado. O modo em rede depende dos status e do conteúdo publicados pelas fontes no momento da execução. Repetir a verificação de indisponibilidade em ambiente sem egress, sem simular uma falha da produção.
+
+```bash
+tmp_dir=$(mktemp -d)
+cp coletor.py news.sqlite latest.json "$tmp_dir"
+(
+  cd "$tmp_dir" || exit
+  sha256sum latest.json news.sqlite
+  time python3 coletor.py >stdout.json
+  result=$?
+  sha256sum latest.json news.sqlite
+  exit "$result"
+)
+```
+
+Os casos unitários usaram `unittest.mock.patch.object(coletor, 'get', return_value=xml.encode())` e chamaram `rss(('N2','fixture','https://example.org/feed'))`. Para os testes de agrupamento, os candidatos tinham URLs diferentes (`https://example.org/1` e `/2`), data `2026-12-09T10:00:00+00:00`, `date_kind='published'` e módulo inicial N2, exceto o caso de região. A reprodução de push usa apenas clones descartáveis; o erro foi comparado com o log real.
+
+| Artefato | SHA-256 |
+|---|---|
+| Referência, latest.json | `6595292d714e6b1870ad5267ac6bdcb9ec7d78eabd2d37f8bdc480a1ecfbe45f` |
+| Referência, news.sqlite | `33d9b092c3a58086fbcaa3b005301f1be3966aaaaa6673bb9df7fc9b204e8533` |
+| Rede, latest.json | `6eea0cea5e747324c213186a1f0374ad9d50543a21deef911c5c2b76ed4fe0aa` |
+| Rede, news.sqlite | `c7fc497a6af36e737be013f8549748615cfabe4d936f2d4b2b5047de822ea0c2` |
+| Sem rede, latest.json | `9418ee51e40e64d6106f3f0d2cc9b1bfda7f28b8f1a07fe98ad42c2cd5384d14` |
+| Sem rede, news.sqlite | `35b0be085f336c43719bfcdca7001dbcb7bc266fcde8ce0b103be45a93db5f58` |
+
+O histórico de runs está acessível na [API do workflow](https://api.github.com/repos/marcobego5-mab/Clipping-Executivo-/actions/workflows/coleta.yml/runs?per_page=100). Evidências de passos nos jobs [145018381978](https://github.com/marcobego5-mab/Clipping-Executivo-/actions/runs/47326169651/job/145018381978) e [149006938882](https://github.com/marcobego5-mab/Clipping-Executivo-/actions/runs/48504540242/job/149006938882). Os horários de criação dos runs não identificam sozinhos qual expressão cron foi disparada, logo não permitem computar a latência individual de cada cron.
+
+## Verificações pendentes para a implementação
+
+Não houve teste de artigo integral, instalação ou benchmark dos componentes propostos, validação de uma edição em português ou deploy. As páginas das ferramentas citadas em ARCHITECTURE.md foram consultadas por HTTP com retorno 200. A viabilidade operacional e editorial depende dos testes do ROADMAP.md. As fixtures documentam falhas reproduzíveis do código atual, sem estimar precisão ou recall na produção.
