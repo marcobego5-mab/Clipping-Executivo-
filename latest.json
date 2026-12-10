@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-10T03:58:39.030842+00:00",
-  "start": "2026-12-09T03:58:39.030842+00:00",
+  "cutoff": "2026-12-10T06:00:40.149733+00:00",
+  "start": "2026-12-09T06:00:40.149733+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 37
+      "count": 39
     },
     {
       "source": "Guardian World",
@@ -89,13 +89,13 @@
     },
     {
       "source": "France 24",
-      "status": "ok",
-      "count": 24
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "DW",
       "status": "ok",
-      "count": 146
+      "count": 147
     },
     {
       "source": "SCMP",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -233,9 +233,229 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 875,
-  "cluster_count": 871,
+  "raw_count": 880,
+  "cluster_count": 876,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s Peng Liyuan makes rare public appearance in military uniform",
+      "url": "https://www.scmp.com/news/china/politics/article/3377522/chinas-peng-liyuan-makes-rare-public-appearance-military-uniform",
+      "date": "2026-12-10T06:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
+      "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-10T05:46:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Battle of Hong Kong: how 18 days of fighting with Japan unfolded in 1941 – SCMP archive",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377273/battle-hong-kong-how-18-days-fighting-japan-unfolded-1941-scmp-archive",
+      "date": "2026-12-10T05:45:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "What part did ChatGPT play in Canadian mass shooting?",
+      "url": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-10T05:43:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+      "date": "2026-12-10T05:38:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China releases rare footage of high-risk Y-20 heavy transport aircraft test flights",
+      "url": "https://www.scmp.com/news/china/military/article/3377538/china-releases-rare-footage-high-risk-y-20-heavy-transport-aircraft-test-flights",
+      "date": "2026-12-10T05:30:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Is Lebanon’s political system reaching breaking point?",
+      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
+      "date": "2026-12-10T05:24:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+      "date": "2026-12-10T05:19:46+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong firms expect revenue growth and more AI investment in 2027, survey finds",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377535/hong-kong-firms-expect-revenue-growth-and-more-ai-investment-2027-survey-finds",
+      "date": "2026-12-10T05:18:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+      "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+      "date": "2026-12-10T05:06:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong’s Medical Council to speed up handling of complaints under revised law",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377530/hong-kongs-medical-council-speed-handling-complaints-under-revised-law",
+      "date": "2026-12-10T05:04:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+      "date": "2026-12-10T05:03:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+      "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+      "date": "2026-12-10T05:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
+      "date": "2026-12-10T05:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "First gas exploration licence in more than a decade approved by NSW government",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+      "date": "2026-12-10T04:52:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
+      "url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
+      "date": "2026-12-10T04:38:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Ecuador seizes crocodiles used to ‘disappear’ victims at gang torture house",
+      "url": "https://www.scmp.com/news/world/americas/article/3377521/ecuador-seizes-crocodiles-used-disappear-victims-gang-torture-house",
+      "date": "2026-12-10T04:24:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
+      "url": "https://www.poder360.com.br/poder-congresso/senado-adia-pec-fiscal-que-reduz-corte-em-emendas-e-flexibiliza-5-x-2/",
+      "date": "2026-12-10T04:16:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+      "date": "2026-12-10T04:08:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+      "date": "2026-12-10T04:07:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Colombia president says he was targeted by drone strike",
+      "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-10T04:04:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377517/unauthorised-uk-atm-withdrawals-hong-kong-accounts-not-cyberattacks-hkma-says",
+      "date": "2026-12-10T03:58:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "Al Jazeera",
@@ -778,6 +998,16 @@
     },
     {
       "module": "N2",
+      "source": "BBC World",
+      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo",
+      "date": "2026-12-10T00:30:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "SCMP",
       "title": "A shot in the dark: what goes on inside Hong Kong’s illicit business of beauty injections",
       "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377484/shot-dark-what-goes-inside-hong-kongs-illicit-business-beauty-injections",
@@ -792,6 +1022,16 @@
       "title": "Especialistas dizem que decisão do Copom “já era esperada”",
       "url": "https://www.poder360.com.br/poder-economia/especialistas-dizem-que-decisao-do-copom-ja-era-esperada/",
       "date": "2026-12-10T00:29:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
+      "date": "2026-12-10T00:28:17+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -822,6 +1062,16 @@
       "title": "Dia de Sorte: confira o resultado do concurso 1368 sorteado nesta quarta (9)",
       "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1368-sorteado-nesta-quarta-9/",
       "date": "2026-12-10T00:27:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "What can Germany's far-right AfD do with its new power in the east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+      "date": "2026-12-10T00:26:50+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1172,6 +1422,16 @@
       "title": "Gilberto Gil recebe da USP título de doutor honoris causa",
       "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
       "date": "2026-12-09T23:11:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo",
+      "date": "2026-12-09T23:09:13+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -8233,216 +8493,6 @@
       "title": "Scotland's climate risk outpacing preparedness, advisors warn",
       "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
       "date": "2026-12-09T06:04:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-      "date": "2026-12-09T06:00:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "date": "2026-12-09T06:00:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-      "date": "2026-12-09T05:54:58+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "India news: Cyclone Kaani likely to intensify",
-      "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-09T05:52:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-      "date": "2026-12-09T05:46:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
-      "date": "2026-12-09T05:37:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
-      "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
-      "date": "2026-12-09T05:12:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Nancy Pelosi bids farewell to the House",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
-      "date": "2026-12-09T05:07:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-      "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-      "date": "2026-12-09T05:03:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Elderly driver arrested after knocking down pedestrian, causing serious injury",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377387/elderly-driver-arrested-after-knocking-down-pedestrian-causing-serious-injury",
-      "date": "2026-12-09T05:02:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "US AI cracks: why foreign investors are warming to China’s tech sector again",
-      "url": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
-      "date": "2026-12-09T05:00:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-      "date": "2026-12-09T05:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-      "date": "2026-12-09T05:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-      "date": "2026-12-09T04:45:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
-      "date": "2026-12-09T04:34:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-      "date": "2026-12-09T04:31:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Protests hit Canada over bill to speed major projects",
-      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-      "date": "2026-12-09T04:25:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-      "date": "2026-12-09T04:23:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-      "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-09T04:21:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Ocean Park’s deficit up 40% to HK$385 million on back of lower investment income",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377377/ocean-parks-deficit-40-hk385-million-back-lower-investment-income",
-      "date": "2026-12-09T04:02:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign",
-      "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
-      "date": "2026-12-09T04:00:10+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
