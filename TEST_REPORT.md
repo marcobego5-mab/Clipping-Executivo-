@@ -88,3 +88,28 @@ externos. O período de dez dias úteis, a validação de termos e as metas de
 cobertura continuam pendentes. O parser inicial usa a biblioteca padrão e
 rejeita XML malformado explicitamente. A avaliação de Feedparser com feeds
 reais continua como opção se a recuperação de XML for necessária.
+
+## Homologação de uma edição real
+
+Em 10/12/2026 a CLI iniciou a coleta às 12:20:43 UTC e verificou três dos
+três feeds de homologação da Agência Brasil. Cada feed retornou dez itens,
+sem registros descartados. A edição aplicou o corte de 11:00 UTC e
+publicou 12 manchetes, quatro por editoria. O endpoint oficial SGS 432
+forneceu Meta Selic de 13,75% a.a. para 09/12/2026. A edição estática foi
+gravada às 12:21:32 UTC. O ID do manifesto foi
+`8fc5950b081aeeca8ba85f3739cee54e65976b80df0f5144106199db7dfd0f5a`.
+
+Às 12:22:01 UTC a sonda leu por HTTP a página inicial e confirmou o hash do
+manifesto. A verificação registrou 4.021,72 segundos após 08h15 de Brasília.
+A amostra foi iniciada manualmente após o horário alvo. O gateway de prévia
+Cloud respondeu 401 ao acesso sem autenticação. A verificação funcional foi
+feita no servidor HTTP interno. Links externos foram validados quanto ao
+formato e domínio aprovado, sem requisições ao corpo das matérias.
+
+`python3 -m unittest discover -s tests -v` executou 16 testes locais.
+Os novos casos cobriram segunda-feira, feriado, atualização 304, cobertura
+parcial, falha total, datas fora da janela, divergência de valores e
+entidades, publicação antecipada, reprocessamento, falha de gravação e
+rollback. A pontualidade de uma rotina agendada, os dez dias úteis de coleta,
+os 20 dias úteis de publicação e a avaliação rotulada de deduplicação
+continuam pendentes.

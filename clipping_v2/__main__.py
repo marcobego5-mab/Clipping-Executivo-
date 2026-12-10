@@ -5,12 +5,13 @@ import hashlib
 import json
 import os
 from contextlib import closing
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 import sqlite3
 from urllib.parse import urlsplit
 
 from .collection import collect
+from .edition import BRASILIA, TARGET, choose, publish, selic, window
 
 
 ROOT = Path(__file__).resolve().parent
@@ -171,19 +172,43 @@ def main():
     collection.add_argument("--catalog", type=Path, default=ROOT / "sources.json")
     collection.add_argument("--budget", type=int, default=60)
     collection.add_argument("--timeout", type=int, default=8)
+    collection.add_argument("--host-delay", type=int, default=10)
+    edition = commands.add_parser("edition")
+    edition.add_argument("--report", type=Path, required=True)
+    edition.add_argument("--site", type=Path, required=True)
+    edition.add_argument("--date", type=date.fromisoformat)
+    rollback = commands.add_parser("rollback")
+    rollback.add_argument("--date", type=date.fromisoformat, required=True)
+    rollback.add_argument("--site", type=Path, required=True)
     args = parser.parse_args()
     try:
         if args.command == "import-legacy":
             result = import_snapshot(args.legacy, args.state, args.catalog)
         elif args.command == "replay":
             result = replay(args.state, args.snapshot, args.as_of)
-        else:
-            if not 1 <= args.budget <= 480 or not 1 <= args.timeout <= 30:
-                raise ValueError("Use orçamento de 1 a 480 s e timeout de 1 a 30 s")
+        elif args.command == "collect":
+            if not 1 <= args.budget <= 480 or not 1 <= args.timeout <= 30 or not 10 <= args.host_delay <= 60:
+                raise ValueError("Use orçamento de 1 a 480 s, timeout de 1 a 30 s e intervalo por host de 10 a 60 s")
             result = collect(
                 args.state, catalog(args.catalog), datetime.now(timezone.utc),
-                args.budget, args.timeout,
+                args.budget, args.timeout, args.host_delay,
             )
+        elif args.command == "edition":
+            now = datetime.now(timezone.utc)
+            local_now = now.astimezone(BRASILIA)
+            day = args.date or local_now.date()
+            if day > local_now.date() or (day == local_now.date() and local_now.time() < TARGET):
+                raise ValueError("Publicação anterior a 08h15 de Brasília")
+            data = None
+            if not (args.site / "editions" / day.isoformat() / "manifest.json").is_file():
+                report = json.loads(args.report.read_text(encoding="utf-8"))
+                data = choose(report, day, now)
+                data["collection_sha256"] = digest(report)
+                _, cutoff = window(day)
+                data["indicator"] = selic(cutoff, now)
+            result = publish(args.site, data, day, datetime.now(timezone.utc))
+        else:
+            result = publish(args.site, None, args.date, datetime.now(timezone.utc), rollback=True)
     except (OSError, sqlite3.Error, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"Erro: {error}\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))

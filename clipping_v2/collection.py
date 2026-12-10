@@ -9,7 +9,7 @@ import json
 import re
 import socket
 import sqlite3
-from time import monotonic
+from time import monotonic, sleep
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -176,7 +176,7 @@ def fetch(url, previous, now, timeout, deadline):
         return {"status": "timeout" if isinstance(reason, socket.timeout) else "transport_error"}
 
 
-def collect(state, sources, now, budget, timeout):
+def collect(state, sources, now, budget, timeout, host_delay=0):
     deadline = monotonic() + budget
     report = []
     with closing(sqlite3.connect(state)) as db:
@@ -192,6 +192,7 @@ def collect(state, sources, now, budget, timeout):
                 revision INTEGER NOT NULL, PRIMARY KEY (source_id, url)
             )""")
         deferred_hosts = {}
+        last_request = {}
         for saved in db.execute("SELECT url, retry_at FROM feed_state WHERE retry_at IS NOT NULL"):
             host = urlsplit(saved["url"]).hostname
             until = parse_date(saved["retry_at"])
@@ -218,7 +219,14 @@ def collect(state, sources, now, budget, timeout):
                 report.append({**result, "status": "deferred", "retry_at": until.isoformat()})
                 continue
 
-            outcome = fetch(url, previous, now, min(remaining, timeout), deadline)
+            delay = last_request.get(host, float("-inf")) + host_delay - monotonic()
+            if delay >= remaining:
+                report.append({**result, "status": "budget_exhausted"})
+                continue
+            if delay > 0:
+                sleep(delay)
+            last_request[host] = monotonic()
+            outcome = fetch(url, previous, now, min(deadline - monotonic(), timeout), deadline)
             success = outcome["status"] in {"ok", "empty", "not_modified"}
             failures = 0 if success else (previous["failures"] if previous else 0) + 1
             if outcome["status"] in {"timeout", "transport_error"}:
@@ -241,6 +249,8 @@ def collect(state, sources, now, budget, timeout):
                      failures, outcome.get("retry_at"), outcome["status"], revision + 1, revision),
                 ).rowcount
             if updated:
+                if outcome["status"] == "not_modified":
+                    outcome["cached_items"] = cached
                 cached_urls = {item["url"] for item in cached}
                 report.append({
                     **result, **outcome, "cached_count": len(items),

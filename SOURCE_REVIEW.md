@@ -34,3 +34,18 @@ de substitutas homologadas. Usar um catálogo de homologação separado e guarda
 os manifestos de dez dias úteis. O status 304 conta como verificação HTTP.
 O frescor editorial usa a data dos itens, sem considerar uma resposta 304
 como chegada de conteúdo. A triagem não substitui essa medição.
+
+## Catálogo da primeira homologação
+
+Ativados somente em `clipping_v2/staging_sources.json` os feeds de política,
+economia e saúde da Agência Brasil. Os três responderam 200 com MIME RSS
+na verificação e retornaram dez itens cada na coleta da CLI. O
+[robots.txt](https://agenciabrasil.ebc.com.br/robots.txt) permite os caminhos
+RSS e indica `Crawl-delay: 10`. O coletor espaça consultas no mesmo host
+em pelo menos dez segundos por execução. A edição usa apenas título,
+metadados, link e atribuição, conforme os
+[termos referenciados pela EBC](https://www.ebc.com.br/termos-de-uso-e-condicoes-gerais-do-portal-da-ebc).
+A homologação inicial cobre três editorias com uma única organização
+jornalística. Diversificar fontes e validar as editorias restantes ainda é
+critério de promoção. O indicador segue a licença e a referência da
+[série SGS 432](https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom).

@@ -48,3 +48,45 @@ Para 429 e outros HTTP transitórios, uma nova execução respeita o prazo de
 `Retry-After` ou o backoff persistido. Restrições, URLs indisponíveis e
 redirecionamentos exigem rever o endpoint. Após revisão de um endpoint que
 manteve a mesma URL, use um novo banco de homologação para revalidá-lo.
+
+## Gerar e verificar uma edição de homologação
+
+Em um dia útil do calendário de 2026–2027, use um diretório fora do checkout
+para o estado, o site e os registros das execuções. Requer Linux com `flock`.
+
+```bash
+stage=$(mktemp -d)
+scripts/staging.sh collect "$stage"
+# A partir de 08h15 de Brasília:
+scripts/staging.sh publish "$stage"
+python3 -m http.server 3000 --bind 127.0.0.1 --directory "$stage/site"
+# Em outro terminal, use a data civil da edição:
+python3 -m clipping_v2.probe http://127.0.0.1:3000/ AAAA-MM-DD
+```
+
+A edição inicial cobre Política, Economia e Saúde, com links para manchetes
+da Agência Brasil e Meta Selic do Banco Central. A janela começa no corte da
+edição prevista anterior e termina às 08h00 de Brasília. O gate inicial requer
+dois feeds verificados e duas editorias com notícias. O calendário aplica
+feriados nacionais fixos e Sexta-feira da Paixão. Pontos facultativos e
+feriados locais precisam de configuração antes da promoção. A execução antes
+de 08h15, cobertura insuficiente e falhas de escrita preservam a página ativa.
+
+### Rotina operacional
+
+- Em um host já operado, agendar `collect` às 08h04, `publish` às 08h15
+  e `reconcile` às 08h25 em `America/Sao_Paulo`. Passar a URL do site como
+  terceiro argumento para verificar via HTTP após publicação. O script
+  ignora dias não úteis e grava horário, SHA, saída e status em `runs/`.
+  Um monitor independente deve verificar a URL e registrar a primeira
+  resposta bem-sucedida, inclusive quando o agendador deixar de disparar.
+- Guardar os manifestos de coleta por dez dias úteis e os resultados da sonda
+  por 20 dias úteis para os critérios do [ROADMAP.md](ROADMAP.md). Ausência de
+  sonda na janela conta como evidência insuficiente de pontualidade.
+- Para um rollback deliberado, executar
+  `python3 -m clipping_v2 rollback --site "$stage/site" --date AAAA-MM-DD`.
+  A edição anterior precisa existir no arquivo local. Depois, verificar a URL
+  e suspender a reconciliação até a decisão de retomar a edição mais recente.
+- O workflow de amostra da branch `audit/clipping-executivo-2` produz
+  artefatos privados ou públicos conforme a visibilidade do repositório.
+  Ele usa permissões de leitura e não instala Pages nem agenda produção.

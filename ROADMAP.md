@@ -14,3 +14,16 @@ A sequência entrega primeiro uma edição auditável sem IA e mantém a produç
 ## Validação operacional contínua
 
 Registrar diariamente hora prevista, hora do trigger, duração por etapa, cobertura, frescor, resultado de gate e primeiro HTTP 200 com a edição esperada. Registrar flags de degradação e idade da última edição válida. Revisar fontes recorrentes com 403/404, mudanças de esquema e quedas de frescor. Em caso de atraso, a reconciliação tenta o mesmo ID de edição. Um operador pode reprocessar esse ID com modo manual auditado. Uma edição atrasada mantém seu status no histórico. Em caso de regressão editorial, restaurar o último deploy validado e registrar a correção com nova versão.
+
+## Andamento da homologação
+
+- Etapa 1 verificada localmente. Etapa 2 implementada, com um dia de
+  coleta real para três feeds iniciais e triagem das 46 integrações.
+  Cobertura ampliada e série de dez dias úteis pendentes.
+- Etapa 3 tem uma primeira edição determinística com metadados atribuídos e
+  Meta Selic. Permanecem pendentes diversidade, demais editorias e a base
+  rotulada de 200 pares com avaliação humana.
+- Etapa 4 tem site estático, sonda HTTP, rollback e fluxo de amostra.
+  A janela de 20 dias úteis requer ambiente persistente e agendador.
+- Etapa 5 opcional fica fora da primeira promoção. Etapa 6 depende dos gates
+  de homologação e autorização para ativar produção.
