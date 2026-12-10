@@ -51,3 +51,22 @@ O histórico de runs está acessível na [API do workflow](https://api.github.co
 ## Verificações pendentes para a implementação
 
 Não houve teste de artigo integral, instalação ou benchmark dos componentes propostos, validação de uma edição em português ou deploy. As páginas das ferramentas citadas em ARCHITECTURE.md foram consultadas por HTTP com retorno 200. A viabilidade operacional e editorial depende dos testes do ROADMAP.md. As fixtures documentam falhas reproduzíveis do código atual, sem estimar precisão ou recall na produção.
+
+## Etapa 1 — Isolamento e contratos
+
+Em 10/12/2026 às 11h30 UTC, com Python 3.12.14, a suíte
+`python3 -m unittest discover -s tests -v` passou em cinco testes (1,243 s).
+A entrada dos testes foi o SQLite do commit de referência acima. Os testes
+validaram o catálogo, a importação idempotente, o replay idêntico para o mesmo
+corte em dois fusos, a proteção do banco de origem e o rollback após uma falha
+SQL com inserções parciais.
+
+Pela CLI, `import-legacy` e `replay` com corte
+`2026-12-10T08:26:01Z` preservaram 5.637 linhas, sendo 4.968 com data de
+publicação e 669 com data de indexação. O SHA-256 do JSON foi
+`ddd1bd748f9706820b8963046bb64323b18a1d8ac5d2c3c957493fc2424b3eed`.
+Duas importações em processos paralelos no mesmo destino vazio terminaram
+com sucesso e emitiram JSON idêntico. O banco resultante tinha um snapshot,
+46 fontes, 5.637 artigos e 5.637 observações. O diff do coletor, workflow e
+artefatos legados contra `main` estava vazio. A CI de leitura foi adicionada
+à branch local e ainda não teve execução remota.
