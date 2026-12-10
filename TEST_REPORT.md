@@ -113,3 +113,26 @@ entidades, publicação antecipada, reprocessamento, falha de gravação e
 rollback. A pontualidade de uma rotina agendada, os dez dias úteis de coleta,
 os 20 dias úteis de publicação e a avaliação rotulada de deduplicação
 continuam pendentes.
+
+## Comparação editorial de 10/12/2026
+
+Entrada exata do artefato `clipping-medicao-48548048131` (ID 16408160332).
+A CLI confere o hash da coleção contra o manifesto da edição publicada e
+reproduz a seleção anterior antes de calcular o comparativo. Dos 30 itens,
+20 são aptos no recorte editorial. As fixtures contêm somente metadados.
+
+```bash
+fixture=tests/fixtures/editorial-2026-12-10
+python3 -m clipping_v2.comparison --collection "$fixture/collection.json" \
+  --original "$fixture/original.json" --output "$(mktemp -d)"
+python3 -m unittest discover -s tests -v
+```
+
+Os 19 testes locais passaram. A pontuação por impacto é ordenada do maior
+para o menor valor. Empates usam publicação mais recente e URL lexical.
+O manifesto registra as razões e a posição dos grupos selecionados e
+excluídos. O agrupamento editorial do pacote fiscal é um caso explícito,
+limitado às duas URLs, às manchetes esperadas e à data verificada.
+Outras manchetes usam a heurística existente com guardas de datas,
+entidades e números. A pontuação e os agrupamentos ainda precisam de
+avaliação editorial em amostras de outras datas e fontes.

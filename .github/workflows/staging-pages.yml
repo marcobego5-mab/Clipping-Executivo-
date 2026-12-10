@@ -5,6 +5,11 @@ on:
     - cron: '12 11 * * 1-5'
     - cron: '25 11 * * 1-5'
   workflow_dispatch:
+    inputs:
+      compare_edition:
+        description: Publicar a comparação editorial de 10/12/2026
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -22,7 +27,7 @@ jobs:
       actions: read
     outputs:
       publish: ${{ steps.publish.outputs.publish }}
-      date: ${{ steps.calendar.outputs.date }}
+      date: ${{ steps.publish.outputs.date || steps.calendar.outputs.date }}
     steps:
       - name: Preparar diretório de trabalho
         run: echo "STAGE=$RUNNER_TEMP/clipping-staging" >> "$GITHUB_ENV"
@@ -43,7 +48,7 @@ jobs:
           print(f"open={str(business_day(day)).lower()}")
           PY
       - name: Recuperar estado validado anterior
-        if: steps.calendar.outputs.open == 'true'
+        if: steps.calendar.outputs.open == 'true' || inputs.compare_edition
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -53,12 +58,28 @@ jobs:
           if [[ -n "$previous" ]]; then
             gh run download "$previous" -n clipping-checkpoint -D "$STAGE"
           fi
-      - name: Coletar e promover a edição
-        if: steps.calendar.outputs.open == 'true'
+      - name: Gerar edição ou comparação
+        if: steps.calendar.outputs.open == 'true' || inputs.compare_edition
         id: publish
         env:
           DAY: ${{ steps.calendar.outputs.date }}
+          COMPARE: ${{ inputs.compare_edition }}
         run: |
+          if [[ "$COMPARE" == true ]]; then
+            public=https://marcobego5-mab.github.io/clipping-executivo-homologacao/
+            for file in index.html editions/2026-12-10/index.html editions/2026-12-10/manifest.json; do
+              curl -fsS --max-time 12 "$public$file" | cmp - "$STAGE/site/$file"
+            done
+            fixture=tests/fixtures/editorial-2026-12-10
+            cmp "$fixture/original.json" "$STAGE/site/editions/2026-12-10/manifest.json"
+            python3 -m clipping_v2.comparison --collection "$fixture/collection.json" \
+              --original "$fixture/original.json" --output "$STAGE/site/comparacoes/2026-12-10"
+            day=$(sed -n '2s/^<!-- clipping:\([0-9-]*\):.* -->$/\1/p' "$STAGE/site/index.html")
+            test -n "$day"
+            echo "date=$day" >> "$GITHUB_OUTPUT"
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [[ ! -f "$STAGE/site/editions/$DAY/manifest.json" ]]; then
             scripts/staging.sh collect "$STAGE"
           fi
