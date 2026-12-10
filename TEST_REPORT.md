@@ -70,3 +70,21 @@ com sucesso e emitiram JSON idêntico. O banco resultante tinha um snapshot,
 46 fontes, 5.637 artigos e 5.637 observações. O diff do coletor, workflow e
 artefatos legados contra `main` estava vazio. A CI de leitura foi adicionada
 à branch local e ainda não teve execução remota.
+
+## Etapa 2 — Coleta verificável
+
+A suíte local executou 11 testes com Python 3.12.14, cobrindo os contratos
+anteriores e RSS 2.0, Atom, RDF, datas inválidas, XML malformado, MIME,
+limite de bytes, timeout, resposta condicional e HTTP 403/404/429/503 com
+fixtures de transporte. A CLI também foi executada duas vezes contra um
+servidor HTTP real no loopback com um feed RSS autorizado para o teste.
+A primeira requisição recebeu 200 e registrou um item novo. A segunda
+enviou `If-None-Match: "fixture-v1"`, recebeu 304 e registrou zero itens
+novos e um item no cache.
+
+A triagem de [SOURCE_REVIEW.md](SOURCE_REVIEW.md) usa os resultados da
+auditoria anterior. Nesta etapa, a CLI não foi executada contra editores
+externos. O período de dez dias úteis, a validação de termos e as metas de
+cobertura continuam pendentes. O parser inicial usa a biblioteca padrão e
+rejeita XML malformado explicitamente. A avaliação de Feedparser com feeds
+reais continua como opção se a recuperação de XML for necessária.

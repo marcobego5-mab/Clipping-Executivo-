@@ -23,3 +23,28 @@ catálogo usados na importação. Os testes de contagem usam o commit auditado,
 disponível no histórico completo do Git. O catálogo inicial contém 46
 integrações pendentes de homologação. Coleta HTTP e publicação fazem parte das
 próximas etapas.
+
+## Coleta de homologação
+
+Para usar a CLI de coleta, prepare uma cópia do catálogo
+`clipping_v2/sources.json` e marque como `approved` somente os feeds
+homologados. Consulte [SOURCE_REVIEW.md](SOURCE_REVIEW.md) antes de ativar
+fontes. Use um SQLite separado para os validadores HTTP e o cache.
+
+```bash
+python -m clipping_v2 collect --catalog /caminho/catalogo-homologacao.json \
+  --state /caminho/feeds.sqlite --budget 60 --timeout 8
+```
+
+O relatório JSON diferencia verificação, itens aceitos e motivos de descarte.
+`new_count` mede URLs ausentes da última resposta aceita da fonte. A CLI retorna
+1 quando nenhuma fonte foi verificada. Esse código informa o resultado da
+coleta técnica. A homologação depende de cobertura e frescor por editoria.
+São feitas consultas sequenciais, com uma tentativa por feed em cada chamada,
+timeout de rede e orçamento para iniciar consultas e ler o corpo. DNS e
+operações de socket podem estender a duração além do orçamento.
+
+Para 429 e outros HTTP transitórios, uma nova execução respeita o prazo de
+`Retry-After` ou o backoff persistido. Restrições, URLs indisponíveis e
+redirecionamentos exigem rever o endpoint. Após revisão de um endpoint que
+manteve a mesma URL, use um novo banco de homologação para revalidá-lo.

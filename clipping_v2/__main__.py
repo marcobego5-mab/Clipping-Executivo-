@@ -10,6 +10,8 @@ from pathlib import Path
 import sqlite3
 from urllib.parse import urlsplit
 
+from .collection import collect
+
 
 ROOT = Path(__file__).resolve().parent
 MODULES = {"E", *(f"N{i}" for i in range(1, 8))}
@@ -164,16 +166,29 @@ def main():
     playback.add_argument("--state", type=Path, required=True)
     playback.add_argument("--snapshot", required=True)
     playback.add_argument("--as-of", required=True, help="Data ISO 8601 com fuso horário")
+    collection = commands.add_parser("collect")
+    collection.add_argument("--state", type=Path, required=True)
+    collection.add_argument("--catalog", type=Path, default=ROOT / "sources.json")
+    collection.add_argument("--budget", type=int, default=60)
+    collection.add_argument("--timeout", type=int, default=8)
     args = parser.parse_args()
     try:
-        result = (
-            import_snapshot(args.legacy, args.state, args.catalog)
-            if args.command == "import-legacy"
-            else replay(args.state, args.snapshot, args.as_of)
-        )
+        if args.command == "import-legacy":
+            result = import_snapshot(args.legacy, args.state, args.catalog)
+        elif args.command == "replay":
+            result = replay(args.state, args.snapshot, args.as_of)
+        else:
+            if not 1 <= args.budget <= 480 or not 1 <= args.timeout <= 30:
+                raise ValueError("Use orçamento de 1 a 480 s e timeout de 1 a 30 s")
+            result = collect(
+                args.state, catalog(args.catalog), datetime.now(timezone.utc),
+                args.budget, args.timeout,
+            )
     except (OSError, sqlite3.Error, ValueError, KeyError, TypeError) as error:
         parser.exit(1, f"Erro: {error}\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))
+    if args.command == "collect" and not result["verified_sources"]:
+        parser.exit(1)
 
 
 if __name__ == "__main__":
