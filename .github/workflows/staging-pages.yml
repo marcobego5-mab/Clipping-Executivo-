@@ -23,9 +23,9 @@ jobs:
     outputs:
       publish: ${{ steps.publish.outputs.publish }}
       date: ${{ steps.calendar.outputs.date }}
-    env:
-      STAGE: ${{ runner.temp }}/clipping-staging
     steps:
+      - name: Preparar diretório de trabalho
+        run: echo "STAGE=$RUNNER_TEMP/clipping-staging" >> "$GITHUB_ENV"
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
