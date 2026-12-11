@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-11T12:11:53.894283+00:00",
-  "start": "2026-12-10T12:11:53.894283+00:00",
+  "cutoff": "2026-12-11T12:25:12.257193+00:00",
+  "start": "2026-12-10T12:25:12.257193+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 32
+      "count": 24
     },
     {
       "source": "Guardian World",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -229,19 +229,59 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 865,
-  "cluster_count": 857,
+  "raw_count": 860,
+  "cluster_count": 852,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+      "date": "2026-12-11T12:18:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Após derrota eleitoral, Ciro Nogueira assume secretaria em Teresina",
+      "url": "https://www.poder360.com.br/poder-congresso/apos-derrota-eleitoral-ciro-nogueira-assume-secretaria-em-teresina/",
+      "date": "2026-12-11T12:13:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+      "date": "2026-12-11T12:13:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Ibovespa Futuro sobe após tombo da véspera com pacote fiscal e dados no radar",
       "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-apos-tombo-da-vespera-com-pacote-fiscal-e-dados-no-radar/",
       "date": "2026-12-11T12:08:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
+      "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
+      "date": "2026-12-11T12:07:58+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -272,6 +312,16 @@
       "title": "Palmeiras abre mão de bônus da Sportingbet para trocar patrocinador",
       "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-abre-mao-de-bonus-da-sportingbet-para-trocar-patrocinador/",
       "date": "2026-12-11T12:07:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+      "date": "2026-12-11T12:07:21+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -892,6 +942,16 @@
       "title": "Car explosion kills 4 in central Kyiv",
       "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
       "date": "2026-12-11T10:55:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Internet-famous monkey Punch dies aged one",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+      "date": "2026-12-11T10:55:51+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -3570,6 +3630,16 @@
       "title": "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira",
       "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira",
       "date": "2026-12-10T22:29:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo",
+      "date": "2026-12-10T22:23:13+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -8186,126 +8256,6 @@
       "title": "Ajuste fiscal taxa big techs, mas reduz imposto para varejo on-line",
       "url": "https://www.poder360.com.br/poder-economia/ajuste-fiscal-taxa-big-techs-mas-reduz-imposto-para-varejo-on-line/",
       "date": "2026-12-10T12:25:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Câmara aprova projeto que tributa bancos e big techs e cobra IR de LCI e LCA",
-      "url": "https://www.infomoney.com.br/politica/camara-aprova-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
-      "date": "2026-12-10T12:24:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Women's football: Study finds 1 in 5 players unpaid for country",
-      "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-10T12:23:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Alemanha: CPI anual desacelera a 2,6% em novembro e confirma estimativa preliminar",
-      "url": "https://www.infomoney.com.br/economia/alemanha-cpi-anual-desacelera-a-26-em-novembro-e-confirma-estimativa-preliminar/",
-      "date": "2026-12-10T12:22:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-      "date": "2026-12-10T12:19:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Lula é diplomado no TSE hoje: quando é a posse do presidente?",
-      "url": "https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo",
-      "date": "2026-12-10T12:18:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ukraine weighs Putin's year-end remarks as war enters another winter",
-      "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter",
-      "date": "2026-12-10T12:18:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Israeli parliament set to vote on Eisenkot coalition government",
-      "url": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government",
-      "date": "2026-12-10T12:16:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
-      "date": "2026-12-10T12:14:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "US House passes short-term government funding bill to avoid looming shutdown",
-      "url": "https://www.france24.com/en/video/20261210-us-house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown",
-      "date": "2026-12-10T12:14:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Setor de serviços recua 0,3% em outubro e frustra projeções do mercado",
-      "url": "https://www.infomoney.com.br/economia/setor-de-servicos-recua-03-em-outubro-e-frustra-projecoes-do-mercado/",
-      "date": "2026-12-10T12:12:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "French parties to discuss change to presidential election dates",
-      "url": "https://www.france24.com/en/video/20261210-french-parties-to-discuss-change-to-presidential-election-dates",
-      "date": "2026-12-10T12:12:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Washington sending 'wrong message' over Iraq centralisation, Iraqi Kurdistan president says",
-      "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261210-washington-sending-wrong-message-over-iraq-centralisation-iraqi-kurdistan-president-says",
-      "date": "2026-12-10T12:12:11+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
