@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-13T02:02:32.145917+00:00",
-  "start": "2026-12-12T02:02:32.145917+00:00",
+  "cutoff": "2026-12-13T03:59:10.945148+00:00",
+  "start": "2026-12-12T03:59:10.945148+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "mismatched tag: line 178, column 2"
     },
     {
       "source": "BBC Brasil",
@@ -139,8 +139,8 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 15
     },
     {
       "source": "Camara",
@@ -155,12 +155,12 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Estadao editoriais",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -233,15 +233,195 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 523,
-  "cluster_count": 518,
+  "raw_count": 525,
+  "cluster_count": 520,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Japan’s Takaichi blocked Princess Aiko from throne. Now her fans are fighting back",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377864/japans-takaichi-blocked-princess-aiko-throne-now-her-fans-are-fighting-back",
+      "date": "2026-12-13T03:40:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+      "date": "2026-12-13T03:25:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Vance warns against the rise of socialism in US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
+      "date": "2026-12-13T03:25:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Haiti: Gang violence near capital city sees thousands evacuated",
+      "url": "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-13T03:19:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Rescue under way for two Hong Kong construction workers after five-metre fall",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall",
+      "date": "2026-12-13T03:05:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O retorno do moto perpétuo",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/o-retorno-do-moto-perpetuo.shtml",
+      "date": "2026-12-13T03:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+      "date": "2026-12-13T02:51:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Thunderstorms still to come after Hong Kong cancels second amber signal in five days",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377861/hong-kong-raises-second-rainstorm-signal-five-days-wet-december-continues",
+      "date": "2026-12-13T02:29:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+      "date": "2026-12-13T02:25:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "‘Marrying herself’: dying Chinese woman, 22, holds own wedding-funeral, moves millions online",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377860/marrying-herself-dying-chinese-woman-22-holds-own-wedding-funeral-moves-millions-online",
+      "date": "2026-12-13T02:20:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Suspeito afirma ter matado prefeito de Rio Bonito",
+      "url": "https://www.poder360.com.br/poder-seguranca-publica/suspeito-afirma-ter-matado-prefeito-de-rio-bonito/",
+      "date": "2026-12-13T02:17:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+      "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "date": "2026-12-13T02:15:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+      "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-13T02:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
       "title": "China’s 19-seat electric plane aced a test flight. When could it enter service?",
       "url": "https://www.scmp.com/economy/china-economy/article/3377784/chinas-19-seat-electric-plane-aced-test-flight-when-could-it-enter-service",
       "date": "2026-12-13T02:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Depois de 20 anos e muita fantasia, o trem-bala voltou às discussões",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/depois-de-20-anos-e-muita-fantasia-o-trem-bala-voltou-as-discussoes.shtml",
+      "date": "2026-12-13T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Relação do Brasil com ferrovias é história de fracassos provocados por ignorância",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/relacao-do-brasil-com-ferrovias-e-historia-de-fracassos-provocados-por-ignorancia.shtml",
+      "date": "2026-12-13T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "É fofo, mas não com cara de Muse",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/becky-korich/2026/12/e-fofo-mas-nao-com-cara-de-muse.shtml",
+      "date": "2026-12-13T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Machismo a 130 Km por hora",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/machismo-a-130-km-por-hora.shtml",
+      "date": "2026-12-13T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A cara do ministério Lula 4",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/a-cara-do-ministerio-lula-4.shtml",
+      "date": "2026-12-13T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4709,156 +4889,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "DW",
-      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
-      "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-12T03:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-      "date": "2026-12-12T03:41:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-      "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
-      "date": "2026-12-12T03:37:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Man held over suspected Cologne Christmas market attack plot",
-      "url": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-12T03:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
-      "date": "2026-12-12T03:26:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Políticos de esquerda criticam Gonet por defender adiar 5 X 2",
-      "url": "https://www.poder360.com.br/poder-congresso/politicos-de-esquerda-criticam-gonet-por-defender-adiar-5-x-2/",
-      "date": "2026-12-12T03:24:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Maryland declares State of Emergency over cyberattacks",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-      "date": "2026-12-12T03:14:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "As drink-spiking scams rise in Japan, foreigners are warned not to drop their guard",
-      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377777/drink-spiking-scams-rise-japan-foreigners-are-warned-not-drop-their-guard",
-      "date": "2026-12-12T03:00:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-      "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
-      "date": "2026-12-12T03:00:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "US Senate passes bill to keep government open, sends it to Trump",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
-      "date": "2026-12-12T02:49:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Carlos Alberto de Nóbrega se aposenta e “SBT” encerra “A Praça é Nossa”",
-      "url": "https://www.poder360.com.br/poder-midia/carlos-alberto-de-nobrega-se-aposenta-e-sbt-encerra-a-praca-e-nossa/",
-      "date": "2026-12-12T02:19:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-      "date": "2026-12-12T02:16:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-      "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-      "date": "2026-12-12T02:07:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Ryanair confirms data breach affecting 500,000 customers",
-      "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
-      "date": "2026-12-12T02:05:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "STAT",
-      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
-      "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/",
-      "date": "2026-12-12T02:04:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Aliado de Trump, Milei vai ao G20 em Miami atrás do dinheiro de Xi Jinping",
@@ -5442,16 +5472,6 @@
       "title": "Veja quais profissionais, serviços e produtos terão desconto na alíquota de 10,5% da reforma tributária",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/veja-quais-profissionais-servicos-e-produtos-terao-desconto-na-aliquota-de-105-da-reforma-tributaria.shtml",
       "date": "2026-12-10T07:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Trabuco ainda não sentou na cadeira",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/trabuco-ainda-nao-sentou-na-cadeira.shtml",
-      "date": "2026-12-10T02:29:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
