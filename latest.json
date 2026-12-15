@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-15T11:54:55.586892+00:00",
-  "start": "2026-12-14T11:54:55.586892+00:00",
+  "cutoff": "2026-12-15T12:13:23.486835+00:00",
+  "start": "2026-12-14T12:13:23.486835+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -145,7 +145,7 @@
     {
       "source": "Camara",
       "status": "error",
-      "error": "syntax error: line 1, column 0"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Poder360",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -229,13 +229,93 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 792,
-  "cluster_count": 776,
+  "raw_count": 820,
+  "cluster_count": 805,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Ex-teacher cleared of indecent assault sues school for HK$312,000 over sacking",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378196/ex-teacher-cleared-indecent-assault-sues-school-hk312000-over-sacking",
+      "date": "2026-12-15T12:07:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Centro de Integração da Cidadania realiza feirão para regularizar dívidas de energia nesta quarta (16)",
+      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/cic-ferraz-dividas/",
+      "date": "2026-12-15T12:06:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Racon reorganiza marcas para simplificar jornada e ampliar negócios",
+      "url": "https://www.infomoney.com.br/business/racon-reorganiza-marcas-para-simplificar-jornada-e-ampliar-negocios/",
+      "date": "2026-12-15T12:04:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
+      "url": "https://www.bbc.com/portuguese/articles/crgj392y16zpo",
+      "date": "2026-12-15T12:03:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Após ministro descartar federalização, empréstimo da Caixa se torna opção para BRB",
+      "url": "https://www.infomoney.com.br/brasil/apos-ministro-descartar-federalizacao-emprestimo-da-caixa-se-torna-opcao-para-brb/",
+      "date": "2026-12-15T12:01:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China streaks ahead with carrier-capable JL-15 jet trainer while US Navy lags",
+      "url": "https://www.scmp.com/news/china/military/article/3378187/china-streaks-ahead-carrier-capable-jl-15-jet-trainer-while-us-navy-lags",
+      "date": "2026-12-15T12:00:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Governo da Argentina vai classificar PCC e Comando Vermelho como terroristas",
+      "url": "https://www.infomoney.com.br/mundo/governo-da-argentina-vai-classificar-pcc-e-comando-vermelho-como-terroristas/",
+      "date": "2026-12-15T11:59:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
+      "url": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/",
+      "date": "2026-12-15T11:58:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -277,6 +357,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "citizen.co.za",
+      "title": "Pregnant patients on floor ? Gauteng health dept sets record straight",
+      "url": "https://www.citizen.co.za/news/south-africa/pregnant-patients-on-floor-gauteng-health-dept-sets-record-straight/",
+      "date": "2026-12-15T11:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "BBC World",
       "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
@@ -302,6 +392,16 @@
       "title": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
       "url": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
       "date": "2026-12-15T11:41:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
+      "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
+      "date": "2026-12-15T11:40:56+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -457,6 +557,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Agricultores de povoado na Bahia denunciam ameaças de grileiros ",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/agricultores-de-povoado-na-bahia-denuncia-ameacas-de-grileiros",
+      "date": "2026-12-15T11:28:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
@@ -513,15 +623,7 @@
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "date": "2026-12-15T11:15:47+00:00",
       "date_kind": "published",
-      "related": [
-        {
-          "source": "InfoMoney",
-          "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
-          "date": "2026-12-14T12:04:41+00:00",
-          "date_kind": "published"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -1963,6 +2065,206 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "edaily.co.kr",
+      "title": "진료비 부풀리고 이중으로 받고 … 병 · 의원 69곳서 16억 적발",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02879846645678848&mediaCodeNo=257",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "timesofindia.indiatimes.com",
+      "title": "IDP care puts extra strain on Manipur frontline workers | Guwahati News",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/idp-care-puts-extra-strain-on-manipurs-frontline-workers/articleshow/136738051.cms",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "udn.com",
+      "title": "三班護病比延後實施遭批跳票 石崇良盼諒解 ： 偏鄉地區醫院需要時間 | 生活新聞 | 生活",
+      "url": "https://udn.com/news/story/7266/9940797",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "businesstimes.com.sg",
+      "title": "CPF Basic Healthcare Sum to rise to S$83 , 000 for those under 65 from Jan 1 , 2027",
+      "url": "https://www.businesstimes.com.sg/singapore/cpf-basic-healthcare-sum-rise-s83000-those-under-65-jan-1-2027",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "economictimes.indiatimes.com",
+      "title": "India plans to phase out mercury thermometers , blood pressure monitors by 2030",
+      "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/india-plans-to-phase-out-mercury-thermometers-blood-pressure-monitors-by-2030/articleshow/136745345.cms",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "nzherald.co.nz",
+      "title": "Hukanui School gastro outbreak not linked to Marian Catholic School camp",
+      "url": "https://www.nzherald.co.nz/waikato-news/news/hukanui-school-gastro-outbreak-not-linked-to-marian-catholic-school-camp/CLCHQUIVBJGJTAYNNRW22ZN4PI/",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "news.china.com",
+      "title": "会宁雪中救援车辆一眼望不到头 风雪驰援星夜集结 _ 新闻频道 _ 中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261215/50044391.html",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "radiomundial.com.ve",
+      "title": "Jornadas de prevención vial alcanzan a 218 ciudadanos en el estado Mérida - Yvke Mundial",
+      "url": "https://radiomundial.com.ve/jornadas-de-prevencion-vial-alcanzan-a-218-ciudadanos-en-el-estado-merida/",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "amarujala.com",
+      "title": "अमर उजाला संवाद : हरियाणा में स्वास्थ्य सेवाओं की गुणवत्ता पर होगा मंथन , चिकित्सा के दिग्गज रखेंगे अपने विचार - Amar Ujala Samvad 2026 Haryana In Chandigarh",
+      "url": "https://www.amarujala.com/haryana/chandigarh-haryana/amar-ujala-samvad-2026-haryana-in-chandigarh-2026-12-15",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Phẫu thuật thực nghiệm robot xuyên biên giới từ khoảng cách hơn 6 . 300km",
+      "url": "https://baomoi.com/phau-thuat-thuc-nghiem-robot-xuyen-bien-gioi-tu-khoang-cach-hon-6-300km-c56758834.epi",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.ettoday.net",
+      "title": "台大急診不再塞滿大廳 ！ 院長曝2措施 ： 來診逾300人也沒問題 | ETtoday健康雲",
+      "url": "https://health.ettoday.net/news/3288991",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "hoy.com.do",
+      "title": "Los virus no dan tregua ; centros salud repletos",
+      "url": "https://hoy.com.do/el-pais/virus-dan-tregua-centros-salud-repletos_1111896.html",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "news-medical.net",
+      "title": "Real - world tirzepatide users lose less weight than clinical trial participants",
+      "url": "https://www.news-medical.net/news/20261214/Real-world-tirzepatide-users-lose-less-weight-than-clinical-trial-participants.aspx",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bhaskar.com",
+      "title": "महिला बोली - कैंसर का इलाज कराने गई थी , किडनी निकाल ली : प्राइवेट लैब में अल्ट्रासाउंड से खुली पोल‎ , परिजन बोले - 33 लाख खर्च , 15 कट्ठा जमीन बिकी - Muzaffarpur Cancer Hospital Negligence",
+      "url": "https://www.bhaskar.com/local/bihar/muzaffarpur/news/muzaffarpur-cancer-hospital-negligence-kidney-removal-controversy-139990509.html",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baijiahao.baidu.com",
+      "title": "聚焦皮肤健康长期管理 ， 玉泽CDA 2026专题会分享医学护肤研究进展",
+      "url": "https://baijiahao.baidu.com/s?id=1884611692371593005",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haber7.com",
+      "title": "Balkondan gizlice eve giren abla , kız kardeşini bıçakladı",
+      "url": "https://www.haber7.com/guncel/haber/3684905-balkondan-gizlice-eve-giren-abla-kiz-kardesini-bicakladi",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "aol.com",
+      "title": "  It like erasing our neighborhood identity : Omaha to vote on blighted designation near The Center Mall",
+      "url": "https://www.aol.com/article/m/erasing-neighborhood-identity-omaha-vote-3fdf587e-4909-58ff-951a-260019b9b2d2.html",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "eldia.com",
+      "title": "Murió la mujer que se descompensó durante el recital de Tan Biónica en UNO",
+      "url": "http://www.eldia.com/policiales/murio-la-mujer-que-se-descompenso-durante-el-recital-de-tan-bionica-en-uno-policiales_1797277326",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "news-medical.net",
+      "title": "Experts call for reforms to improve Australia home care for older people",
+      "url": "https://www.news-medical.net/news/20261214/Experts-call-for-reforms-to-improve-Australias-home-care-for-older-people.aspx",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "udn.com",
+      "title": "高市早苗G20再與習近平握手 並當面慰問甘肅地震 | 兩岸要聞 | 兩岸",
+      "url": "https://udn.com/news/story/7331/9941004",
+      "date": "2026-12-15T04:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
@@ -2099,6 +2401,106 @@
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378087/hong-kong-police-arrest-porsche-driver-20-after-crash-and-fire-kill-passenger",
       "date": "2026-12-15T03:31:22+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bandt.com.au",
+      "title": "Key Pharmaceuticals Appoints Tightknit Studio",
+      "url": "https://www.bandt.com.au/key-pharmaceuticals-appoints-tightknit-studio/",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "wnypapers.com",
+      "title": "Mt . St . Mary Neighborhood Health Center brings Christmas joy to more than 100 families & 200 children",
+      "url": "http://www.wnypapers.com/news/article/current/2026/12/14/167785/mt.-st.-marys-neighborhood-health-center-brings-christmas-joy-to-more-than-100-families-200-children",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "aol.com",
+      "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+      "url": "https://www.aol.com/articles/ai-reality-check-shifts-asia-021149000.html",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "news.china.com.cn",
+      "title": "130多种罕见病用药进医保 ， 将关爱进行到底",
+      "url": "http://news.china.com.cn/2026-12/15/content_118814066.shtml",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "liputan6.com",
+      "title": "Lahir dari Rahim Ibu yang Tewas , Bayi di Gaza Berjuang Mempertahankan Hidup",
+      "url": "https://www.liputan6.com/global/read/8354266/lahir-dari-rahim-ibu-yang-tewas-bayi-di-gaza-berjuang-mempertahankan-hidup",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Gece balkondan gizlice eve girip kız kardeşini bıçakladı",
+      "url": "https://www.haberler.com/3-sayfa/kayseri-hacilar-da-balkondan-eve-giren-abla-kiz-20525968-haberi/",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "sdpnoticias.com",
+      "title": "IMSS Nayarit salva a paciente que sufrió tres paros cardíacos",
+      "url": "https://www.sdpnoticias.com/estados/imss-nayarit-salva-a-paciente-que-sufrio-tres-paros-cardiacos/",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baocantho.com.vn",
+      "title": "Dốc lòng mang lại ánh sáng cho hàng ngàn  cửa sổ tâm hồn  ",
+      "url": "https://baocantho.com.vn/doc-long-mang-lai-anh-sang-cho-hang-ngan-cua-so-tam-hon--a224130.html",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "asn24.ru",
+      "title": "Долгожительница из Белогорска отметила 103 - й день рождения",
+      "url": "http://asn24.ru/news/society/dolgozhitelnitsa-iz-belogorska-otmetila-103-y-den-rozhdeniya-15-12-2026/",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "local12.com",
+      "title": "Mother , uncle charged after 2 - year - old is shot in the head",
+      "url": "https://local12.com/news/nation-world/mother-uncle-charged-toddler-shot-head-survive-loaded-gun-child-risk",
+      "date": "2026-12-15T03:30:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -7616,131 +8018,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ibovespa Futuro cai com G20 no centro das atenções; setor de tecnologia fica no foco",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-g20-no-centro-das-atencoes-setor-de-tecnologia-fica-no-foco/",
-      "date": "2026-12-14T12:09:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Corinthians avalia antecipar com BMG, se XP não liberar R$ 65 mi",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/corinthians-avalia-antecipar-com-bmg-se-xp-nao-liberar-r-65-mi/",
-      "date": "2026-12-14T12:05:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong lawmaker defends shorter scrutiny time over HK$168b funds for 51 projects",
-      "url": "https://www.scmp.com/news/hong-kong/politics/article/3378032/hong-kong-lawmaker-defends-shorter-scrutiny-time-over-hk168b-funds-51-projects",
-      "date": "2026-12-14T12:03:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Actors and influencers in China see their faces stolen for AI content",
-      "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
-      "date": "2026-12-14T12:03:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "Ars Technica",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "date": "2026-12-14T12:00:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "date": "2026-12-14T12:00:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "date": "2026-12-14T12:00:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Vale aperta controle a fornecedores após cerco dos EUA a facções, dizem fontes",
-      "url": "https://www.infomoney.com.br/mercados/vale-aperta-controle-a-fornecedores-apos-cerco-dos-eua-a-faccoes-dizem-fontes/",
-      "date": "2026-12-14T12:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Do you have what it takes to be a PLA fighter pilot? This hi-tech system can tell you",
-      "url": "https://www.scmp.com/news/china/military/article/3377971/do-you-have-what-it-takes-be-pla-fighter-pilot-hi-tech-system-can-tell-you",
-      "date": "2026-12-14T12:00:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "STAT",
-      "title": "STAT+: From two investors, a look at the future of medical data",
-      "url": "https://www.statnews.com/2026/12/14/highlander-health-amy-abernethy-invest-clinical-trials-medical-data/",
-      "date": "2026-12-14T12:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Congresso desvirtua PEC para ficar com a melhor parte",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
       "date": "2026-12-14T12:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-      "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-      "date": "2026-12-14T11:58:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
-      "date": "2026-12-14T11:58:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
