@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-15T05:59:21.563742+00:00",
-  "start": "2026-12-14T05:59:21.563742+00:00",
+  "cutoff": "2026-12-15T08:19:35.228783+00:00",
+  "start": "2026-12-14T08:19:35.228783+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 31
+      "count": 25
     },
     {
       "source": "Guardian World",
@@ -24,8 +24,8 @@
     },
     {
       "source": "G1 economia",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "G1 Sao Paulo",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "mismatched tag: line 178, column 2"
     },
     {
       "source": "BBC Brasil",
@@ -95,7 +95,7 @@
     {
       "source": "DW",
       "status": "ok",
-      "count": 141
+      "count": 142
     },
     {
       "source": "SCMP",
@@ -110,7 +110,7 @@
     {
       "source": "BBC Business",
       "status": "ok",
-      "count": 55
+      "count": 56
     },
     {
       "source": "InfoMoney",
@@ -139,13 +139,13 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 15
     },
     {
       "source": "Camara",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "syntax error: line 1, column 0"
     },
     {
       "source": "Poder360",
@@ -155,12 +155,12 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Estadao editoriais",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,479 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 777,
-  "cluster_count": 761,
+  "raw_count": 780,
+  "cluster_count": 764,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Car finance compensation scheme abandoned after watchdog errors",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+      "date": "2026-12-15T08:16:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+      "date": "2026-12-15T08:09:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Inquiry hears Big Build was like ‘pot of honey to a flock of bees’ to bikies, as Mick Gatto returns",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+      "date": "2026-12-15T08:08:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
+      "date": "2026-12-15T08:05:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+      "date": "2026-12-15T08:03:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Bangladesh’s extreme heat blamed as 3 Russian nuclear workers die in 10 days",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378145/bangladeshs-extreme-heat-blamed-3-russian-nuclear-workers-die-10-days",
+      "date": "2026-12-15T08:02:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Comércio de minerais críticos dispara 61% em um ano, mostra relatório da ONU",
+      "url": "https://www.infomoney.com.br/mercados/comercio-de-minerais-criticos-cresce-61-e-esta-entre-os-que-mais-avancam-em-2026/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Natal mais caro: compra de Kevin em ‘Esqueceram de Mim’ sobe 229% desde 1990",
+      "url": "https://www.infomoney.com.br/business/global/compra-de-kevin-no-mercado-em-esqueceram-de-mim-subiu-31-acima-da-inflacao/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Vai viajar usando Ozempic ou Mounjaro? Veja como transportar as canetas sem estragar",
+      "url": "https://www.infomoney.com.br/business/global/vai-levar-seu-medicamento-da-classe-glp-1-na-viagem-saiba-os-cuidados-a-tomar/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Corrida por LCI e LCA isentas antes do IR de 5% pode sair cara; veja quando compensa",
+      "url": "https://www.infomoney.com.br/onde-investir/vale-correr-atras-de-lci-e-lca-antes-do-ir-de-5-saiba-quando-a-pressa-compensa/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Como ficam os fundos imobiliários e os Fiagros com a nova tributação de isentos?",
+      "url": "https://www.infomoney.com.br/onde-investir/como-ficam-os-fundos-imobiliarios-e-os-fiagros-com-o-fim-dos-papeis-isentos/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Fórmula secreta da GM quer baratear o carro elétrico e reduzir a dependência da China",
+      "url": "https://www.infomoney.com.br/business/global/gm-e-ford-correm-para-tentar-alcancar-a-china-na-producao-de-baterias/",
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Kwong Kau, mastermind behind Abby Choi’s murder, files appeal",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378144/kwong-kau-mastermind-behind-abby-chois-murder-files-appeal",
+      "date": "2026-12-15T07:58:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "African Union says South Africa’s absence hurts G20 bloc",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+      "date": "2026-12-15T07:58:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+      "date": "2026-12-15T07:53:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Citation dropped against US woman, 70, shocked with taser as town’s police quit",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378143/citation-dropped-against-us-woman-70-shocked-taser-towns-police-quit",
+      "date": "2026-12-15T07:50:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Why the French left is being demonised",
+      "url": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss",
+      "date": "2026-12-15T07:49:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Music teacher gets 30 months’ jail for molesting, trying to have sex with student",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378140/music-teacher-gets-30-months-jail-molesting-trying-have-sex-student",
+      "date": "2026-12-15T07:45:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "'Some of them I do not like', Trump on G20 leaders ",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+      "date": "2026-12-15T07:42:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "UK wage growth grinds to halt and unemployment rises",
+      "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+      "date": "2026-12-15T07:35:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "date": "2026-12-15T07:33:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+      "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
+      "date": "2026-12-15T07:30:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Venezuelan political prisoners freed after mass pardon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+      "date": "2026-12-15T07:29:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chinese rescuers relocate 7,500 as Gansu quake exposes fragile state of rural housing",
+      "url": "https://www.scmp.com/news/china/politics/article/3378136/chinese-rescuers-relocate-7500-after-gansu-quake-fragile-rural-housing-draws-attention",
+      "date": "2026-12-15T07:23:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "South Korea’s nuclear submarine plans could benefit Aukus: think tank",
+      "url": "https://www.scmp.com/news/china/military/article/3378132/south-koreas-nuclear-submarine-plans-could-benefit-aukus-think-tank",
+      "date": "2026-12-15T07:05:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+      "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+      "date": "2026-12-15T07:03:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "A technical incident disrupts FRANCE 24's broadcasts and digital platforms",
+      "url": "https://www.france24.com/en/france/20261215-a-technical-incident-is-disrupting-france-24-broadcasts-and-digital-platforms",
+      "date": "2026-12-15T07:02:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "EU top chief visits Israel as new government seeks to mend ties with West",
+      "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+      "date": "2026-12-15T07:01:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "It’s tweakmas: aesthetic clinics at luxury retailers report surge in pre-festive work",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
+      "date": "2026-12-15T07:00:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
+      "url": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+      "date": "2026-12-15T07:00:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+      "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
+      "date": "2026-12-15T07:00:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Cost-sharing doméstico: reembolsos intragrupo se sujeitarão a IBS/CBS?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/cost-sharing-domestico-reembolsos-intragrupo-se-sujeitarao-a-ibscbs.shtml",
+      "date": "2026-12-15T07:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "What Vietnam’s US trade deal leaves unresolved after G20 signing",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
+      "date": "2026-12-15T06:49:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "India and US sign interim trade deal, eye $500 billion target by 2030",
+      "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-15T06:46:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
+      "date": "2026-12-15T06:36:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "State Street taps HSBC veteran Daisy Ho to lead Asia-Pacific business from Hong Kong",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378119/state-street-taps-hsbc-veteran-daisy-ho-lead-asia-pacific-business-hong-kong",
+      "date": "2026-12-15T06:30:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Japan’s Sanae Takaichi and China’s Xi Jinping exchange handshake at G20 summit",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit",
+      "date": "2026-12-15T06:27:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Israel's new government approves inquiry into October 7 Hamas attacks",
+      "url": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-15T06:26:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Mamdani vows justice after not guilty plea in subway killing",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
+      "date": "2026-12-15T06:25:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+      "date": "2026-12-15T06:15:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Oh deer: Australian far-right leader Pauline Hanson feeds reindeer Guinness",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3378120/oh-deer-australian-far-right-leader-pauline-hanson-feeds-reindeer-guinness",
+      "date": "2026-12-15T06:15:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "First area opens in nature reserve expansion project",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
+      "date": "2026-12-15T06:11:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+      "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+      "date": "2026-12-15T06:00:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+      "date": "2026-12-15T06:00:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+      "date": "2026-12-15T06:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Legendary investor Warren Buffett’s will revealed",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+      "date": "2026-12-15T05:58:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+      "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+      "date": "2026-12-15T05:57:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -412,6 +882,16 @@
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
       "date": "2026-12-15T04:14:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+      "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+      "date": "2026-12-15T04:09:29+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -692,6 +1172,16 @@
       "title": "New banknotes revealed: a bold fresh look for Europe’s currency",
       "url": "https://www.scmp.com/news/world/europe/article/3378082/new-banknotes-revealed-bold-fresh-look-europes-currency",
       "date": "2026-12-15T02:17:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
+      "date": "2026-12-15T02:06:56+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1560,6 +2050,16 @@
       "title": "Oracle divulga balanço e supera projeção de receita com demanda por serviços em nuvem",
       "url": "https://www.infomoney.com.br/mercados/oracle-divulga-balanco-e-supera-projecao-de-receita-com-demanda-por-servicos-em-nuvem/",
       "date": "2026-12-14T22:04:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+      "date": "2026-12-14T22:02:39+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2610,6 +3110,16 @@
       "title": "Putin elogia Trump por paz na Ucrânia, mas faz exigências para acordo",
       "url": "https://www.poder360.com.br/poder-internacional/putin-elogia-trump-por-paz-na-ucrania-mas-faz-exigencias-para-acordo/",
       "date": "2026-12-14T19:18:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Brazil mourns Amazon defender Chief Raoni ahead of village burial",
+      "url": "https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial",
+      "date": "2026-12-14T19:17:28+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7106,491 +7616,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "British leader accuses Russia of cyberattack on energy sector",
-      "url": "https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector",
-      "date": "2026-12-14T08:16:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "M+ chair Paulo Pong on art, wine, family time and the Hong Kong museum’s fortunes",
-      "url": "https://www.scmp.com/lifestyle/arts/article/3377596/m-chair-paulo-pong-art-wine-family-time-and-hong-kong-museums-fortunes",
-      "date": "2026-12-14T08:15:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "UK accuses Russia of June cyberattack on British energy sector",
-      "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
-      "date": "2026-12-14T08:05:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "date": "2026-12-14T08:05:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "A cidade em Goiás que está no centro da disputa entre EUA e China por terras raras",
-      "url": "https://www.bbc.com/portuguese/watch/cm2kl70ygw0xo",
-      "date": "2026-12-14T08:04:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "With US chip bill set to pass, Dutch leader expected to shift to damage control at G20",
-      "url": "https://www.scmp.com/tech/tech-war/article/3377981/us-chip-bill-set-pass-dutch-leader-expected-shift-damage-control-g20",
-      "date": "2026-12-14T08:00:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Após tributação, Fiagros devem recorrer a “novas LCAs” em 2027",
-      "url": "https://www.infomoney.com.br/onde-investir/com-fim-dos-isentos-fiagros-devem-recorrer-a-novas-lcas-em-2027/",
-      "date": "2026-12-14T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Inflação em 2027: El Niño, fim da escala 6×1 e reforma tributária pressionam preços",
-      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/",
-      "date": "2026-12-14T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-      "date": "2026-12-14T07:58:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
-      "date": "2026-12-14T07:54:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "date": "2026-12-14T07:54:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-      "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-      "date": "2026-12-14T07:45:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-      "date": "2026-12-14T07:41:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Mussolini, Lazio & the legacy of fascism",
-      "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-      "date": "2026-12-14T07:33:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Is the Trump administration abandoning Lebanon?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-      "date": "2026-12-14T07:32:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Germany news: Merz calls on Xi to help end Ukraine conflict",
-      "url": "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-14T07:32:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "HKMA explores extending interbank settlement hours, paving way for longer stock trading",
-      "url": "https://www.scmp.com/business/banking-finance/article/3377975/hkma-explores-extending-interbank-settlement-hours-paving-way-longer-stock-trading",
-      "date": "2026-12-14T07:30:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong civil servant charged for allegedly taking bribes to secure building contracts",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377979/hong-kong-civil-servant-charged-allegedly-taking-bribes-secure-building-contracts",
-      "date": "2026-12-14T07:28:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drones target base used by US",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us",
-      "date": "2026-12-14T07:25:01+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Under the surface at G20 Miami",
-      "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
-      "date": "2026-12-14T07:24:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "South Korea appoints ministerial pick who called Singapore home to ‘dirtiest races’",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races",
-      "date": "2026-12-14T07:17:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Moraes vota para condenar Tagliaferro a 11 anos de prisão",
-      "url": "https://www.poder360.com.br/poder-justica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/",
-      "date": "2026-12-14T07:11:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
-      "date": "2026-12-14T07:07:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks",
-      "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
-      "date": "2026-12-14T07:04:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
-      "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
-      "date": "2026-12-14T07:00:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
-      "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
-      "date": "2026-12-14T07:00:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Críticas ao governo Lula dominam debate sobre ajuste fiscal nas redes",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/criticas-ao-governo-lula-dominam-debate-sobre-ajuste-fiscal-nas-redes.shtml",
       "date": "2026-12-14T07:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
-      "date": "2026-12-14T06:57:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-      "date": "2026-12-14T06:54:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Inside Xi Jinping’s non-stop Beijing-Miami flight for G20 summit talks with Trump",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377968/inside-xi-jinpings-non-stop-beijing-miami-flight-g20-summit-talks-trump",
-      "date": "2026-12-14T06:50:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Nithya Raman sworn in as Los Angeles mayor",
-      "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
-      "date": "2026-12-14T06:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Search underway for dozens trapped by India mine blast",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
-      "date": "2026-12-14T06:48:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
-      "date": "2026-12-14T06:38:01+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "In rare move, China takes German firm off export control list following Xi-Merz meeting",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377965/rare-move-china-takes-german-firm-export-control-list-following-xi-merz-meeting",
-      "date": "2026-12-14T06:31:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China powers ahead on next-generation solar panels",
-      "url": "https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels",
-      "date": "2026-12-14T06:29:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Meta services restored after outage hits WhatsApp, Facebook users in Hong Kong",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong",
-      "date": "2026-12-14T06:27:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "India news: Modi arrives in Miami for G20",
-      "url": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-14T06:27:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Would you charge guests for a Christmas meal?",
-      "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o",
-      "date": "2026-12-14T06:25:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
-      "url": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
-      "date": "2026-12-14T06:22:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Christmas easier for families in need thanks to donations, charity says",
-      "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo",
-      "date": "2026-12-14T06:22:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Terremoto de magnitude 5,8 deixa ao menos 61 mortos na China",
-      "url": "https://www.poder360.com.br/poder-china/terremoto-deixa-mortos-na-china/",
-      "date": "2026-12-14T06:16:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong records over 50 million arrivals in first 11 months, topping 2025 total",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377962/hong-kong-records-over-50-million-arrivals-first-11-months-topping-2025-total",
-      "date": "2026-12-14T06:12:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Live: Israel’s new PM vows to have Hamas ‘destroyed or disarmed’ within 18 months",
-      "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
-      "date": "2026-12-14T06:10:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
-      "date": "2026-12-14T06:04:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Deadly earthquake jolts northwest China",
-      "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-14T06:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Violent political gangs in Kenya use TikTok to advertise their services",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "date": "2026-12-14T06:00:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-      "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-      "date": "2026-12-14T06:00:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
-      "url": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
-      "date": "2026-12-14T06:00:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro",
-      "date": "2026-12-14T05:59:52+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
