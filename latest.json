@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-16T11:31:20.507238+00:00",
-  "start": "2026-12-15T11:31:20.507238+00:00",
+  "cutoff": "2026-12-16T11:43:18.533838+00:00",
+  "start": "2026-12-15T11:43:18.533838+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,73 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 752,
-  "cluster_count": 749,
+  "raw_count": 812,
+  "cluster_count": 805,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Bolsonaro pode ser solto? Saiba quanto a pena pode cair com Lei da Dosimetria",
+      "url": "https://www.infomoney.com.br/politica/bolsonaro-pode-ser-solto-saiba-quanto-a-pena-pode-cair-com-lei-da-dosimetria/",
+      "date": "2026-12-16T11:42:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Motiva (MOTV3): como intervenção do governo de SP em linhas de trem afetará empresa?",
+      "url": "https://www.infomoney.com.br/mercados/motiva-motv3-como-intervencao-do-governo-de-sp-em-linhas-de-trem-afetara-empresa/",
+      "date": "2026-12-16T11:42:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Americanas, WEG, Allos, Pague Menos, Brisanet e mais ações para acompanhar hoje",
+      "url": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/",
+      "date": "2026-12-16T11:38:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Leia a íntegra do discurso de Trump em jantar com líderes do G20",
+      "url": "https://www.poder360.com.br/poder-internacional/leia-a-integra-do-discurso-de-trump-em-jantar-com-lideres-do-g20/",
+      "date": "2026-12-16T11:33:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Brisanet garante R$ 17,6 milhões em leilão para expandir cobertura móvel no Nordeste",
+      "url": "https://www.infomoney.com.br/mercados/brisanet-garante-r-176-milhoes-em-leilao-para-expandir-cobertura-movel-no-nordeste/",
+      "date": "2026-12-16T11:33:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "4 Hongkongers suffer carbon monoxide poisoning in 2 hotpot-linked cases",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378343/4-hongkongers-suffer-carbon-monoxide-poisoning-2-hotpot-linked-cases",
+      "date": "2026-12-16T11:31:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -1447,6 +1507,314 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "dealstreetasia.com",
+      "title": "TNB Aura leads Vietnam digital health platform TrueDoc $3 . 6m Series A round",
+      "url": "https://www.dealstreetasia.com/stories/tnb-aura-truedoc-funding-504164",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "trend.az",
+      "title": "Uzbekistan , UN hold talks on 2027 priorities for Aral Sea development fund",
+      "url": "https://www.trend.az/casia/uzbekistan/4258395.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "asiabulletin.com",
+      "title": "Philips launches regional alliance to advance cardiovascular ultrasound imaging across Asia Pacific",
+      "url": "http://www.asiabulletin.com/news/279506617/philips-launches-regional-alliance-to-advance-cardiovascular-ultrasound-imaging-across-asia-pacific",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Giới thiệu giải pháp y tế linh hoạt cho thiên tai và tình huống khẩn cấp",
+      "url": "https://baomoi.com/gioi-thieu-giai-phap-y-te-linh-hoat-cho-thien-tai-va-tinh-huong-khan-cap-c56770456.epi",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "teleamazonas.com",
+      "title": "SNAI traslada a Jorge Glas al Hospital Naval de Guayaquil tras diagnóstico de tuberculosis",
+      "url": "https://www.teleamazonas.com/actualidad/reportajes-24horas/jorge-glas-diagnostico-tuberculosis-136020/",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "udn.com",
+      "title": "護理師離職被關會議室 、 逼獎金全數歸還 勞動部曝違勞基法但無法開罰 | 生活新聞 | 生活",
+      "url": "https://udn.com/news/story/7266/9943868",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ithome.com.tw",
+      "title": "法國巴黎Bizet醫院疑遭勒索軟體攻擊 ， 約150臺手術被迫取消 ， 院方啟動紙本替代作業",
+      "url": "https://www.ithome.com.tw/news/181385",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursahakimiyet.com.tr",
+      "title": "Bursada ormanlık alandaki kamp hastanede son buldu ! Genç kız ekipler tarafından kurtarıldı",
+      "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-ormanlik-alandaki-kamp-hastanede-son-buldu-genc-kiz-ekipler-tarafindan-kurtarildi-1774655",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "notimerica.com",
+      "title": "Trasladan a un hospital de Guayaquil al exvicepresidente de Ecuador Jorge Glas tras ser diagnosticado con tuberculosis",
+      "url": "https://www.notimerica.com/politica/noticia-trasladan-hospital-guayaquil-exvicepresidente-ecuador-jorge-glas-ser-diagnosticado-tuberculosis-20261216075526.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "notimerica.com",
+          "title": "Trasladan a un hospital de Guayaquil al exvicepresidente de Ecuador Jorge Glas tras ser diagnosticado con tuberculosis",
+          "url": "https://www.notimerica.com/politica/noticia-trasladan-hospital-guayaquil-exvicepresidente-ecuador-jorge-glas-ser-diagnosticado-tuberculosis-20261216075500.html",
+          "date": "2026-12-16T07:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "shanghaisun.com",
+      "title": "China expands insurance coverage for rare disease drugs , cuts diagnosis times to weeks",
+      "url": "http://www.shanghaisun.com/news/279506393/china-expands-insurance-coverage-for-rare-disease-drugs-cuts-diagnosis-times-to-weeks",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "perthnow.com.au",
+      "title": "Holiday Inn Express Perth : New 170 - room hotel opens within steps of Cockburn Central Station",
+      "url": "https://www.perthnow.com.au/lifestyle/holiday-inn-express-perth-new-170-room-hotel-opens-within-steps-of-cockburn-central-station-c-23307739",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "financialpost.com",
+      "title": "CARB - X supports BioVersys with US$1 . 06 million to evaluate a clinical - stage antibiotic combination against new bacterial targets",
+      "url": "https://financialpost.com/press-releases/pr-newswire/carb-x-supports-bioversys-with-us1-06-million-to-evaluate-a-clinical-stage-antibiotic-combination-against-new-bacterial-targets/",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "lavozdegalicia.es",
+      "title": "Dos estudios sobre cuidados paliativos pediátricos y prevención de infecciones quirúrgicas ganan el premio de Recoletas a los mejores TFG de Enfermería",
+      "url": "https://www.lavozdegalicia.es/noticia/ourense/2026/12/15/dos-estudios-sobre-cuidados-paliativos-pediatricos-prevencion-infecciones-quirurgicas-ganan-premio-recoletas-mejores-trabajos-fin-grado-enfermeria/00031797343244717906579.htm",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ria.ru",
+      "title": "Первые пациенты с СМА в России получили уникальную генную терапию",
+      "url": "https://ria.ru/20261216/sma-2138719417.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "vz.ru",
+      "title": "В Белгородской области при атаках ВСУ погиб человек :: Новости дня / ВЗГЛЯД",
+      "url": "https://vz.ru/news/2026/12/16/1489595.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ettoday.net",
+      "title": "病患看診不爽 「 請直接罵院長 」！ 背後原因超強大 網讚 ： 好老闆",
+      "url": "https://www.ettoday.net/news/20261216/3289766.htm",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "milliyet.com.tr",
+      "title": "Öğretmen kadının bıçakladığı eşi kurtarılamadı",
+      "url": "https://www.milliyet.com.tr/gundem/ogretmen-kadinin-bicakladigi-esi-kurtarilamadi-7722737",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bhaskar.com",
+      "title": "बठिंडा - अकेले रह रहे व्यक्ति की लाश चूहों ने कुतरी : चेहरा - आंखें , जबड़ा - पैर खाए ; शव सड़ने पर बदबू फैली तो पड़ोसियों ने पुलिस बुलाई - Bathinda Ganesha Basti News",
+      "url": "https://www.bhaskar.com/local/punjab/bathinda/news/bathinda-ganesha-basti-man-death-rats-mutilate-body-140001475.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "kenh14.vn",
+      "title": "Ngày vui hóa buồn khi cô dâu mất bố chỉ vài giờ sau đám cưới",
+      "url": "https://kenh14.vn/ngay-vui-hoa-buon-khi-co-dau-mat-bo-chi-vai-gio-sau-dam-cuoi-215261216120028345.chn",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursadabugun.com",
+      "title": "Komşular ihbar etti ! Kadın öğretmenin evinde dehşet gecesi",
+      "url": "https://www.bursadabugun.com/haber/komsular-ihbar-etti-kadin-ogretmenin-evinde-dehset-gecesi-1971629.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "kenh14.vn",
+      "title": "Bé gái sơ sinh còn nguyên dây rốn bị bỏ trong túi xách ven quốc lộ giữa trời mưa lạnh : Đại úy công an vội về nhà làm việc này",
+      "url": "https://kenh14.vn/be-gai-so-sinh-con-nguyen-day-ron-bi-bo-trong-tui-xach-ven-quoc-lo-giua-troi-mua-lanh-dai-uy-cong-an-voi-ve-nha-lam-viec-nay-215261216120614745.chn",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursadabugun.com",
+      "title": "Art arda ölüm haberleri ! Ölü bulup etini yediler , köyde felaket yaşandı",
+      "url": "https://www.bursadabugun.com/haber/art-arda-olum-haberleri-olu-bulup-etini-yediler-koyde-felaket-yasandi-1971660.html",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "navbharattimes.indiatimes.com",
+      "title": "Legal News : सरकारी स्वास्थ्य योजना में ₹3 . 17 करोड़ का घोटाला , राउज एवेन्यू कोर्ट से मुख्य आरोपी केमिस्ट को नहीं मिली जमानत",
+      "url": "https://navbharattimes.indiatimes.com/legal/delhi-court-denies-bail-to-a-chemist-accused-of-a-rs-3-17-crore-dgehs-scam-involving-fake-medicine-bills/articleshow/136780244.cms",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "quotidianopiemontese.it",
+      "title": "Ozzano Monferrato , bambino di 8 anni muore dopo il crollo di una parete in casa",
+      "url": "https://www.quotidianopiemontese.it/2026/12/16/ozzano-monferrato-bambino-morto-crollo-parete-casa/",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Burdurda kafe kavgasında demir çubukla bir genç yaralandı , 8 kişi gözaltına alındı",
+      "url": "https://www.haberler.com/3-sayfa/burdur-da-kafe-kavgasinda-demir-cubukla-bir-genc-20530029-haberi/",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "oglobo.globo.com",
+      "title": "Cacique Raoni : como o líder ultrapassou os 90 anos , feito raro para indígenas no Brasil",
+      "url": "https://oglobo.globo.com/saude/noticia/2026/12/16/cacique-raoni-como-o-lider-ultrapassou-os-90-anos-feito-raro-para-indigenas-no-brasil.ghtml",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ahaber.com.tr",
+      "title": "Kaşif Kozinoğlu soruşturmasında gelişme ! Kurtlar Vadisinin Deli Hikmeti ve Hüsnü ü gözaltında",
+      "url": "https://www.ahaber.com.tr/gundem/2026/12/16/kasif-kozinoglu-sorusturmasinda-gelisme-oyuncu-erdem-erguney-ve-adnan-erdogan-gozaltinda",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "interfax.ru",
+      "title": "ВСУ 110 раз за сутки атаковали Белгородскую область , есть погибший",
+      "url": "https://www.interfax.ru/russia/1135945",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursahakimiyet.com.tr",
+      "title": "Bursa 16 Aralık 2026 nöbetçi eczaneler ! İşte 17 ilçede açık olacak eczaneler ... ",
+      "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-16-aralik-2026-nobetci-eczaneler-iste-17-ilcede-acik-olacak-eczaneler-1774682",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "n.yam.com",
+      "title": "屏東縣動物之家通過環教場所認證 成生命教育基地",
+      "url": "https://n.yam.com/Article/20261216865858",
+      "date": "2026-12-16T07:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
@@ -1793,6 +2161,389 @@
       "url": "https://www.scmp.com/news/asia/east-asia/article/3378271/okinawa-calls-japan-maintain-non-nuclear-policy-ahead-defence-review",
       "date": "2026-12-16T05:37:19+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Bệnh viện Đa khoa Thạch Hà ( Hà Tĩnh ): Nâng cao năng lực y tế cơ sở , đưa dịch vụ chất lượng đến gần người dân",
+      "url": "https://baomoi.com/benh-vien-da-khoa-thach-ha-ha-tinh-nang-cao-nang-luc-y-te-co-so-dua-dich-vu-chat-luong-den-gan-nguoi-dan-c56769387.epi",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baochinhphu.vn",
+      "title": "Huy động nguồn lực hỗ trợ trạm y tế : Kinh nghiệm từ Hà Nội",
+      "url": "https://baochinhphu.vn/huy-dong-nguon-luc-ho-tro-tram-y-te-kinh-nghiem-tu-ha-noi-10226121610360004.htm",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Tin tức bệnh viện - Hình ảnh và video clip nóng mới nhất",
+      "url": "https://baomoi.com/benh-vien-t49183822.epi",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "theblacksheartimes.com",
+      "title": "Schloemer delivers hospital history",
+      "url": "https://www.theblacksheartimes.com:443/article/14270,schloemer-delivers-hospital-s-history",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "allafrica.com",
+      "title": "Nigeria : FCTA Woos Informal Sector Workers in Health Insurance Enrolment Drive",
+      "url": "https://allafrica.com/stories/202612160025.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "allafrica.com",
+      "title": "Tanzania : Zanzibar Adopts SDA Technology to Reduce Maternal and Newborn Deaths",
+      "url": "https://allafrica.com/stories/202612160108.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ohmynews.com",
+      "title": "의료AI , 실증 넘어 병원 현장으로 ... 정부  지역 확산  나선다",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294778&PAGE_CD=N0002&CMPT_CD=M0118",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ohmynews.com",
+          "title": "의료AI , 실증 넘어 병원 현장으로 ... 정부  지역 확산  나선다",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294778&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
+          "date": "2026-12-16T05:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "abc.net.au",
+      "title": "Opposition says report into Queensland health workforce contains no timeline and rehashes previous review",
+      "url": "https://www.abc.net.au/news/2026-12-16/qld-health-workforce-shortages-plan-nicholls-criticised/107506732",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "allafrica.com",
+      "title": "Nigeria Records 283 Lassa Fever Deaths As Infections Spread to 123 LGAs",
+      "url": "https://allafrica.com/stories/202612160129.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "standard.net.au",
+      "title": "Australia lung cancer screening program : who can get a scan | The Standard",
+      "url": "https://www.standard.net.au/story/9408405/australias-lung-cancer-screening-program-who-can-get-a-scan/",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.people.com.cn",
+      "title": "银龄生活何以心安 ？ 浙江湖州让养老有  医  靠 -- 健康 · 生活 -- 人民网",
+      "url": "http://health.people.com.cn/n1/2026/1216/c14739-40852126.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dantri.com.vn",
+      "title": "Bệnh viện công đầu tiên ghép thành công tế bào gốc tạo máu nửa thuận hợp",
+      "url": "https://dantri.com.vn/suc-khoe/benh-vien-cong-dau-tien-ghep-thanh-cong-te-bao-goc-tao-mau-nua-thuan-hop-20261215154854135.htm",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "lopezdoriga.com",
+      "title": "La abogada del exvicepresidente ecuatoriano Jorge Glas denuncia que su defendido padece tuberculosis",
+      "url": "https://lopezdoriga.com/internacional/la-abogada-del-exvicepresidente-ecuatoriano-jorge-glas-denuncia-que-su-defendido-padece-tuberculosis/",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "oldham-chronicle.co.uk",
+      "title": "NHS trust rated inadequate after inspectors uncover repeated patient safety failures and damaged staff confidence",
+      "url": "https://www.oldham-chronicle.co.uk/news-features/153/lifestyle-health/662/nhs-trust-rated-inadequate-after-inspectors-uncover-repeated-patient-safety-failures-and-damaged-staff-confidence",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "n.yam.com",
+      "title": "樂齡照護寓教於樂 北榮新竹分院 「 第一屆竹榮金嚥盃 」 熱鬧登場",
+      "url": "https://n.yam.com/Article/20261216212040",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Bé gái sơ sinh bị bỏ trong túi xách và hành động kịp thời của vợ chồng đại uý công an",
+      "url": "https://baomoi.com/be-gai-so-sinh-bi-bo-trong-tui-xach-va-hanh-dong-kip-thoi-cua-vo-chong-dai-uy-cong-an-c56769424.epi",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "lindependant.fr",
+      "title": "Épidémie de gastro - entérite dans une prison catalane : une sauce servie avec du poulet et des joues de porc suspectée , 700 détenus pourraient être touchés",
+      "url": "https://www.lindependant.fr/2026/12/16/epidemie-de-gastro-enterite-dans-une-prison-catalane-une-sauce-servie-avec-du-poulet-et-des-joues-de-porc-suspectee-700-detenus-pourraient-etre-13704950.php",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.people.com.cn",
+      "title": "心血管病预防从孩子抓起是治本之策 -- 健康 · 生活 -- 人民网",
+      "url": "http://health.people.com.cn/n1/2026/1216/c14739-40852119.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "chinatimes.com",
+      "title": "61歲蔡義德凌晨車禍仍住院 天后堂姊蔡秋鳳曝現況 ： 心比較安一點 - 娛樂",
+      "url": "https://www.chinatimes.com/realtimenews/20261216002437-260404",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ratopati.com",
+      "title": "  सडक सुरक्षा र प्रि – हस्पिटल केयर बलियो नबनाएसम्म ट्रमा सेन्टरको चाप घट्दैन  | Nepal first 24 - hour updated news portal",
+      "url": "https://www.ratopati.com/story/611933/the-pressure-on-trauma-centers-will-not-ease-until-road-safety-and-pre-hospital-care-are-strengthened",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ratopati.com",
+          "title": "कुहिरो र शीतलहरले रुपन्देहीमा बढ्यो चिसो | Nepal first 24 - hour updated news portal",
+          "url": "https://www.ratopati.com/story/612026/fog-and-cold-wave-bring-cold-to-rupandehi",
+          "date": "2026-12-16T05:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ratopati.com",
+          "title": "तराईमा शीतलहरको कहर , ग्रामीण क्षेत्र झनै कष्टकर | Nepal first 24 - hour updated news portal",
+          "url": "https://www.ratopati.com/story/612044/cold-wave-wreaks-havoc-in-terai-rural-areas-are-even-more-difficult",
+          "date": "2026-12-16T05:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "diariodaregiao.com.br",
+      "title": "Pai de Daniel Vorcaro pede soltura ao STF e alega risco à saúde por diverticulite",
+      "url": "https://www.diariodaregiao.com.br/m/pai-de-vorcaro-diz-sofrer-doenca-de-fachin.1796265041082",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "diariodaregiao.com.br",
+      "title": "Tarcísio escolhe Ricardo Cavalli para a Secretaria da Saúde de SP",
+      "url": "https://www.diariodaregiao.com.br/m/tarcisio-escolhe-presidente-do-hc-de-ribeirao-preto-para-a-saude.1796265041081",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "allafrica.com",
+      "title": "Nigeria : Ebola - Cases Surpass 13 , 000 , Deaths Hit 6 , 602 Across Five Countries",
+      "url": "https://allafrica.com/stories/202612160130.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "setn.com",
+      "title": "得小感冒竟慘洗腎 ！ 65歲男 「 做錯1事 」 3天後無尿 、 水腫 醫揭護腎3招 | 健康",
+      "url": "https://www.setn.com/news/1956518",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.setn.com",
+      "title": "得小感冒竟慘洗腎 ！ 65歲男 「 做錯1事 」 3天後無尿 、 水腫 醫揭護腎3招 | 祝你健康 | 三立新聞網 HEALTH . SETN . COM",
+      "url": "https://health.setn.com/news/1956518",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "kienthuc.net.vn",
+      "title": "Hồi sinh thị lực cho người bệnh sau hơn 30 năm nhìn nhòe mờ",
+      "url": "https://kienthuc.net.vn/hoi-sinh-thi-luc-cho-nguoi-benh-sau-hon-30-nam-nhin-nhoe-mo-post1653693.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "n.yam.com",
+      "title": "講座報名 ／ 悄悄話聽不清 ？ 醫開講聽力與耳鳴眩暈保健",
+      "url": "https://n.yam.com/Article/20261216746872",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Cuộc gọi gây rùng mình của cháu gái , hé lộ cái chết thương tâm của cụ bà 93 tuổi",
+      "url": "https://baomoi.com/cuoc-goi-gay-rung-minh-cua-chau-gai-he-lo-cai-chet-thuong-tam-cua-cu-ba-93-tuoi-c56769372.epi",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "welt.de",
+      "title": "866 Jugendliche wegen Alkoholvergiftung in Sachsens Kliniken",
+      "url": "https://www.welt.de/regionales/sachsen/article6b220e8e0a225cf940a838c7/866-jugendliche-wegen-alkoholvergiftung-in-sachsens-kliniken.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thanhnien.vn",
+      "title": "Khám chữa bệnh y học cổ truyền từ đủ 30 năm được cấp chứng nhận lương y",
+      "url": "https://thanhnien.vn/kham-chua-benh-y-hoc-co-truyen-tu-du-30-nam-duoc-cap-chung-nhan-luong-y-185261216113106841.htm",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "health.people.com.cn",
+      "title": "中国脑机接口科研成果加速走向临床应用 -- 健康 · 生活 -- 人民网",
+      "url": "http://health.people.com.cn/n1/2026/1216/c14739-40852138.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "globe.asahi.com",
+      "title": "AIが診断 、 ドローンで空飛ぶ輸血 ICU生が見たモンゴル医療と日系テックの最前線 ： 朝日新聞GLOBE＋",
+      "url": "https://globe.asahi.com/article/16940265",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "diariodaregiao.com.br",
+      "title": "Hospital de Base de Rio Preto atinge mil transplantes de fígado desde 1998",
+      "url": "https://www.diariodaregiao.com.br/m/mil-novas-chances-para-a-vida.1796265041063",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "vse42.ru",
+      "title": "Бомба внутри : хирурги в Кузбассе спасли женщину с помощью трёх проколов",
+      "url": "https://vse42.ru/news/33647760",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "kienthuc.net.vn",
+      "title": "Bé 2 tháng tuổi nguy kịch vì 35 cm ruột xoắn chặt , hoại tử",
+      "url": "https://kienthuc.net.vn/be-2-thang-tuoi-nguy-kich-vi-35-cm-ruot-xoan-chat-hoai-tu-post1653691.html",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "digi24.ro",
+      "title": "Este zi liberă pe 24 decembrie 2026 ? Ce reguli se aplică în Ajunul Crăciunului , la stat și în privat",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/este-zi-libera-pe-24-decembrie-2026-ce-reguli-se-aplica-in-ajunul-craciunului-la-stat-si-in-privat-4080465",
+      "date": "2026-12-16T05:30:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -7156,166 +7907,6 @@
       "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
       "date": "2026-12-15T11:43:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "IGP-10 desacelera para 0,65% em dezembro e fecha ano em alta de 6,27%, diz FGV",
-      "url": "https://www.infomoney.com.br/economia/igp-10-desacelera-para-065-em-dezembro-e-fecha-ano-em-alta-de-627-diz-fgv/",
-      "date": "2026-12-15T11:42:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
-      "url": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
-      "date": "2026-12-15T11:41:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
-      "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-      "date": "2026-12-15T11:40:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "SCMP",
-      "title": "Paris protests spark health concerns as tear gas disrupts menstrual cycles",
-      "url": "https://www.scmp.com/news/world/europe/article/3378194/paris-protests-spark-health-concerns-tear-gas-disrupts-menstrual-cycles",
-      "date": "2026-12-15T11:40:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
-      "date": "2026-12-15T11:40:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "São Paulo tem primeira morte por Mpox em 2026",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-      "date": "2026-12-15T11:40:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
-      "date": "2026-12-15T11:38:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Burnham rejects Johnson’s claim of ‘catastrophic U-turn’ over Russia – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "date": "2026-12-15T11:38:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Repair notice looms for Fairview Park manager over leaks as smart meters roll out",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378191/repair-notice-looms-fairview-park-manager-over-leaks-smart-meters-roll-out",
-      "date": "2026-12-15T11:37:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Israel diz querer retomar diálogo com Brasil após saída de Netanyahu",
-      "url": "https://www.poder360.com.br/poder-internacional/israel-diz-querer-retomar-dialogo-com-brasil-apos-saida-de-netanyahu/",
-      "date": "2026-12-15T11:37:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "date": "2026-12-15T11:36:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Aden: Between the Houthi threat and political disputes",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-      "date": "2026-12-15T11:36:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "M. Dias Branco (MDIA3) conclui aquisição de 80% da Grespan Pães Congelados",
-      "url": "https://www.infomoney.com.br/mercados/m-dias-branco-mdia3-conclui-aquisicao-de-80-da-grespan-paes-congelados/",
-      "date": "2026-12-15T11:34:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Ata do Copom diz que inflação acelerou e segue acima do teto da meta",
-      "url": "https://www.poder360.com.br/poder-economia/ata-do-copom-diz-que-inflacao-acelerou-e-segue-acima-do-teto-da-meta/",
-      "date": "2026-12-15T11:32:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
-      "date": "2026-12-15T11:32:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Ibaneis Rocha é alvo da PF em ação ligada ao caso Master",
-      "url": "https://www.poder360.com.br/poder-justica/ibaneis-rocha-e-alvo-da-pf-em-acao-ligada-ao-caso-master/",
-      "date": "2026-12-15T11:31:46+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
