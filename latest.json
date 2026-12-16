@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-16T11:43:18.533838+00:00",
-  "start": "2026-12-15T11:43:18.533838+00:00",
+  "cutoff": "2026-12-16T13:17:11.542560+00:00",
+  "start": "2026-12-15T13:17:11.542560+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 30
+      "count": 31
     },
     {
       "source": "Guardian World",
@@ -105,12 +105,12 @@
     {
       "source": "Guardian Business",
       "status": "ok",
-      "count": 17
+      "count": 19
     },
     {
       "source": "BBC Business",
       "status": "ok",
-      "count": 53
+      "count": 51
     },
     {
       "source": "InfoMoney",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "The read operation timed out"
     },
     {
       "source": "Ars Technica",
@@ -229,13 +229,563 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 812,
-  "cluster_count": 805,
+  "raw_count": 813,
+  "cluster_count": 806,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+      "date": "2026-12-16T13:16:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Trump rejeita regulação global da IA no G20, mas admite discutir diretrizes com China",
+      "url": "https://www.infomoney.com.br/mundo/trump-rejeita-regulacao-global-da-ia-no-g20-mas-admite-discutir-diretrizes-com-china/",
+      "date": "2026-12-16T13:16:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
+      "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/",
+      "date": "2026-12-16T13:14:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "‘Political warfare’: Inside Russian ‘hybrid’ attacks in Europe",
+      "url": "https://www.france24.com/en/europe/20261216-political-warfare-inside-russian-hybrid-attacks-in-europe",
+      "date": "2026-12-16T13:11:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+      "date": "2026-12-16T13:11:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Dólar hoje cai ante o real apesar de alta da moeda no exterior",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+      "date": "2026-12-16T13:11:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "HKU ordered to give clear account over degree recognition row in mainland China",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378357/hku-ordered-give-clear-account-over-degree-recognition-row-mainland-china",
+      "date": "2026-12-16T13:09:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Agencia Brasil economia",
+      "title": "Alckmin sanciona lei que institui imposto para big techs",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+      "date": "2026-12-16T13:09:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "8,5 milhões de pessoas realizaram trabalho voluntário em 2025",
+      "url": "https://www.poder360.com.br/poder-economia/85-milhoes-de-pessoas-realizaram-trabalho-voluntario-em-2025/",
+      "date": "2026-12-16T13:00:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Sanae Takaichi courts Xi Jinping at G20 while rallying allies against China’s squeeze",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378329/sanae-takaichi-courts-xi-jinping-g20-while-rallying-allies-against-chinas-squeeze",
+      "date": "2026-12-16T13:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A conta do ajuste fiscal chega ao balcão do INSS",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/a-conta-do-ajuste-fiscal-chega-ao-balcao-do-inss.shtml",
+      "date": "2026-12-16T13:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Já pensou de onde vem o nome do Ministério da Fazenda?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/caetano-w-galindo/2026/12/ja-pensou-de-onde-vem-o-nome-do-ministerio-da-fazenda.shtml",
+      "date": "2026-12-16T13:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Mauro Vieira recebe chanceler paraguaio para discutir tarifa de Itaipu",
+      "url": "https://www.poder360.com.br/poder-governo/mauro-vieira-recebe-chanceler-paraguaio-para-discutir-tarifa-de-itaipu/",
+      "date": "2026-12-16T12:57:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump e Xi concordam em cooperar no setor de chips, diz China",
+      "url": "https://www.poder360.com.br/poder-china/trump-e-xi-concordam-em-cooperar-no-setor-de-chips-diz-china/",
+      "date": "2026-12-16T12:57:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Prefeito de Canoas (RS) é afastado por 180 dias em operação que investiga corrupção",
+      "url": "https://www.infomoney.com.br/politica/prefeito-de-canoas-rs-e-afastado-por-180-dias-em-operacao-que-investiga-corrupcao/",
+      "date": "2026-12-16T12:53:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ministério do Trabalho dá entrevista sobre balanço da gestão 2023-2026",
+      "url": "https://www.poder360.com.br/poder-economia/ministerio-do-trabalho-da-entrevista-sobre-balanco-da-gestao-2023-2026/",
+      "date": "2026-12-16T12:52:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "STAT",
+      "title": "Senate hearing puts pressure on whole-leaf kratom",
+      "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/",
+      "date": "2026-12-16T12:52:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "First Thing: Lavrov photo-op and Ukraine snub overshadows Trump’s G20",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+      "date": "2026-12-16T12:52:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Escala 5×2: quem tem direito e o que falta decidir",
+      "url": "https://www.infomoney.com.br/minhas-financas/escala-5x2-quem-tem-direito-e-o-que-falta-deci/",
+      "date": "2026-12-16T12:50:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Modi’s mega diaspora rallies cause backlash over conflict of interest",
+      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+      "date": "2026-12-16T12:49:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "IPC-S acelera para 0,76% na 2ª quadrissemana dezembro, após 0,66% na 1ª prévia",
+      "url": "https://www.infomoney.com.br/economia/ipc-s-acelera-para-076-na-2a-quadrissemana-dezembro-apos-066-na-1a-previa/",
+      "date": "2026-12-16T12:48:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "What's the story behind the moment a 70-year-old Oklahoma woman was tasered by police?",
+      "url": "https://www.france24.com/en/video/20261216-what-s-the-story-behind-the-moment-a-70-year-old-oklahoma-woman-was-tasered-by-police-1",
+      "date": "2026-12-16T12:44:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Reino Unido: Inflação anual permanece em 3,6% em novembro, abaixo do esperado",
+      "url": "https://www.infomoney.com.br/economia/reino-unido-inflacao-anual-permanece-em-36-em-novembro-abaixo-do-esperado/",
+      "date": "2026-12-16T12:41:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘Door closed forever’ for players who left IPL and joined rival PSL",
+      "url": "https://www.aljazeera.com/sports/2026/12/16/door-closed-forever-for-players-who-left-ipl-and-joined-rival-psl?traffic_source=rss",
+      "date": "2026-12-16T12:40:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "From Trump’s logos to a US$4,000 dress, things you may have missed from G20 in Miami",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
+      "date": "2026-12-16T12:40:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o",
+      "date": "2026-12-16T12:39:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "46,4% dos acordos coletivos sobre fim da 6 X 1 estão fora das regras",
+      "url": "https://www.poder360.com.br/poder-economia/464-dos-acordos-coletivos-sobre-fim-da-6-x-1-estao-fora-das-regras/",
+      "date": "2026-12-16T12:36:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "date": "2026-12-16T12:36:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Indústria e serviços do Reino Unido enfraquecem em dezembro, mostra PMI composto",
+      "url": "https://www.infomoney.com.br/economia/industria-e-servicos-do-reino-unido-enfraquecem-em-dezembro-mostra-pmi-composto/",
+      "date": "2026-12-16T12:34:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Da alta de 30% à ameaça dos 160 mil pontos: o que revelam os gráficos do Ibovespa?",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-160-mil-pontos-analise-tecnica/",
+      "date": "2026-12-16T12:32:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: grupo de partidos lança apoio à reeleição de Hugo Motta",
+      "url": "https://www.poder360.com.br/poder-congresso/ao-vivo-grupo-de-partidos-lanca-apoio-a-reeleicao-de-hugo-motta/",
+      "date": "2026-12-16T12:31:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Britain’s crumbling institutions leave it lagging behind China in AI era",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3378165/britains-crumbling-institutions-leave-it-lagging-behind-china-ai-era",
+      "date": "2026-12-16T12:30:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo",
+      "date": "2026-12-16T12:28:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+      "url": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+      "date": "2026-12-16T12:25:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Pacto entre Brasil, Canadá e México não afetará os EUA, diz chefe do USTR",
+      "url": "https://www.poder360.com.br/poder-internacional/pacto-entre-brasil-canada-e-mexico-nao-afetara-os-eua-diz-chefe-do-ustr/",
+      "date": "2026-12-16T12:24:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Mulheres e homens precisam descansar mais”, diz Lula sobre a 5 X 2",
+      "url": "https://www.poder360.com.br/poder-governo/mulheres-e-homens-precisam-descansar-mais-diz-lula-sobre-a-5-x-2/",
+      "date": "2026-12-16T12:20:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Polícia Civil  de SP investiga rede suspeita de movimentar R$ 261 milhões em fraudes eletrônicas",
+      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-de-sp-investiga-rede-suspeita-de-movimentar-r-261-milhoes-em-fraudes-eletronicas/",
+      "date": "2026-12-16T12:20:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "date": "2026-12-16T12:15:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+      "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+      "date": "2026-12-16T12:14:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
+      "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
+      "date": "2026-12-16T12:10:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Governo publica lei que reúne medidas do novo pacote fiscal",
+      "url": "https://www.poder360.com.br/poder-governo/governo-publica-lei-que-reune-medidas-do-novo-pacote-fiscal/",
+      "date": "2026-12-16T12:08:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Indigenous protesters storm Indian state parliament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
+      "date": "2026-12-16T12:05:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
+      "date": "2026-12-16T12:02:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists",
+      "date": "2026-12-16T12:02:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
+      "url": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+      "date": "2026-12-16T12:01:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+      "date": "2026-12-16T12:00:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
+      "date": "2026-12-16T12:00:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "Guardian Business",
+      "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+      "date": "2026-12-16T12:00:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
+      "date": "2026-12-16T12:00:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "NeoFeed",
+      "title": "Em aposta nas estratégias satélites, gestora desafia índices tradicionais com ETF de ações globais",
+      "url": "https://neofeed.com.br/wealth-management/em-aposta-nas-estrategias-satelites-gestora-desafia-indices-tradicionais-com-etf-de-acoes-globais/",
+      "date": "2026-12-16T12:00:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "STAT",
+      "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+      "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/",
+      "date": "2026-12-16T12:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Defesa Civil amplia em 1.172% o envio de alertas Cell Broadcast e intensifica prevenção diante das chuvas em São Paulo",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-amplia-em-1-172-o-envio-de-alertas-cell-broadcast-e-intensifica-prevencao-diante-das-chuvas-em-sao-paulo/",
+      "date": "2026-12-16T11:59:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "G20: Lula 'antagonista' adota tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+      "url": "https://www.bbc.com/portuguese/articles/c6j9mkd021l2o",
+      "date": "2026-12-16T11:56:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Is Christmas more expensive this year?",
+      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo",
+      "date": "2026-12-16T11:50:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
+      "date": "2026-12-16T11:44:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -288,6 +838,16 @@
     },
     {
       "module": "N2",
+      "source": "France 24",
+      "title": "Zelensky to discuss air defence project on Paris visit",
+      "url": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
+      "date": "2026-12-16T11:32:22+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "SCMP",
       "title": "4 Hongkongers suffer carbon monoxide poisoning in 2 hotpot-linked cases",
       "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378343/4-hongkongers-suffer-carbon-monoxide-poisoning-2-hotpot-linked-cases",
@@ -328,9 +888,29 @@
     },
     {
       "module": "N2",
+      "source": "France 24",
+      "title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
+      "date": "2026-12-16T11:29:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "DW",
       "title": "Ukraine: US hails record prisoner swap amid deadly strikes",
       "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-16T11:26:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+      "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-16T11:26:00+00:00",
       "date_kind": "published",
       "related": [],
@@ -417,6 +997,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Olympic champion Khelif beats France's Hemat to win first fight as a pro",
+      "url": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
+      "date": "2026-12-16T11:13:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N1",
       "source": "Poder360",
       "title": "Com fim da 6 X 1, EBC tira “Repórter Brasil” do ar aos sábados",
@@ -442,6 +1032,26 @@
       "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
       "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-16T11:11:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "date": "2026-12-16T11:08:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US-China trade tensions run high as tariff truce deadline looms",
+      "url": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms",
+      "date": "2026-12-16T11:06:40+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7307,606 +7917,6 @@
       "title": "Saiba quem é Ibaneis Rocha, alvo em nova fase da operação Compliance Zero",
       "url": "https://www.poder360.com.br/poder-justica/saiba-quem-e-ibaneis-rocha-alvo-em-nova-fase-da-operacao-compliance-zero/",
       "date": "2026-12-15T13:17:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Cid critica Febraban e Galípolo e defende política de valorização do real",
-      "url": "https://www.poder360.com.br/poder-congresso/cid-critica-febraban-e-galipolo-e-defende-politica-de-valorizacao-do-real/",
-      "date": "2026-12-15T13:16:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "US asks secretive terrorism court to deport Iraqi man accused of al-Qaida ties",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/secretive-terrorism-court-deport-iraqi-man",
-      "date": "2026-12-15T13:15:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "International Criminal Court receives EU's Sakharov Prize",
-      "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-15T13:14:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Norway names World Cup chant ‘ro!’ word of the year",
-      "url": "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
-      "date": "2026-12-15T13:12:01+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Relembre a relação de Ibaneis com Vorcaro",
-      "url": "https://www.poder360.com.br/poder-justica/relembre-a-relacao-de-ibaneis-com-vorcaro/",
-      "date": "2026-12-15T13:11:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "MIT Technology Review",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "date": "2026-12-15T13:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Women’s World Cup ticket sales cross one-million mark in second window",
-      "url": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-      "date": "2026-12-15T13:08:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues ",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-      "date": "2026-12-15T13:07:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong to ring in 2027 with dancing robots, record fireworks countdown",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378206/hong-kong-ring-2027-dancing-robots-record-fireworks-countdown",
-      "date": "2026-12-15T13:06:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Desastres associados ao El Niño causaram 46 mortes no Brasil",
-      "url": "https://www.poder360.com.br/poder-sustentavel/desastres-associados-ao-el-nino-causaram-46-mortes-no-brasil/",
-      "date": "2026-12-15T13:05:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-      "date": "2026-12-15T13:01:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
-      "date": "2026-12-15T13:00:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "date": "2026-12-15T12:59:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Christa Pike’s attorneys want execution drugs used on her tested independently",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing",
-      "date": "2026-12-15T12:58:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Israel looks to reset EU relations, vows crackdown on settler violence",
-      "url": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-15T12:56:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Pope Leo decries dangers of AI warfare, outer space militarisation",
-      "url": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation",
-      "date": "2026-12-15T12:55:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-      "date": "2026-12-15T12:51:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-      "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
-      "date": "2026-12-15T12:49:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Cathay Pacific launches first direct boarding from new lounge at New York’s JFK airport",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3378202/cathay-pacific-launches-first-direct-boarding-new-lounge-new-yorks-jfk-airport",
-      "date": "2026-12-15T12:48:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero ",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero",
-      "date": "2026-12-15T12:43:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "From a rapper to US lawmakers, anti-Chinese  rhetoric often ignores the facts",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3378106/rapper-us-lawmakers-anti-chinese-rhetoric-often-ignores-facts",
-      "date": "2026-12-15T12:30:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Governo de SP inaugura Espaço Juventude em Itirapina nesta terça-feira (15)",
-      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/espaco-juventude-itirapina/",
-      "date": "2026-12-15T12:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "PF cumpre mandados de busca e apreensão contra ex-governador do DF Ibaneis Rocha",
-      "url": "https://www.infomoney.com.br/brasil/pf-cumpre-mandados-de-busca-e-apreensao-contra-ex-governador-do-df-ibaneis-rocha/",
-      "date": "2026-12-15T12:28:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
-      "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
-      "date": "2026-12-15T12:26:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong ends Dubai’s streak to win ‘world’s leading airport’ in 2026 travel awards",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378201/hong-kong-ends-dubais-streak-win-worlds-leading-airport-2026-travel-awards",
-      "date": "2026-12-15T12:26:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Irã diz que país continua vendendo petróleo apesar do bloqueio dos EUA",
-      "url": "https://www.infomoney.com.br/mundo/ira-diz-que-pais-continua-vendendo-petroleo-apesar-do-bloqueio-dos-eua/",
-      "date": "2026-12-15T12:25:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Sicilian politician charters plane to fly northern Italy workers home for Christmas",
-      "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
-      "date": "2026-12-15T12:25:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Copa do Mundo Feminina tem 1 milhão de ingressos vendidos",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/copa-do-mundo-feminina-tem-1-milhao-de-ingressos-vendidos/",
-      "date": "2026-12-15T12:25:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
-      "date": "2026-12-15T12:25:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair?",
-      "url": "https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/",
-      "date": "2026-12-15T12:23:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "How far can Britain’s ‘pragmatic engagement’ with China go before security concerns bite?",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378188/how-far-can-britains-pragmatic-engagement-china-go-security-concerns-bite",
-      "date": "2026-12-15T12:22:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ucrânia e Rússia realizarão maior troca de prisioneiros da guerra",
-      "url": "https://www.infomoney.com.br/mundo/ucrania-e-russia-realizarao-maior-troca-de-prisioneiros-da-guerra/",
-      "date": "2026-12-15T12:22:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Incêndio na região da 25 de Março passa de 30 horas em SP",
-      "url": "https://www.poder360.com.br/poder-brasil/incendio-na-regiao-da-25-de-marco-passa-de-30-horas-em-sp/",
-      "date": "2026-12-15T12:18:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-      "date": "2026-12-15T12:18:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Meta fined €275 million by French watchdog over online advertising practices",
-      "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
-      "date": "2026-12-15T12:14:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Tunisia’s court upholds life sentence for Rached Ghannouchi",
-      "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
-      "date": "2026-12-15T12:14:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/",
-      "date": "2026-12-15T12:14:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Alvo da PF, Ibaneis nega responsabilidade em decisões do BRB sobre Master",
-      "url": "https://www.poder360.com.br/poder-justica/alvo-da-pf-ibaneis-nega-responsabilidade-em-decisoes-do-brb-sobre-master/",
-      "date": "2026-12-15T12:11:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "St Helens killer who kept victim’s body in freezer found guilty of murder",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/15/st-helens-murder-george-gordon-guilty",
-      "date": "2026-12-15T12:09:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Ex-teacher cleared of indecent assault sues school for HK$312,000 over sacking",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378196/ex-teacher-cleared-indecent-assault-sues-school-hk312000-over-sacking",
-      "date": "2026-12-15T12:07:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Centro de Integração da Cidadania realiza feirão para regularizar dívidas de energia nesta quarta (16)",
-      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/cic-ferraz-dividas/",
-      "date": "2026-12-15T12:06:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Racon reorganiza marcas para simplificar jornada e ampliar negócios",
-      "url": "https://www.infomoney.com.br/business/racon-reorganiza-marcas-para-simplificar-jornada-e-ampliar-negocios/",
-      "date": "2026-12-15T12:04:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "First Thing: European leaders rebuke Putin at G20 summit criticised for enriching Trump",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump",
-      "date": "2026-12-15T12:03:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-      "url": "https://www.bbc.com/portuguese/articles/crgj392y16zpo",
-      "date": "2026-12-15T12:03:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Aviões colidem no solo em aeroporto de Nova York",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
-      "date": "2026-12-15T12:03:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Após ministro descartar federalização, empréstimo da Caixa se torna opção para BRB",
-      "url": "https://www.infomoney.com.br/brasil/apos-ministro-descartar-federalizacao-emprestimo-da-caixa-se-torna-opcao-para-brb/",
-      "date": "2026-12-15T12:01:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
-      "date": "2026-12-15T12:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China streaks ahead with carrier-capable JL-15 jet trainer while US Navy lags",
-      "url": "https://www.scmp.com/news/china/military/article/3378187/china-streaks-ahead-carrier-capable-jl-15-jet-trainer-while-us-navy-lags",
-      "date": "2026-12-15T12:00:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Lawsuit claims nine deaths in California’s deadliest avalanche were preventable",
-      "url": "https://www.theguardian.com/us-news/2026/dec/15/california-avalanche-nine-deaths-lawsuit",
-      "date": "2026-12-15T12:00:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Guardian World",
-      "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
-      "date": "2026-12-15T12:00:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Governo da Argentina vai classificar PCC e Comando Vermelho como terroristas",
-      "url": "https://www.infomoney.com.br/mundo/governo-da-argentina-vai-classificar-pcc-e-comando-vermelho-como-terroristas/",
-      "date": "2026-12-15T11:59:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Photographer tells stories of children’s realities in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-      "date": "2026-12-15T11:58:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
-      "url": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/",
-      "date": "2026-12-15T11:58:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Is the EU able to survive Europe’s rising far-right tide?",
-      "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
-      "date": "2026-12-15T11:57:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
-      "url": "https://www.infomoney.com.br/mundo/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua/",
-      "date": "2026-12-15T11:53:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-      "date": "2026-12-15T11:48:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ações da Nvidia têm oscilação drástico enquanto escrutínio sobre Huang persiste",
-      "url": "https://www.infomoney.com.br/mercados/acoes-da-nvidia-tem-oscilacao-drastico-enquanto-escrutinio-sobre-huang-persiste/",
-      "date": "2026-12-15T11:48:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Petrobras, Pine, M. Dias, Blau, Kepler Weber e mais ações para acompanhar hoje",
-      "url": "https://www.infomoney.com.br/mercados/petrobras-pine-m-dias-blau-kepler-weber-e-mais-acoes-para-acompanhar-hoje/",
-      "date": "2026-12-15T11:46:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "citizen.co.za",
-      "title": "Pregnant patients on floor ? Gauteng health dept sets record straight",
-      "url": "https://www.citizen.co.za/news/south-africa/pregnant-patients-on-floor-gauteng-health-dept-sets-record-straight/",
-      "date": "2026-12-15T11:45:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
-      "date": "2026-12-15T11:43:25+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
