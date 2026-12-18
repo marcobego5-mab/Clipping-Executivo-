@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-18T11:24:26.803266+00:00",
-  "start": "2026-12-17T11:24:26.803266+00:00",
+  "cutoff": "2026-12-18T11:37:10.021875+00:00",
+  "start": "2026-12-17T11:37:10.021875+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,83 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 0
     }
   ],
-  "raw_count": 771,
-  "cluster_count": 763,
+  "raw_count": 768,
+  "cluster_count": 760,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Em crítica indireta, Milei fala em “remover” Lula do continente",
+      "url": "https://www.poder360.com.br/poder-economia/em-critica-indireta-milei-fala-em-remover-lula-do-continente/",
+      "date": "2026-12-18T11:36:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Mega da Virada 2026: Especialista explica se chances de ganhar são maiores em bolões",
+      "url": "https://www.infomoney.com.br/brasil/mega-da-virada-2026-especialista-explica-se-chances-de-ganhar-sao-maiores-em-boloes/",
+      "date": "2026-12-18T11:36:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Alcolumbre: PEC do fim da reeleição não será votada em 2026 por falta de acordo",
+      "url": "https://www.infomoney.com.br/politica/alcolumbre-pec-do-fim-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo/",
+      "date": "2026-12-18T11:34:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Sorocaba conquista o tetracampeonato estadual dos Jogos Regionais do Idoso",
+      "url": "https://www.agenciasp.sp.gov.br/esportes/sorocaba-conquista-o-tetracampeonato-estadual-dos-jogos-regionais-do-idoso/",
+      "date": "2026-12-18T11:31:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Volunteer 'goat checkers' wanted in city park",
+      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o",
+      "date": "2026-12-18T11:27:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Compras de fim de ano: 9 dicas de segurança ao utilizar as linhas dos transportes metropolitanos em SP",
+      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/9-dica-seguranca-transportes/",
+      "date": "2026-12-18T11:25:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "url": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o",
+      "date": "2026-12-18T11:25:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -258,6 +328,16 @@
     },
     {
       "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+      "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+      "date": "2026-12-18T11:19:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "DW",
       "title": "German states approve commission to explore banning far-right AfD",
       "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
@@ -272,6 +352,16 @@
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "date": "2026-12-18T11:17:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "1-month-old baby dies from extreme cold in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+      "date": "2026-12-18T11:14:11+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7248,126 +7338,6 @@
       "title": "Governo de SP mobiliza ajuda para municípíos afetados pelas chuvas",
       "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
       "date": "2026-12-17T11:40:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
-      "url": "https://www.poder360.com.br/poder-economia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/",
-      "date": "2026-12-17T11:35:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
-      "url": "https://www.infomoney.com.br/politica/pt-e-mdb-declaram-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado/",
-      "date": "2026-12-17T11:34:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
-      "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/",
-      "date": "2026-12-17T11:32:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "UE adota 22º pacote de sanções contra Rússia",
-      "url": "https://www.infomoney.com.br/mundo/ue-adota-22o-pacote-de-sancoes-contra-russia/",
-      "date": "2026-12-17T11:30:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "LIVE: Coffin of holocaust survivor Ginette Kolinka arrives at Les Invalides for national tribute",
-      "url": "https://www.france24.com/en/video/20261217-live-coffin-of-holocaust-survivor-ginette-kolinka-arrives-at-les-invalides-for-national-tribute",
-      "date": "2026-12-17T11:30:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Segunda parcela do 13º deve ser paga até sexta (18); veja como calcular os descontos",
-      "url": "https://www.infomoney.com.br/brasil/decimo-terceiro-salario-calculo-descontos-segunda-parcela/",
-      "date": "2026-12-17T11:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Hapvida (HAPV3) mantém estudos para reavaliar portfólio de ativos em fase preliminar",
-      "url": "https://www.infomoney.com.br/mercados/hapvida-hapv3-mantem-estudos-para-reavaliar-portfolio-de-ativos-em-fase-preliminar/",
-      "date": "2026-12-17T11:29:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Conman who murdered and dismembered friend jailed for at least 35 years",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
-      "date": "2026-12-17T11:28:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-      "date": "2026-12-17T11:28:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "SpaceX diz que Musk pode doar ações a crianças após dispensa do período de bloqueio",
-      "url": "https://www.infomoney.com.br/mercados/spacex-diz-que-musk-pode-doar-acoes-a-criancas-apos-dispensa-do-periodo-de-bloqueio/",
-      "date": "2026-12-17T11:27:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Inflação anual do consumidor na zona do euro desacelera para 3,7% em novembro",
-      "url": "https://www.infomoney.com.br/economia/inflacao-anual-do-consumidor-na-zona-do-euro-desacelera-para-37-em-novembro/",
-      "date": "2026-12-17T11:26:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "BC reduz estimativa de expansão do crédito em 2026 a 7,5%, vê desaceleração em 2027",
-      "url": "https://www.infomoney.com.br/economia/bc-reduz-estimativa-de-expansao-do-credito-em-2026-a-75-ve-desaceleracao-em-2027/",
-      "date": "2026-12-17T11:24:55+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
