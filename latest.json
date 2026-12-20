@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-20T21:07:37.236141+00:00",
-  "start": "2026-12-19T21:07:37.236141+00:00",
+  "cutoff": "2026-12-20T22:58:25.245845+00:00",
+  "start": "2026-12-19T22:58:25.245845+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "mismatched tag: line 178, column 2"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "BBC Brasil",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -233,9 +233,239 @@
       "count": 75
     }
   ],
-  "raw_count": 606,
-  "cluster_count": 588,
+  "raw_count": 595,
+  "cluster_count": 578,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Cleitinho quer plebiscito sobre reajuste salarial do governador de MG",
+      "url": "https://www.poder360.com.br/poder-brasil/cleitinho-quer-plebiscito-sobre-reajuste-salarial-do-governador-de-mg/",
+      "date": "2026-12-20T22:50:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
+      "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
+      "date": "2026-12-20T22:40:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Israel’s PM Eisenkot condemns anti-government protest that turned violent",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent",
+      "date": "2026-12-20T22:34:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "date": "2026-12-20T22:28:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "TSE abre ação contra Flávio e Bruno Reis por falta de ônibus no 2º turno",
+      "url": "https://www.poder360.com.br/poder-eleicoes-2026/tse-abre-acao-contra-flavio-e-bruno-reis-por-falta-de-onibus-no-2o-turno/",
+      "date": "2026-12-20T22:28:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+      "url": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
+      "date": "2026-12-20T22:23:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "O G20 e o ego colossal de Trump",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/o-g20-e-o-ego-colossal-de-trump.shtml",
+      "date": "2026-12-20T22:23:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
+      "url": "https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/",
+      "date": "2026-12-20T22:11:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Defesa Civil prevê verão mais quente e chuvoso que a média histórica em São Paulo",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-preve-verao-mais-quente-e-chuvoso-que-a-media-historica-em-sao-paulo/",
+      "date": "2026-12-20T22:05:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Tem horas que a gente não consegue evitar”, diz Tarcísio sobre enchentes",
+      "url": "https://www.poder360.com.br/poder-brasil/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
+      "date": "2026-12-20T22:04:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+      "url": "https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build",
+      "date": "2026-12-20T22:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fuel leak halts launch countdown for SpaceX’s supersized Starship",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship",
+      "date": "2026-12-20T21:54:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "CEO da Kering atribui crise da Gucci a funcionários “deprimidos”, diz jornal",
+      "url": "https://www.infomoney.com.br/business/ceo-da-kering-atribui-crise-da-gucci-a-funcionarios-deprimidos-diz-jornal/",
+      "date": "2026-12-20T21:40:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "2026 has exposed America as a giant with feet of clay",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
+      "date": "2026-12-20T21:30:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador",
+      "url": "https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/",
+      "date": "2026-12-20T21:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Serbia to seek international help over arms factory blast",
+      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-20T21:28:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
+      "url": "https://www.poder360.com.br/poder-internacional/ucrania-volta-a-atacar-ponte-da-crimeia-russia-reage-e-mata-4/",
+      "date": "2026-12-20T21:24:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "date": "2026-12-20T21:16:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
+      "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
+      "date": "2026-12-20T21:12:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Celina reunirá funcionários do BRB para tratar de acordo com a União",
+      "url": "https://www.poder360.com.br/poder-economia/celina-reunira-funcionarios-do-brb-para-tratar-de-acordo-com-a-uniao/",
+      "date": "2026-12-20T21:09:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "A morte do estudante sul-coreano, que virou referência em provas, após suspeitas de fraude com IA",
+      "url": "https://www.bbc.com/portuguese/articles/cv5yy85gw8p1o",
+      "date": "2026-12-20T21:08:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil politica",
+      "title": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+      "date": "2026-12-20T21:02:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "date": "2026-12-20T20:47:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "Al Jazeera",
@@ -2892,15 +3122,7 @@
       "url": "https://www.irishtimes.com/world/us/2026/12/20/vance-fights-through-jeers-to-give-populist-speech-at-turning-point-convention/",
       "date": "2026-12-20T12:15:00+00:00",
       "date_kind": "indexed",
-      "related": [
-        {
-          "source": "Guardian World",
-          "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-          "date": "2026-12-19T22:38:37+00:00",
-          "date_kind": "published"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -5452,311 +5674,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "date": "2026-12-19T22:56:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "date": "2026-12-19T22:47:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-      "date": "2026-12-19T22:46:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Torcedores italianos comemoram o título histórico de Antonelli na F1 em Imola",
-      "url": "https://www.infomoney.com.br/mercados/torcedores-italianos-comemoram-o-titulo-historico-de-antonelli-na-f1-em-imola/",
-      "date": "2026-12-19T22:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "O barquinho em 2027     ",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/o-barquinho-em-2027.shtml",
       "date": "2026-12-19T22:38:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Moraes reduz de 17 para 11 anos e 6 meses a pena de Fátima de Tubarão",
-      "url": "https://www.poder360.com.br/poder-justica/moraes-reduz-de-17-para-11-anos-e-6-meses-a-pena-de-fatima-de-tubarao/",
-      "date": "2026-12-19T22:36:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF",
-      "url": "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
-      "date": "2026-12-19T22:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
-      "url": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/",
-      "date": "2026-12-19T22:23:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "China usa drones para retirar gelo de linhas de transmissão",
-      "url": "https://www.poder360.com.br/poder-china/china-usa-drones-para-retirar-gelo-de-linhas-de-transmissao/",
-      "date": "2026-12-19T22:17:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "MP-SP dá 3 dias para prefeitura explicar segurança na festa de Ano Novo",
-      "url": "https://www.poder360.com.br/poder-justica/mp-sp-da-3-dias-para-prefeitura-explicar-seguranca-na-festa-de-ano-novo/",
-      "date": "2026-12-19T22:13:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "date": "2026-12-19T22:11:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Apoiadores de Netanyahu protestam contra novo governo de Israel",
-      "url": "https://www.poder360.com.br/poder-internacional/apoiadores-de-netanyahu-protestam-contra-novo-governo-de-israel/",
-      "date": "2026-12-19T22:09:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-      "date": "2026-12-19T22:07:15+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "PM de SP emprega drones para reforçar segurança na Baixada Santista neste fim de semana",
-      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/",
-      "date": "2026-12-19T22:03:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Netanyahu diz que Israel está em perigo durante ato contra governo",
-      "url": "https://www.poder360.com.br/poder-internacional/netanyahu-diz-que-israel-esta-em-perigo-durante-ato-contra-governo/",
-      "date": "2026-12-19T22:01:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "date": "2026-12-19T22:00:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
-      "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
-      "date": "2026-12-19T22:00:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Aos 12 anos, ele capturou uma cobra com as próprias mãos. Hoje, ajuda Porto Rico a combater espécies invasoras",
-      "url": "https://www.bbc.com/portuguese/articles/c3dx1x71vd2go",
-      "date": "2026-12-19T21:58:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
-      "url": "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/",
-      "date": "2026-12-19T21:54:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-      "date": "2026-12-19T21:53:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Raízen contrata Moelis e Citi para vender unidade de distribuição de combustíveis",
-      "url": "https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/",
-      "date": "2026-12-19T21:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "Ars Technica",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "date": "2026-12-19T21:46:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Repórter do “SBT” tem celular furtado durante transmissão ao vivo no Rio",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/reporter-do-sbt-tem-celular-furtado-durante-transmissao-ao-vivo-no-rio/",
-      "date": "2026-12-19T21:46:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong is back. But it’s a reinvention, not a return",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
-      "date": "2026-12-19T21:30:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Chile suspends Anglo American copper mine after pollution spill",
-      "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-19T21:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "STF marca audiência sobre Brumadinho",
-      "url": "https://www.infomoney.com.br/mercados/stf-marca-audiencia-sobre-brumadinho/",
-      "date": "2026-12-19T21:26:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "CNI, CNC, CNA e CNT: Adiamento da tributária contribui para transição mais segura",
-      "url": "https://www.infomoney.com.br/economia/cni-cnc-cna-e-cnt-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
-      "date": "2026-12-19T21:25:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sarney segue na UTI e está clinicamente estável, diz Sírio-Libanês",
-      "url": "https://www.poder360.com.br/poder-gente/sarney-segue-na-uti-e-esta-clinicamente-estavel-diz-sirio-libanes/",
-      "date": "2026-12-19T21:22:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Agencia Brasil economia",
-      "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-      "date": "2026-12-19T21:20:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Nigeria faces widespread electricity outage",
-      "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
-      "date": "2026-12-19T21:17:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-      "date": "2026-12-19T21:10:29+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6215,36 +6137,6 @@
       "title": "Como o Congresso rouba o Natal e qualquer Ano Novo de crescimento da economia",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/como-o-congresso-rouba-o-natal-e-qualquer-ano-novo-de-crescimento-da-economia.shtml",
       "date": "2026-12-17T23:15:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "O direito desigual ao descanso",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/priscilla-bacalhau/2026/12/o-direito-desigual-ao-descanso.shtml",
-      "date": "2026-12-17T22:11:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Bairro do Paraíso registra capítulo fundamental da história da cerveja em SP",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/andancas-na-metropole/2026/12/bairro-do-paraiso-registra-capitulo-fundamental-da-historia-da-cerveja-em-sp.shtml",
-      "date": "2026-12-17T22:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "O que fazer quando surge uma gravidez na adolescência?",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-muller/2026/12/o-que-fazer-quando-surge-uma-gravidez-na-adolescencia.shtml",
-      "date": "2026-12-17T21:30:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
