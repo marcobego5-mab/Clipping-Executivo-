@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-21T11:33:22.087642+00:00",
-  "start": "2026-12-18T11:33:22.087642+00:00",
+  "cutoff": "2026-12-21T11:44:28.156659+00:00",
+  "start": "2026-12-18T11:44:28.156659+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -139,8 +139,8 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 15
     },
     {
       "source": "Camara",
@@ -155,12 +155,12 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Estadao editoriais",
@@ -233,9 +233,49 @@
       "count": 75
     }
   ],
-  "raw_count": 1843,
-  "cluster_count": 1785,
+  "raw_count": 1842,
+  "cluster_count": 1784,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Japan jails man for 18 months over hamster killing",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
+      "date": "2026-12-21T11:39:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "ANPD publica edital de concurso com 50 vagas e salário de R$ 17.700",
+      "url": "https://www.poder360.com.br/poder-governo/anpd-publica-edital-de-concurso-com-50-vagas-e-salario-de-r-17-700/",
+      "date": "2026-12-21T11:37:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Movida (MOVI3) anuncia proventos de R$ 300 milhões; veja quem tem direito",
+      "url": "https://www.infomoney.com.br/mercados/movida-movi3-anuncia-proventos-de-r-300-milhoes-veja-quem-tem-direito/",
+      "date": "2026-12-21T11:37:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
+      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+      "date": "2026-12-21T11:34:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N1",
       "source": "Poder360",
@@ -367,6 +407,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "France 24",
+      "title": "France's Barrot first FM to enter Gaza since war",
+      "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+      "date": "2026-12-21T11:18:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Tenda aprova venda de carteira de recebíveis imobiliários de até R$ 350 milhões",
@@ -442,6 +492,16 @@
       "title": "BRB conclui acordo com adesão dos cinco Tribunais de Justiça do País",
       "url": "https://www.infomoney.com.br/mercados/brb-conclui-acordo-com-adesao-dos-cinco-tribunais-de-justica-do-pais/",
       "date": "2026-12-21T11:04:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+      "date": "2026-12-21T11:02:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -18457,76 +18517,6 @@
       "title": "Biblioteca Parque Villa-Lobos é eleita a 32ª melhor do planeta em ranking internacional",
       "url": "https://www.agenciasp.sp.gov.br/cultura/biblioteca-parque-villa-lobos-e-eleita-a-32a-melhor-do-planeta-em-ranking-internacional/",
       "date": "2026-12-18T11:44:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
-      "date": "2026-12-18T11:43:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "IPVA 2027: SP divulga tabela de valores dos veículos para cálculo do imposto",
-      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-sp-divulga-tabela-de-valores-dos-veiculos-para-calculo-do-imposto/",
-      "date": "2026-12-18T11:37:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Em crítica indireta, Milei fala em “remover” Lula do continente",
-      "url": "https://www.poder360.com.br/poder-economia/em-critica-indireta-milei-fala-em-remover-lula-do-continente/",
-      "date": "2026-12-18T11:36:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Mega da Virada 2026: Especialista explica se chances de ganhar são maiores em bolões",
-      "url": "https://www.infomoney.com.br/brasil/mega-da-virada-2026-especialista-explica-se-chances-de-ganhar-sao-maiores-em-boloes/",
-      "date": "2026-12-18T11:36:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-      "url": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-      "date": "2026-12-18T11:35:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-      "date": "2026-12-18T11:35:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Alcolumbre: PEC do fim da reeleição não será votada em 2026 por falta de acordo",
-      "url": "https://www.infomoney.com.br/politica/alcolumbre-pec-do-fim-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo/",
-      "date": "2026-12-18T11:34:03+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
