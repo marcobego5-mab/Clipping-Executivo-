@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-21T05:16:31.035859+00:00",
-  "start": "2026-12-18T05:16:31.035859+00:00",
+  "cutoff": "2026-12-21T07:43:11.078616+00:00",
+  "start": "2026-12-18T07:43:11.078616+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "mismatched tag: line 178, column 2"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "BBC Brasil",
@@ -139,8 +139,8 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "ok",
-      "count": 15
+      "status": "error",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Camara",
@@ -155,12 +155,12 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Estadao editoriais",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Ars Technica",
@@ -229,13 +229,321 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 1844,
-  "cluster_count": 1789,
+  "raw_count": 1826,
+  "cluster_count": 1771,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "India news: Opposition demands debate on SIR in Parliament",
+      "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-21T07:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Man arrested after knifepoint robbery at Hong Kong jewellery shop",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378838/man-arrested-after-knifepoint-robbery-hong-kong-jewellery-shop",
+      "date": "2026-12-21T07:37:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "How a new wave of young private collectors is setting up art spaces in Hong Kong",
+      "url": "https://www.scmp.com/lifestyle/arts/article/3378607/how-new-wave-young-private-collectors-setting-art-spaces-hong-kong",
+      "date": "2026-12-21T07:15:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "US chip row damaged Singapore’s reputation, minister says",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+      "date": "2026-12-21T07:10:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Mainland Chinese applicants cry foul over HKU’s ‘last minute’ online admission test",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test",
+      "date": "2026-12-21T07:04:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Como as redes reagiram aos novos ministros de Lula",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml",
+      "date": "2026-12-21T07:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Como a IA pode avançar tão rápido e mudar tão pouco?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ezra-klein/2026/12/como-a-ia-pode-avancar-tao-rapido-e-mudar-tao-pouco.shtml",
+      "date": "2026-12-21T07:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Malaysia’s PM under pressure after coalition partner quits",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+      "date": "2026-12-21T06:39:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "SCMP",
+      "title": "Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+      "date": "2026-12-21T06:34:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+      "date": "2026-12-21T06:24:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Beavers return to Castle Howard estate",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo",
+      "date": "2026-12-21T06:20:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378824/frankie-valli-four-seasons-lead-singer-dies-92",
+      "date": "2026-12-21T06:20:20+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "DW",
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+          "date": "2026-12-21T06:02:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+      "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+      "date": "2026-12-21T06:15:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
+      "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+      "date": "2026-12-21T06:11:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+      "date": "2026-12-21T06:05:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "South Korea weathers Trump’s troop pull-out threat – for now",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+      "date": "2026-12-21T06:04:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+      "date": "2026-12-21T06:02:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
+      "url": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
+      "date": "2026-12-21T06:00:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
+      "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
+      "date": "2026-12-21T06:00:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+      "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+      "date": "2026-12-21T06:00:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+      "date": "2026-12-21T06:00:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "date": "2026-12-21T05:58:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong Jockey Club nurse’s bail extended on 13 counts of deception",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378819/hong-kong-jockey-club-nurses-bail-extended-13-counts-deception",
+      "date": "2026-12-21T05:55:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Hundreds given free meals at Christmas event ",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+      "date": "2026-12-21T05:49:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+      "date": "2026-12-21T05:47:46+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "AI wedding bells set off alarm bells at OpenAI",
+      "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-21T05:40:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "date": "2026-12-21T05:39:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong police on the hunt for 4 men suspected of attacking couple with knives",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378816/hong-kong-police-hunt-4-men-suspected-attacking-couple-knives",
+      "date": "2026-12-21T05:36:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Air India reports staff to police over theft of plane parts",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+      "date": "2026-12-21T05:22:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "date": "2026-12-21T05:20:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -18055,494 +18363,6 @@
       "title": "Investigado como elo entre Ibaneis e Vorcaro, Léo Valverde é preso",
       "url": "https://www.poder360.com.br/poder-justica/investigado-como-elo-entre-ibaneis-e-vorcaro-leo-valverde-e-preso/",
       "date": "2026-12-18T07:46:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "AI talking toys land on US retailers’ naughty list for sex chats, dangerous advice",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
-      "date": "2026-12-18T07:42:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-      "date": "2026-12-18T07:41:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-      "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-      "date": "2026-12-18T07:36:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-      "date": "2026-12-18T07:31:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-      "date": "2026-12-18T07:31:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-      "date": "2026-12-18T07:30:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
-      "date": "2026-12-18T07:30:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "date": "2026-12-18T07:23:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-      "date": "2026-12-18T07:20:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Lion dance, dim sum and Cantopop: IShowSpeed’s whirlwind return to Hong Kong",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378592/lion-dance-dim-sum-and-cantopop-ishowspeeds-whirlwind-return-hong-kong",
-      "date": "2026-12-18T07:08:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
-      "date": "2026-12-18T07:07:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-      "date": "2026-12-18T07:06:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
-      "date": "2026-12-18T07:05:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
-      "url": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
-      "date": "2026-12-18T07:00:15+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "date": "2026-12-18T07:00:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Receita Federal disponibiliza página para orientar pessoas físicas sobre CNPJ técnico",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-cnpj-tecnico.shtml",
-      "date": "2026-12-18T07:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Guardian Business",
-      "title": "Homes for sale in England and Scotland near festive shopping – in pictures",
-      "url": "https://www.theguardian.com/money/gallery/2026/dec/18/homes-for-sale-festive-shopping-england-scotland-in-pictures",
-      "date": "2026-12-18T07:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "date": "2026-12-18T06:58:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-      "date": "2026-12-18T06:57:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows",
-      "url": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
-      "date": "2026-12-18T06:53:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Banco do Japão eleva juros a 1,5%, maior taxa em 31 anos",
-      "url": "https://www.poder360.com.br/poder-economia/banco-do-japao-eleva-juros-a-15-maior-taxa-em-31-anos/",
-      "date": "2026-12-18T06:43:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Death toll from India coal mine explosion rises to 42",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-      "date": "2026-12-18T06:40:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "A reset of diplomatic ties between the EU and the AES?",
-      "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-18T06:39:00+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "DW",
-          "title": "A reset of diplomatic ties between the EU and the Sahel?",
-          "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf",
-          "date": "2026-12-18T06:39:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Former Kosovo PM released after supporters violently confront police",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-      "date": "2026-12-18T06:38:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Temperatures to plunge to 10 degrees on Monday as cold front brings winter chill",
-      "url": "https://www.scmp.com/weather/article/3378587/hong-kong-temperature-plunge-10-degrees-monday-cold-front-hits",
-      "date": "2026-12-18T06:21:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-      "date": "2026-12-18T06:21:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Heath's restoration to 'cut fire and flood risk'",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
-      "date": "2026-12-18T06:15:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16",
-      "url": "https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16",
-      "date": "2026-12-18T06:12:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Volunteers claim secrecy is slowing nurdle clean up",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo",
-      "date": "2026-12-18T06:10:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-      "date": "2026-12-18T06:07:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
-      "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
-      "date": "2026-12-18T06:06:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Al Jazeera",
-      "title": "JD Vance is wrong about the NHS",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
-      "date": "2026-12-18T06:05:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Beyond the journey: Why migrants matter for MENA’s development",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
-      "date": "2026-12-18T06:04:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "'Judge me on the cost of living' says PM",
-      "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo",
-      "date": "2026-12-18T06:00:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-      "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-      "date": "2026-12-18T06:00:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
-      "date": "2026-12-18T06:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses",
-      "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-      "date": "2026-12-18T06:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-      "date": "2026-12-18T06:00:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-      "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-      "date": "2026-12-18T06:00:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Can AI Break the Locks Protecting Your Data?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
-      "date": "2026-12-18T05:57:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "British traveller, 36, arrested after allegedly attacking Hong Kong airport staff",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378579/british-traveller-36-arrested-after-allegedly-attacking-hong-kong-airport-staff",
-      "date": "2026-12-18T05:56:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "How much can a stadium change in 50 years?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
-      "date": "2026-12-18T05:49:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-      "date": "2026-12-18T05:48:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "‘Equality on paper’: why Malaysia’s citizenship law for mothers remains in limbo",
-      "url": "https://www.scmp.com/week-asia/people/article/3378576/equality-paper-why-malaysias-citizenship-law-mothers-remains-limbo",
-      "date": "2026-12-18T05:39:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-      "date": "2026-12-18T05:37:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-      "date": "2026-12-18T05:33:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-      "date": "2026-12-18T05:27:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
-      "date": "2026-12-18T05:18:13+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
