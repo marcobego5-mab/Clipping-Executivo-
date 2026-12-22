@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-22T03:06:05.551537+00:00",
-  "start": "2026-12-21T03:06:05.551537+00:00",
+  "cutoff": "2026-12-22T05:06:28.848007+00:00",
+  "start": "2026-12-21T05:06:28.848007+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "mismatched tag: line 178, column 2"
     },
     {
       "source": "BBC Brasil",
@@ -139,8 +139,8 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 15
     },
     {
       "source": "Camara",
@@ -155,12 +155,12 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Estadao editoriais",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -229,13 +229,203 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 800,
-  "cluster_count": 787,
+  "raw_count": 802,
+  "cluster_count": 789,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "date": "2026-12-22T05:00:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Money pours in for Jacky Liang’s family and Asian-American safety after fatal attack",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378913/money-pours-jacky-liangs-family-and-asian-american-safety-after-fatal-attack",
+      "date": "2026-12-22T05:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "In Indonesia and the Philippines, VP downfalls expose perils of electoral ‘supertickets’",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378944/indonesia-and-philippines-vp-downfalls-expose-perils-electoral-supertickets",
+      "date": "2026-12-22T04:51:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
+      "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-22T04:51:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong cancels cold weather warning but Christmas weekend chill is on the way",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378942/hong-kong-cancels-cold-weather-warning-christmas-weekend-chill-way",
+      "date": "2026-12-22T04:30:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "date": "2026-12-22T04:20:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+      "date": "2026-12-22T04:15:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Malaysian deputy PM pick Khaled skips swearing-in as Anwar-Umno rift widens",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
+      "date": "2026-12-22T04:09:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+      "date": "2026-12-22T04:02:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Palestinian man saves puppy after Israeli demolition",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+      "date": "2026-12-22T03:58:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "UN Security Council recommends caretaker leader as Guterres successor search stalls",
+      "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
+      "date": "2026-12-22T03:52:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Woman dead, 3 others injured after car and van collide on Hong Kong’s Lantau Island",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378934/woman-dead-3-others-injured-after-car-and-van-collide-hong-kongs-lantau-island",
+      "date": "2026-12-22T03:47:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+      "date": "2026-12-22T03:40:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids ",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+      "date": "2026-12-22T03:30:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+      "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+      "date": "2026-12-22T03:29:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "date": "2026-12-22T03:24:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+      "url": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
+      "date": "2026-12-22T03:20:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+      "date": "2026-12-22T03:13:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+      "date": "2026-12-22T03:03:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -7645,176 +7835,6 @@
       "title": "China detains 60 people in diseased pork scandal",
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
       "date": "2026-12-21T05:06:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-      "date": "2026-12-21T05:01:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-      "date": "2026-12-21T05:00:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
-      "date": "2026-12-21T04:58:58+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-      "date": "2026-12-21T04:56:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
-      "date": "2026-12-21T04:56:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "date": "2026-12-21T04:51:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Israel suspected in Iranian scientist assassination",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "date": "2026-12-21T04:47:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
-      "date": "2026-12-21T04:39:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "date": "2026-12-21T04:34:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
-      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-      "date": "2026-12-21T04:31:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
-      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
-      "date": "2026-12-21T04:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-      "date": "2026-12-21T03:41:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-      "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-      "date": "2026-12-21T03:25:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
-      "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
-      "date": "2026-12-21T03:20:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "The giant winter waves of Nazare, Portugal are back",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-      "date": "2026-12-21T03:19:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "date": "2026-12-21T03:15:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Copper mine in Chile still spilling contaminated water into river",
-      "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-      "date": "2026-12-21T03:15:23+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
