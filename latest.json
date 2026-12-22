@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-22T11:27:21.803114+00:00",
-  "start": "2026-12-21T11:27:21.803114+00:00",
+  "cutoff": "2026-12-22T11:40:51.825303+00:00",
+  "start": "2026-12-21T11:40:51.825303+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,67 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 802,
-  "cluster_count": 791,
+  "raw_count": 798,
+  "cluster_count": 786,
   "candidates": [
+    {
+      "module": "N5",
+      "source": "Poder360",
+      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+      "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox/",
+      "date": "2026-12-22T11:40:34+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "Agencia Brasil saude",
+          "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+          "date": "2026-12-22T11:06:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Confiança do consumidor melhora em dezembro, mas fecha ano 5,1 pontos mais fraca",
+      "url": "https://www.infomoney.com.br/economia/confianca-do-consumidor-melhora-em-dezembro-mas-fecha-ano-51-pontos-mais-fraca/",
+      "date": "2026-12-22T11:35:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Polícia Civil e MP fazem tráfico de drogas e lavagem de dinheiro em SP",
+      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-e-mp-fazem-trafico-de-drogas-e-lavagem-de-dinheiro-em-sp/",
+      "date": "2026-12-22T11:30:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Flávio Bolsonaro e Willer Tomaz são alvos de mandados de busca em operação da PF",
+      "url": "https://www.infomoney.com.br/politica/flavio-bolsonaro-e-willer-tomaz-sao-alvos-de-mandados-de-busca-em-operacao-da-pf/",
+      "date": "2026-12-22T11:29:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Contribuintes têm até 31 de dezembro para regularizar pendências no Cadin e manter isenção do IPVA 2027",
+      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/contribuintes-tem-ate-31-de-dezembro-para-regularizar-pendencias-no-cadin-e-manter-isencao-do-ipva-2027/",
+      "date": "2026-12-22T11:29:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -252,6 +310,16 @@
       "title": "Crescimento econômico do Reino Unido no 3º tri é revisado para baixo",
       "url": "https://www.infomoney.com.br/economia/crescimento-economico-do-reino-unido-no-3o-tri-e-revisado-para-baixo/",
       "date": "2026-12-22T11:19:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "date": "2026-12-22T11:19:18+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -352,16 +420,6 @@
       "title": "Chips: China ameaça retaliar EUA após aval parlamentar a maior controle de exportação",
       "url": "https://www.infomoney.com.br/mundo/chips-china-ameaca-retaliar-eua-apos-aval-parlamentar-a-maior-controle-de-exportacao/",
       "date": "2026-12-22T11:06:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
-      "date": "2026-12-22T11:06:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7747,106 +7805,6 @@
       "title": "Manchester United fans watch their team sink to 90-year low",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
       "date": "2026-12-21T11:43:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Japan jails man for 18 months over hamster killing",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
-      "date": "2026-12-21T11:39:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "ANPD publica edital de concurso com 50 vagas e salário de R$ 17.700",
-      "url": "https://www.poder360.com.br/poder-governo/anpd-publica-edital-de-concurso-com-50-vagas-e-salario-de-r-17-700/",
-      "date": "2026-12-21T11:37:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Movida (MOVI3) anuncia proventos de R$ 300 milhões; veja quem tem direito",
-      "url": "https://www.infomoney.com.br/mercados/movida-movi3-anuncia-proventos-de-r-300-milhoes-veja-quem-tem-direito/",
-      "date": "2026-12-21T11:37:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
-      "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
-      "date": "2026-12-21T11:34:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-      "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-      "date": "2026-12-21T11:34:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "São Paulo suspende rodízio de veículos a partir desta segunda",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda",
-      "date": "2026-12-21T11:33:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "date": "2026-12-21T11:31:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Exportações chinesas de veículos e baterias sobem 63,4% em novembro",
-      "url": "https://www.poder360.com.br/poder-china/exportacoes-chinesas-de-veiculos-e-baterias-sobem-634-em-novembro/",
-      "date": "2026-12-21T11:30:15+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Como será o funcionamento dos bancos no Natal e no Ano-Novo? Veja horários",
-      "url": "https://www.infomoney.com.br/brasil/funcionamento-bancos-ultima-semana-ano/",
-      "date": "2026-12-21T11:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Guardian Business",
-      "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-      "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-      "date": "2026-12-21T11:28:45+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
