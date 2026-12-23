@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-23T03:03:10.384697+00:00",
-  "start": "2026-12-22T03:03:10.384697+00:00",
+  "cutoff": "2026-12-23T05:06:57.793864+00:00",
+  "start": "2026-12-22T05:06:57.793864+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -40,7 +40,7 @@
     {
       "source": "WHO",
       "status": "error",
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "not well-formed (invalid token): line 3, column 347"
     },
     {
       "source": "BBC Science",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -229,13 +229,113 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 780,
-  "cluster_count": 768,
+  "raw_count": 750,
+  "cluster_count": 741,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+      "date": "2026-12-23T04:38:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Clint Eastwood dead at 96",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+      "date": "2026-12-23T04:34:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+      "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-23T04:04:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+      "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-23T04:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s modernising army makes running repairs on damaged drone with 3D printers",
+      "url": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers",
+      "date": "2026-12-23T04:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+      "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
+      "date": "2026-12-23T04:00:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Killers of Russian siblings and Thai family sentenced to death in Pattaya",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya",
+      "date": "2026-12-23T03:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight",
+      "date": "2026-12-23T03:20:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Plane’s dicey landing in Las Vegas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+      "date": "2026-12-23T03:10:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+      "date": "2026-12-23T03:03:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "SCMP",
@@ -252,6 +352,26 @@
       "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
       "url": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
       "date": "2026-12-23T03:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+      "date": "2026-12-23T02:55:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "date": "2026-12-23T02:55:23+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -670,6 +790,16 @@
       "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
       "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
       "date": "2026-12-23T00:52:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "date": "2026-12-23T00:50:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6769,15 +6899,7 @@
       "url": "https://www.ghanamma.com/2026/12/22/gold-fields-donates-1-76m-medical-equipment-67/",
       "date": "2026-12-22T06:30:00+00:00",
       "date_kind": "indexed",
-      "related": [
-        {
-          "source": "ghanamma.com",
-          "title": "Gold Fields Donates $1 . 76m Medical Equipment – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/22/gold-fields-donates-1-76m-medical-equipment-57/",
-          "date": "2026-12-22T04:00:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -6787,15 +6909,7 @@
       "url": "https://www.rutlandherald.com/news/business/tlc-healthcare-appoints-hansen-yuncken-to-build-its-200-million-hallam-integrated-healthcare-precinct/article_53396a77-d47c-5f71-89de-198bb7fef1dd.html",
       "date": "2026-12-22T06:30:00+00:00",
       "date_kind": "indexed",
-      "related": [
-        {
-          "source": "timesargus.com",
-          "title": "TLC Healthcare Appoints Hansen Yuncken to Build Its ~$200 Million Hallam Integrated Healthcare Precinct",
-          "url": "https://www.timesargus.com/news/business/tlc-healthcare-appoints-hansen-yuncken-to-build-its-200-million-hallam-integrated-healthcare-precinct/article_f4d3b73f-a414-5719-91af-07244f72f1f1.html",
-          "date": "2026-12-22T04:00:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -7162,414 +7276,6 @@
       "title": "UN appoints caretaker chief as search for Guterres successor stalls",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
       "date": "2026-12-22T05:11:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "date": "2026-12-22T05:06:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-      "date": "2026-12-22T05:05:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "date": "2026-12-22T05:00:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-      "date": "2026-12-22T05:00:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Money pours in for Jacky Liang’s family and Asian-American safety after fatal attack",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378913/money-pours-jacky-liangs-family-and-asian-american-safety-after-fatal-attack",
-      "date": "2026-12-22T05:00:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "One Nation tells members of $16m war chest ahead of next federal election",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
-      "date": "2026-12-22T04:54:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "In Indonesia and the Philippines, VP downfalls expose perils of electoral ‘supertickets’",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378944/indonesia-and-philippines-vp-downfalls-expose-perils-electoral-supertickets",
-      "date": "2026-12-22T04:51:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
-      "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-22T04:51:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
-      "url": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-22T04:51:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Live: Macron to meet with Lebanese president in Beirut",
-      "url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
-      "date": "2026-12-22T04:33:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong cancels cold weather warning but Christmas weekend chill is on the way",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378942/hong-kong-cancels-cold-weather-warning-christmas-weekend-chill-way",
-      "date": "2026-12-22T04:30:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-      "date": "2026-12-22T04:20:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-      "date": "2026-12-22T04:15:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Malaysian deputy PM pick Khaled skips swearing-in as Anwar-Umno rift widens",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
-      "date": "2026-12-22T04:09:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-      "date": "2026-12-22T04:02:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dantri.com.vn",
-      "title": "Bà nội trợ lấy bằng bác sĩ ở tuổi 62 , hành nghề tới năm 86 tuổi",
-      "url": "https://dantri.com.vn/lao-dong-viec-lam/ba-noi-tro-lay-bang-bac-si-o-tuoi-62-hanh-nghe-toi-nam-86-tuoi-20261221112008106.htm",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "asiabulletin.com",
-      "title": "Lancang - Mekong experts gather in Cambodia to advance regional traditional medicine cooperation",
-      "url": "http://www.asiabulletin.com/news/279517680/lancang-mekong-experts-gather-in-cambodia-to-advance-regional-traditional-medicine-cooperation",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "n.yam.com",
-      "title": "天晟醫院營養師分享冬至湯圓 吃得巧照顧骨骼與肌肉健康的好時機",
-      "url": "https://n.yam.com/Article/20261222623093",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "novilist.hr",
-      "title": "Dodijeljena odličja Hrvatskog liječničkog zbora za 2025 . godinu , evo laureata",
-      "url": "https://www.novilist.hr/rijeka-regija/dodijeljena-odlicja-hrvatskog-lijecnickog-zbora-za-2025-godinu-evo-laureata/",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "vnexpress.net",
-      "title": "Người nhà bệnh nhân ngủ ngoài trời trong đêm rét buốt",
-      "url": "https://vnexpress.net/nguoi-nha-benh-nhan-ngu-ngoai-troi-trong-dem-ret-buot-5158673.html",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "clickorlando.com",
-      "title": "Thousands of Kaiser nurses across California begin 48 - hour strike over AI concerns",
-      "url": "https://www.clickorlando.com/business/2026/12/22/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns/",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "wboc.com",
-          "title": "Thousands of Kaiser nurses across California begin 48 - hour strike over AI concerns",
-          "url": "https://www.wboc.com/news/national/thousands-of-kaiser-nurses-across-california-begin-48-hour-strike-over-ai-concerns/article_07453a49-b7ed-5c6b-ac76-3235971163ab.html",
-          "date": "2026-12-22T04:00:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "baikal-daily.ru",
-      "title": "В сёлах Бурятии открылись новые амбулатория и ФАП | Байкал - Дейли - Новости Бурятии и Улан - Удэ в реальном времени",
-      "url": "https://www.baikal-daily.ru/news/173/536778/",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "rosario3.com",
-      "title": "Policías recorrieron el Vilela y repartieron juguetes para niños y niñas de cara a la Navidad",
-      "url": "https://www.rosario3.com/informaciongeneral/policias-recorrieron-el-vilela-y-repartieron-juguetes-para-ninos-y-ninas-de-cara-a-la-navidad-20261221-0075.html",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "cna.com.tw",
-      "title": "伊拉克總理稱無人機襲車輛 傳美軍打擊伊朗目標 | 國際",
-      "url": "https://www.cna.com.tw/news/aopl/202612220070.aspx",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dantri.com.vn",
-      "title": "Tận mắt loài bò sát lớn nhất thế giới được nuôi ở Nha Trang",
-      "url": "https://dantri.com.vn/khoa-hoc/tan-mat-loai-bo-sat-lon-nhat-the-gioi-duoc-nuoi-o-nha-trang-20261222081001509.htm",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "61saat.com",
-      "title": "Konyada ken binada 1 kişi öldü , 8 kişi sağ kurtarıldı",
-      "url": "https://www.61saat.com/konyada-coken-binada-1-kisi-oldu-8-kisi-sag-kurtarildi",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "0223.com.ar",
-      "title": "Protesta en el Inareps por el desfinanciamiento y la falta de personal : denuncian que no hay licitaciones para medicamentos e insumos",
-      "url": "http://www.0223.com.ar/nota/2026-12-21-19-9-0-trabajadores-del-inareps-reclamaron-por-falta-de-insumos-y-personal-asi-es-imposible-funcionar-como-hospital",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "baikal-daily.ru",
-      "title": "В Бурятии водители без прав попали в ДТП | Байкал - Дейли - Новости Бурятии и Улан - Удэ в реальном времени",
-      "url": "https://www.baikal-daily.ru/news/20/536828/",
-      "date": "2026-12-22T04:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Palestinian man saves puppy after Israeli demolition",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-      "date": "2026-12-22T03:58:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "UN Security Council recommends caretaker leader as Guterres successor search stalls",
-      "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
-      "date": "2026-12-22T03:52:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "Ars Technica",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "date": "2026-12-22T03:49:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Woman dead, 3 others injured after car and van collide on Hong Kong’s Lantau Island",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378934/woman-dead-3-others-injured-after-car-and-van-collide-hong-kongs-lantau-island",
-      "date": "2026-12-22T03:47:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-      "date": "2026-12-22T03:40:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
-      "url": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
-      "date": "2026-12-22T03:39:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids ",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
-      "date": "2026-12-22T03:30:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-      "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
-      "date": "2026-12-22T03:29:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-      "date": "2026-12-22T03:24:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
-      "url": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
-      "date": "2026-12-22T03:20:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
-      "date": "2026-12-22T03:13:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "date": "2026-12-22T03:03:14+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
