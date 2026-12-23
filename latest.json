@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-23T11:28:05.806518+00:00",
-  "start": "2026-12-22T11:28:05.806518+00:00",
+  "cutoff": "2026-12-23T11:40:52.573152+00:00",
+  "start": "2026-12-22T11:40:52.573152+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -89,8 +89,8 @@
     },
     {
       "source": "France 24",
-      "status": "ok",
-      "count": 24
+      "status": "error",
+      "error": "not well-formed (invalid token): line 10, column 92"
     },
     {
       "source": "DW",
@@ -105,7 +105,7 @@
     {
       "source": "Guardian Business",
       "status": "ok",
-      "count": 20
+      "count": 40
     },
     {
       "source": "BBC Business",
@@ -229,13 +229,63 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 758,
-  "cluster_count": 751,
+  "raw_count": 763,
+  "cluster_count": 756,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Experimental Parkinson’s therapy built with Alibaba AI model cleared for US clinical trials",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+      "date": "2026-12-23T11:36:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Rússia lança forte ataque com mísseis contra Ucrânia pouco antes do cessar-fogo",
+      "url": "https://www.infomoney.com.br/mundo/russia-lanca-forte-ataque-com-misseis-contra-ucrania-pouco-antes-do-cessar-fogo/",
+      "date": "2026-12-23T11:34:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "'Boas Festas': a trágica história do autor de uma das mais famosas canções natalinas do Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c6vg2zzn5231o",
+      "date": "2026-12-23T11:32:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Polícia Civil do DF mira suspeitos de planejar ataques antes da posse presidencial",
+      "url": "https://www.infomoney.com.br/politica/policia-civil-do-df-mira-suspeitos-de-planejar-ataques-antes-da-posse-presidencial/",
+      "date": "2026-12-23T11:30:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+      "date": "2026-12-23T11:30:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -267,11 +317,31 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
+      "url": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
+      "date": "2026-12-23T11:17:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Lula-Alckmin pedem fim de ação de Flávio sobre uso de estrutura pública na campanha",
       "url": "https://www.infomoney.com.br/politica/lula-alckmin-pedem-fim-de-acao-de-flavio-sobre-uso-de-estrutura-publica-na-campanha/",
       "date": "2026-12-23T11:15:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+      "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "date": "2026-12-23T11:15:04+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -777,6 +847,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+      "date": "2026-12-23T10:00:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "SCMP",
       "title": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup",
@@ -1082,6 +1162,16 @@
       "title": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
       "url": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
       "date": "2026-12-23T09:00:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/gobowen-railway-station-closure-community-hub-station",
+      "date": "2026-12-23T09:00:28+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1542,6 +1632,36 @@
       "title": "Afghan Taliban says 12 killed in Pakistani air strike",
       "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
       "date": "2026-12-23T07:05:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "What happened when one of Scotland’s most deprived towns built a community-owned wind turbine?",
+      "url": "https://www.theguardian.com/environment/2026/dec/23/wind-turbine-kilbirnie-scotland",
+      "date": "2026-12-23T07:00:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
+      "url": "https://www.theguardian.com/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
+      "date": "2026-12-23T07:00:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "‘A blatant double standard’: South African wine farm workers test positive for pesticides banned in EU",
+      "url": "https://www.theguardian.com/global-development/2026/dec/23/south-african-wine-farm-workers-pesticides-banned-in-eu-chemicals-winery",
+      "date": "2026-12-23T07:00:25+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -3949,6 +4069,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "Federal government joins states for first time in lawsuit against Roblox",
+      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+      "date": "2026-12-22T19:24:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
@@ -4153,6 +4283,16 @@
       "source": "Guardian editorials",
       "title": "The Guardian view on universities: ministers must stop ignoring them | Editorial",
       "url": "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
+      "date": "2026-12-22T18:30:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
       "date": "2026-12-22T18:30:10+00:00",
       "date_kind": "published",
       "related": [],
@@ -5675,6 +5815,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "date": "2026-12-22T16:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "BBC Brasil",
       "title": "'Por que escolhi passar o Natal sozinha'",
@@ -6475,6 +6625,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "Moment Space X launches and catches rocket booster from mid-air - video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+      "date": "2026-12-22T13:43:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N1",
       "source": "Poder360",
       "title": "Restrições dos EUA à China pressionam ações de fabricantes de chips",
@@ -6610,6 +6770,16 @@
       "title": "Christmas Eve supermoon to light up UK night sky",
       "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
       "date": "2026-12-22T13:08:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Guardian Business",
+      "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+      "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+      "date": "2026-12-22T13:08:12+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7265,116 +7435,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N5",
-      "source": "Poder360",
-      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
-      "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox/",
-      "date": "2026-12-22T11:40:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Pela 1ª vez, auxílio-aluguel do Estado abre caminho para recomeço a mais de 11,3 mil mulheres vítimas de violência",
-      "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/auxilio-aluguel-do-estado-abre-caminho-para-recomeco-a-mais-de-11-mil-mulheres-vitimas-de-violencia/",
-      "date": "2026-12-22T11:40:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Record-breaking El Nino to peak in January and continue driving 'extreme weather'",
-      "url": "https://www.france24.com/en/environment/20261222-el-nino-to-peak-in-january-then-stay-strong-for-three-months",
-      "date": "2026-12-22T11:37:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Confiança do consumidor melhora em dezembro, mas fecha ano 5,1 pontos mais fraca",
-      "url": "https://www.infomoney.com.br/economia/confianca-do-consumidor-melhora-em-dezembro-mas-fecha-ano-51-pontos-mais-fraca/",
-      "date": "2026-12-22T11:35:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Polícia Civil e MP fazem tráfico de drogas e lavagem de dinheiro em SP",
-      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-e-mp-fazem-trafico-de-drogas-e-lavagem-de-dinheiro-em-sp/",
-      "date": "2026-12-22T11:30:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
-      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-e-mp-fazem-operacao-contra-o-trafico-de-drogas-e-lavagem-de-dinheiro/",
-      "date": "2026-12-22T11:30:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
-      "date": "2026-12-22T11:29:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Flávio Bolsonaro e Willer Tomaz são alvos de mandados de busca em operação da PF",
-      "url": "https://www.infomoney.com.br/politica/flavio-bolsonaro-e-willer-tomaz-sao-alvos-de-mandados-de-busca-em-operacao-da-pf/",
-      "date": "2026-12-22T11:29:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ecuador: Town buried in mud after flash flood",
-      "url": "https://www.france24.com/en/video/20261222-ecuador-town-buried-in-mud-after-flash-flood",
-      "date": "2026-12-22T11:29:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Contribuintes têm até 31 de dezembro para regularizar pendências no Cadin e manter isenção do IPVA 2027",
-      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/contribuintes-tem-ate-31-de-dezembro-para-regularizar-pendencias-no-cadin-e-manter-isencao-do-ipva-2027/",
-      "date": "2026-12-22T11:29:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "The world's weirdest race: Run until only one remains",
-      "url": "https://www.france24.com/en/the-world-s-weirdest-race-run-until-only-one-remains",
-      "date": "2026-12-22T11:28:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Na Câmara dos Deputados, o cristianismo agora tem dono",
@@ -7788,16 +7848,6 @@
       "title": "Tempo de celebrar e refletir",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/tempo-de-celebrar-e-refletir.shtml",
       "date": "2026-12-20T15:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Chester ou peru, escolha seu Natal enquanto pode",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marceloleite/2026/12/chester-ou-peru-escolha-seu-natal-enquanto-pode.shtml",
-      "date": "2026-12-20T11:30:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
