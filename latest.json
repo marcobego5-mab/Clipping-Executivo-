@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-24T01:23:29.882903+00:00",
-  "start": "2026-12-23T01:23:29.882903+00:00",
+  "cutoff": "2026-12-24T03:04:59.026708+00:00",
+  "start": "2026-12-23T03:04:59.026708+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -45,7 +45,7 @@
     {
       "source": "BBC Science",
       "status": "ok",
-      "count": 41
+      "count": 42
     },
     {
       "source": "MIT Technology Review",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "mismatched tag: line 178, column 2"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "BBC Brasil",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "The read operation timed out"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,212 @@
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 745,
-  "cluster_count": 738,
+  "raw_count": 731,
+  "cluster_count": 722,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "PT divulga vídeo de fim de ano e convoca para posse de Lula",
+      "url": "https://www.poder360.com.br/poder-partidos-politicos/pt-divulga-video-de-fim-de-ano-e-convoca-para-posse-de-lula/",
+      "date": "2026-12-24T03:04:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+      "date": "2026-12-24T03:00:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Malaysia’s economy grew 5.5 per cent – why are families budgeting week by week?",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week",
+      "date": "2026-12-24T03:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Calor extremo: Inmet põe 16 Estados e DF em alerta vermelho",
+      "url": "https://www.poder360.com.br/poder-brasil/calor-extremo-inmet-poe-16-estados-e-df-em-alerta-vermelho/",
+      "date": "2026-12-24T02:58:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
+      "date": "2026-12-24T02:43:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+      "date": "2026-12-24T02:33:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
+      "date": "2026-12-24T02:24:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Airport Authority sacks contractor who used travellers’ email addresses to rig survey",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379188/airport-authority-sacks-contractor-who-used-travellers-email-addresses-rig-survey",
+      "date": "2026-12-24T02:15:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
+      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
+      "date": "2026-12-24T02:14:36+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "Al Jazeera",
+          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+          "date": "2026-12-23T23:36:16+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "date": "2026-12-24T02:10:17+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "SCMP",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+          "date": "2026-12-23T23:35:30+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Guardian World",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "date": "2026-12-23T19:28:27+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula regulamenta licença-paternidade de 10 dias a partir de 2027",
+      "url": "https://www.poder360.com.br/poder-governo/lula-regulamenta-licenca-paternidade-de-10-dias-a-partir-de-2027/",
+      "date": "2026-12-24T02:03:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "date": "2026-12-24T02:00:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Christmas spirit endures as historic Hong Kong hillside chapel enters new chapter",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379166/christmas-spirit-endures-historic-hong-kong-hillside-chapel-enters-new-chapter",
+      "date": "2026-12-24T02:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Com vitória democrata, a Washington de 2027 será uma cidade dividida",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml",
+      "date": "2026-12-24T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Man in France allegedly throws twin babies from third-floor window",
+      "url": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
+      "date": "2026-12-24T01:54:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Singapore store lowers shutters for Jungkook’s shopping spree as fans jostle",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379182/singapore-store-lowers-shutters-jungkooks-shopping-spree-fans-jostle",
+      "date": "2026-12-24T01:39:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Has Hong Kong forgotten how to enjoy its prosperity?",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378833/has-hong-kong-forgotten-how-enjoy-its-prosperity",
+      "date": "2026-12-24T01:30:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "date": "2026-12-24T01:12:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "Guardian World",
@@ -564,34 +767,6 @@
       "date": "2026-12-23T23:37:15+00:00",
       "date_kind": "published",
       "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-      "date": "2026-12-23T23:36:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-      "date": "2026-12-23T23:35:30+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "Guardian World",
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "date": "2026-12-23T19:28:27+00:00",
-          "date_kind": "published"
-        }
-      ],
       "evidence": "candidate_only"
     },
     {
@@ -6835,226 +7010,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-      "date": "2026-12-23T03:03:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "SCMP",
-      "title": "Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379057/hong-kong-club-hit-merger-row-halts-new-perpetual-memberships-fixes-resale-fee",
-      "date": "2026-12-23T03:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
-      "url": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
-      "date": "2026-12-23T03:00:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-      "date": "2026-12-23T02:55:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "date": "2026-12-23T02:55:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379049/celebrating-christmas-hong-kong-where-catch-festive-lights-shop-and-dine",
-      "date": "2026-12-23T02:50:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "date": "2026-12-23T02:50:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
-      "url": "https://www.scmp.com/news/china/science/article/3379052/humans-were-greening-deserts-northwest-china-3000-years-ago-study-finds",
-      "date": "2026-12-23T02:45:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Clint Eastwood, a compassionate conservative who ditched Trump",
-      "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-      "date": "2026-12-23T02:41:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Australia’s Coles gets US$234 million sales boost amid Woolworths’ hack chaos",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3379060/australias-coles-gets-us234-million-sales-boost-amid-woolworths-hack-chaos",
-      "date": "2026-12-23T02:39:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China exam proctors slammed for cutting candidates’ eyelashes before arts entrance exam",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379058/china-exam-proctors-slammed-cutting-candidates-eyelashes-arts-entrance-exam",
-      "date": "2026-12-23T02:38:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
-      "url": "https://www.bbc.com/portuguese/articles/cm8669yzngp5o",
-      "date": "2026-12-23T02:32:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
-      "url": "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil/",
-      "date": "2026-12-23T02:28:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "date": "2026-12-23T02:22:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "China tem 3 casos e uma morte por vírus Mers; OMS monitora",
-      "url": "https://www.poder360.com.br/poder-saude/china-tem-3-casos-e-uma-morte-por-virus-mers-oms-monitora/",
-      "date": "2026-12-23T02:15:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "date": "2026-12-23T02:12:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dead at 96",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
-      "date": "2026-12-23T02:11:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-      "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
-      "date": "2026-12-23T02:10:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-      "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "date": "2026-12-23T02:07:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Clint Eastwood morre aos 96 anos",
-      "url": "https://www.poder360.com.br/poder-cultura/clint-eastwood-morre-aos-96-anos/",
-      "date": "2026-12-23T02:01:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
-      "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
-      "date": "2026-12-23T02:00:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
-      "url": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
-      "date": "2026-12-23T02:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Trump vai atacar Cuba",
@@ -7090,56 +7045,6 @@
       "title": "A democracia que não se protege deixa de sê-lo",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/a-democracia-que-nao-se-protege-deixa-de-se-lo.shtml",
       "date": "2026-12-23T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Gilmar diz que Deltan faz “discurso farsesco de perseguição”",
-      "url": "https://www.poder360.com.br/poder-justica/gilmar-diz-que-deltan-faz-discurso-farsesco-de-perseguicao/",
-      "date": "2026-12-23T01:56:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-      "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-      "date": "2026-12-23T01:54:07+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "date": "2026-12-23T01:49:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Anti-Eisenkot government protests in Israel",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-      "date": "2026-12-23T01:48:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Will 2027 bring US-China mutually assured construction?",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378768/will-2027-bring-us-china-mutually-assured-construction",
-      "date": "2026-12-23T01:30:06+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7618,56 +7523,6 @@
       "title": "Como a IA pode avançar tão rápido e mudar tão pouco?",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ezra-klein/2026/12/como-a-ia-pode-avancar-tao-rapido-e-mudar-tao-pouco.shtml",
       "date": "2026-12-21T07:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "República das bananas com aval do TSE",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lygia-maria/2026/12/republica-das-bananas-com-aval-do-tse.shtml",
-      "date": "2026-12-21T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Não há solução mágica para áreas alagadas, mas há conhecimento científico, e falta decisão política",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/nao-ha-solucao-magica-para-areas-alagadas-mas-ha-conhecimento-cientifico-e-falta-decisao-politica.shtml",
-      "date": "2026-12-21T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "O acesso ao sagrado pode ser destruído quando tudo é acessível à razão",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/luizfelipeponde/2026/12/o-acesso-ao-sagrado-pode-ser-destruido-quando-tudo-e-acessivel-a-razao.shtml",
-      "date": "2026-12-21T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "E não deixeis a IA cair em tentação",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/e-nao-deixeis-a-ia-cair-em-tentacao.shtml",
-      "date": "2026-12-21T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Tempestades, bancos e governos alertam para dependência digital",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marcos-de-vasconcellos/2026/12/tempestades-bancos-e-governos-alertam-para-dependencia-digital.shtml",
-      "date": "2026-12-21T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
