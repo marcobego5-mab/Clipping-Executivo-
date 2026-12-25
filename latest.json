@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-25T11:26:35.358893+00:00",
-  "start": "2026-12-24T11:26:35.358893+00:00",
+  "cutoff": "2026-12-25T11:38:21.091622+00:00",
+  "start": "2026-12-24T11:38:21.091622+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "mismatched tag: line 178, column 2"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "BBC Brasil",
@@ -139,13 +139,13 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "ok",
-      "count": 15
+      "status": "error",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Camara",
       "status": "error",
-      "error": "syntax error: line 1, column 0"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Poder360",
@@ -160,7 +160,7 @@
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Estadao editoriais",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,49 @@
       "count": 75
     }
   ],
-  "raw_count": 578,
-  "cluster_count": 563,
+  "raw_count": 575,
+  "cluster_count": 560,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer",
+      "url": "https://www.poder360.com.br/poder-saude/estudo-identifica-sinais-cerebrais-que-podem-anteceder-o-alzheimer/",
+      "date": "2026-12-25T11:33:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "date": "2026-12-25T11:32:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
+      "date": "2026-12-25T11:30:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Desidratação pode comprometer o aproveitamento do whey protein",
+      "url": "https://www.poder360.com.br/poder-saude/desidratacao-pode-comprometer-o-aproveitamento-do-whey-protein/",
+      "date": "2026-12-25T11:27:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N1",
       "source": "Poder360",
@@ -262,6 +302,16 @@
       "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
       "url": "https://www.poder360.com.br/poder-economia/bc-limita-repasses-de-dinheiro-a-noite-e-nos-fins-de-semana/",
       "date": "2026-12-25T11:19:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "date": "2026-12-25T11:17:31+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5381,86 +5431,6 @@
       "title": "Coreia do Sul diz que superávit com EUA não decorre de práticas comerciais desleais",
       "url": "https://www.infomoney.com.br/economia/coreia-do-sul-diz-que-superavit-com-eua-nao-decorre-de-praticas-comerciais-desleais/",
       "date": "2026-12-24T11:39:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Bangladesh: Hasina plans return despite death sentence",
-      "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-      "date": "2026-12-24T11:37:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Bolsonaro pede autorização ao STF para receber visita de Malafaia e padre",
-      "url": "https://www.infomoney.com.br/politica/bolsonaro-pede-autorizacao-ao-stf-para-receber-visita-de-malafaia-e-padre/",
-      "date": "2026-12-24T11:35:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "MS confirma 2 mortes após enchentes; mais de 900 pessoas estão desabrigadas",
-      "url": "https://www.infomoney.com.br/brasil/ms-confirma-2-mortes-apos-enchentes-mais-de-900-pessoas-estao-desabrigadas/",
-      "date": "2026-12-24T11:32:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "date": "2026-12-24T11:32:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-      "date": "2026-12-24T11:29:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Wellington Dias deixará ministério e assumirá liderança do governo no Senado em 2027",
-      "url": "https://www.infomoney.com.br/politica/wellington-dias-deixara-ministerio-e-assumira-lideranca-do-governo-no-senado-em-2027/",
-      "date": "2026-12-24T11:28:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
-      "date": "2026-12-24T11:27:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "CSN vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
-      "url": "https://www.infomoney.com.br/mercados/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
-      "date": "2026-12-24T11:26:43+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
