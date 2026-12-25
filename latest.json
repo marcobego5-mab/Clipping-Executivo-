@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-25T10:58:38.339419+00:00",
-  "start": "2026-12-24T10:58:38.339419+00:00",
+  "cutoff": "2026-12-25T11:26:35.358893+00:00",
+  "start": "2026-12-24T11:26:35.358893+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -194,8 +194,8 @@
     },
     {
       "source": "Nature",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "source": "IEEE Spectrum",
@@ -233,15 +233,131 @@
       "count": 75
     }
   ],
-  "raw_count": 585,
-  "cluster_count": 572,
+  "raw_count": 578,
+  "cluster_count": 563,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "19% dos apostadores consideram jogar em bets ilegais, diz Ipsos-Ipec",
+      "url": "https://www.poder360.com.br/poder-pesquisas/19-dos-apostadores-consideram-jogar-em-bets-ilegais-diz-ipsos-ipec/",
+      "date": "2026-12-25T11:19:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
+      "url": "https://www.poder360.com.br/poder-internacional/cuba-nao-tem-petroleo-diz-trump-ao-comparar-ilha-com-venezuela/",
+      "date": "2026-12-25T11:19:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
+      "url": "https://www.poder360.com.br/poder-economia/bc-limita-repasses-de-dinheiro-a-noite-e-nos-fins-de-semana/",
+      "date": "2026-12-25T11:19:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+      "url": "https://www.poder360.com.br/poder-brasil/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar/",
+      "date": "2026-12-25T11:10:03+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "Agencia Brasil geral",
+          "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+          "date": "2026-12-24T20:00:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Bom Prato: confira o funcionamento dos restaurantes neste fim de semana",
+      "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-confira-o-funcionamento-dos-restaurantes-neste-fim-de-semana-3/",
+      "date": "2026-12-25T11:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ondas de calor são desastres silenciosos, diz pesquisadora",
+      "url": "https://www.poder360.com.br/poder-sustentavel/ondas-de-calor-sao-desastres-silenciosos-diz-pesquisadora/",
+      "date": "2026-12-25T11:09:08+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "Agencia Brasil geral",
+          "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+          "date": "2026-12-24T19:16:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Sydney records coldest Christmas in 14 years",
+      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-25T11:05:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
+      "url": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o",
+      "date": "2026-12-25T11:01:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "date": "2026-12-25T11:00:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "DW",
       "title": "Georgia's surrogacy industry is booming, but at what cost?",
       "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-25T10:51:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "date": "2026-12-25T10:48:41+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -262,6 +378,16 @@
       "title": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
       "url": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo",
       "date": "2026-12-25T10:37:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+      "date": "2026-12-25T10:37:24+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2201,16 +2327,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
-      "date": "2026-12-24T20:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
@@ -2386,16 +2502,6 @@
       "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
       "date": "2026-12-24T19:16:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-      "date": "2026-12-24T19:16:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5355,186 +5461,6 @@
       "title": "CSN vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
       "url": "https://www.infomoney.com.br/mercados/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
       "date": "2026-12-24T11:26:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "SpaceX atrela limites de velocidade de satélites na Ucrânia à guerra de drones",
-      "url": "https://www.infomoney.com.br/mundo/spacex-atrela-limites-de-velocidade-de-satelites-na-ucrania-a-guerra-de-drones/",
-      "date": "2026-12-24T11:25:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-      "date": "2026-12-24T11:22:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Itamaraty repudia possibilidade de ação militar dos EUA em Cuba",
-      "url": "https://www.infomoney.com.br/mundo/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba/",
-      "date": "2026-12-24T11:22:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética",
-      "url": "https://www.infomoney.com.br/politica/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica/",
-      "date": "2026-12-24T11:19:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
-      "url": "https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo",
-      "date": "2026-12-24T11:18:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
-      "url": "https://www.infomoney.com.br/brasil/janeiro-tera-bandeira-tarifaria-verde-sem-custo-extra-na-conta-de-luz/",
-      "date": "2026-12-24T11:17:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Biggest supermoon of 2026 lights up night sky",
-      "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po",
-      "date": "2026-12-24T11:17:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "EUA e China prorrogam acordo comercial de Busan por 6 meses",
-      "url": "https://www.poder360.com.br/poder-economia/eua-e-china-prorrogam-acordo-comercial-de-busan-por-6-meses/",
-      "date": "2026-12-24T11:11:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
-      "date": "2026-12-24T11:11:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-      "date": "2026-12-24T11:08:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-      "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-      "date": "2026-12-24T11:03:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o",
-      "date": "2026-12-24T11:02:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China protests to Japan after knifeman who broke into embassy gets suspended jail term",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term",
-      "date": "2026-12-24T11:00:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Are Hong Kong’s restaurants cooking up their best Christmas since Covid?",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid",
-      "date": "2026-12-24T11:00:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
-      "date": "2026-12-24T11:00:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-      "date": "2026-12-24T11:00:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Por que o Uruguai deixou de reconhecer oficialmente o Natal há mais de 100 anos?",
-      "url": "https://www.infomoney.com.br/mundo/por-que-o-uruguai-deixou-de-reconhecer-oficialmente-o-natal-ha-mais-de-100-anos/",
-      "date": "2026-12-24T11:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Como a tecnologia deve transformar o planejamento patrimonial em 2027",
-      "url": "https://www.infomoney.com.br/advisor/como-a-tecnologia-deve-transformar-o-planejamento-patrimonial-em-2027/",
-      "date": "2026-12-24T11:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
