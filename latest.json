@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-25T09:02:21.487133+00:00",
-  "start": "2026-12-24T09:02:21.487133+00:00",
+  "cutoff": "2026-12-25T10:58:38.339419+00:00",
+  "start": "2026-12-24T10:58:38.339419+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -59,8 +59,8 @@
     },
     {
       "source": "G1 geral",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Agencia Brasil geral",
@@ -145,7 +145,7 @@
     {
       "source": "Camara",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "syntax error: line 1, column 0"
     },
     {
       "source": "Poder360",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -229,19 +229,417 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 587,
-  "cluster_count": 575,
+  "raw_count": 585,
+  "cluster_count": 572,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Georgia's surrogacy industry is booming, but at what cost?",
+      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-25T10:51:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+      "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+      "date": "2026-12-25T10:38:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
+      "url": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo",
+      "date": "2026-12-25T10:37:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+      "date": "2026-12-25T10:30:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+      "date": "2026-12-25T10:24:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "Telecel Foundation transforms Kumasi South Hospital mother and baby unit – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/telecel-foundation-transforms-kumasi-south-hospitals-mother-and-baby-unit-26/",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "beijingbulletin.com",
+      "title": "  Space hospital  underpins crewed missions , advances healthcare on Earth",
+      "url": "http://www.beijingbulletin.com/news/279523926/space-hospital-underpins-crewed-missions-advances-healthcare-on-earth",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "freepressjournal.in",
+      "title": "Free Cancer Camp Benefits 5 , 560 People In Sindkhed Raja",
+      "url": "https://www.freepressjournal.in/pune/free-cancer-camp-benefits-5560-people-in-sindkhed-raja",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "prokerala.com",
+      "title": "IANS Year Ender : India Ayush sector strengthens global leadership in traditional medicine",
+      "url": "https://www.prokerala.com/news/articles/a1853439.html",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haber7.com",
+      "title": "3 otomobil ve 1 tırın karıştığı kazada 1 kişi hayatını kaybetti , 3 kişi yaralandı",
+      "url": "https://www.haber7.com/guncel/haber/3687884-3-otomobil-ve-1-tirin-karistigi-kazada-1-kisi-hayatini-kaybetti-3-kisi-yaralandi",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "onlinekhabar.com",
+      "title": "डा . केसीको जीवनरक्षाको माग गर्दै चिकित्सकहरूको प्रदर्शन",
+      "url": "https://www.onlinekhabar.com/2026/12/2084304/doctors-protest-demanding-the-life-of-dr-kc",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "sabah.com.tr",
+      "title": "Yunanistanda kabus büyüyor ! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
+      "url": "https://www.sabah.com.tr/dunya/yunanistanda-kabus-buyuyor-1-haftada-grip-nedeniyle-33-kisi-hayatini-kaybetti-7729349",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "akhbarona.com",
+      "title": "وزير الصحة يستنفر المسؤولين .. تقليص آجال المواعيد وتوفير الأدوية في صدارة الأولويات",
+      "url": "https://www.akhbarona.com/society/438202.html",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "danas.rs",
+      "title": "Kako nam zdravstveni sistem ubija roditelje ? ",
+      "url": "https://www.danas.rs/vesti/drustvo/kako-nam-zdravstveni-sistem-ubija-roditelje/",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Sumgayıtta kalbi duran hasta 17 dakikalık masajla hayata döndürüldü",
+      "url": "https://www.haberler.com/saglik/sumgayit-ta-kalbi-duran-hasta-17-dakikalik-masajla-20561033-haberi/",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "fakti.bg",
+      "title": "Морбили в Швейцария : 73 души са под карантина ᐉ Новини от Fakti . bg - Свят",
+      "url": "https://fakti.bg/world/1114729-morbili-v-shveicaria-73-dushi-sa-pod-karantina",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "onlinekhabar.com",
+      "title": "अर्घाखाँची दुर्घटना अपडेट : दुई जनाको मृत्यु , चार जना गम्भीर घाइते",
+      "url": "https://www.onlinekhabar.com/2026/12/2084469/arghakhanchi-accident-update-two-dead-four-seriously-injured",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "radikal.com.tr",
+      "title": "Yunanistanda bir haftada Kovid - 19 ve grip nedeniyle 33 kişi hayatını kaybetti",
+      "url": "https://www.radikal.com.tr/dunya/yunanistanda-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti-42146/",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tatar-inform.ru",
+      "title": "Базарно - Матакская ЦРБ получила 30 новых цифровых аппаратов ЭКГ с планшетами",
+      "url": "https://www.tatar-inform.ru/news/bazarno-matakskaya-crb-polucila-30-novyx-cifrovyx-apparatov-ekg-s-plansetami-6054221",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Manisa Kulada emniyet şeridindeki tıra arkadan çarpan tırın sürücüsü yaralandı",
+      "url": "https://www.haberler.com/3-sayfa/manisa-kula-da-emniyet-seridindeki-tira-arkadan-20561074-haberi/",
+      "date": "2026-12-25T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+      "date": "2026-12-25T10:10:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China woman cares for 100 ‘family’ animals at derelict zoo costing US$45,000 a year to run",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379348/china-woman-cares-100-family-animals-derelict-zoo-costing-us45000-year-run",
+      "date": "2026-12-25T10:10:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong stresses charging piles are safe after EV emits smoke in Fanling",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling",
+      "date": "2026-12-25T10:05:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+      "date": "2026-12-25T10:04:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-25T10:03:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
+      "date": "2026-12-25T10:00:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "How China’s military spent the past year gearing up for its key 2027 target",
+      "url": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target",
+      "date": "2026-12-25T10:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379289/singapores-orchard-road-lights-christmas-can-it-remain-shopping-haven",
+      "date": "2026-12-25T10:00:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "MIT Technology Review",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "date": "2026-12-25T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
+      "url": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
+      "date": "2026-12-25T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula terá um Congresso mais à direita: quais os riscos para 2027?",
+      "url": "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/",
+      "date": "2026-12-25T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Israeli army probe finds it killed its own soldier in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "date": "2026-12-25T09:54:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong shivers on Christmas Day as cold weather warning issued",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
+      "date": "2026-12-25T09:42:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Four facts about ousted PM Sheikh Hasina's planned return to Bangladesh",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+      "date": "2026-12-25T09:42:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Trump refuses to rule out military action against Cuba",
+      "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+      "date": "2026-12-25T09:37:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "The language of Jesus, on the lips of Syria’s children",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+      "date": "2026-12-25T09:28:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
+      "date": "2026-12-25T09:14:22+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "BBC Science",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+          "date": "2026-12-24T22:02:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data",
+      "date": "2026-12-25T09:04:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N1",
       "source": "Poder360",
       "title": "Saiba quem chefia os postos diplomáticos do Brasil no exterior",
       "url": "https://www.poder360.com.br/poder-internacional/saiba-quem-chefia-os-postos-diplomaticos-do-brasil-no-exterior/",
       "date": "2026-12-25T09:00:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Syrians celebrate Christmas amid instability",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "date": "2026-12-25T09:00:52+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -302,6 +700,26 @@
       "title": "Oposição cresce, mira anistia, mas diverge sobre estratégias em 2027",
       "url": "https://www.poder360.com.br/poder-congresso/oposicao-cresce-mira-anistia-mas-diverge-sobre-estrategias-em-2027/",
       "date": "2026-12-25T08:58:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "date": "2026-12-25T08:54:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "date": "2026-12-25T08:50:57+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1370,16 +1788,6 @@
       "title": "What’s behind the record $1 trillion US holiday shopping spree?",
       "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
       "date": "2026-12-24T22:08:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
-      "date": "2026-12-24T22:02:12+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5142,426 +5550,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sobe para 3 o número de mortos em desabamento em Franco da Rocha",
-      "url": "https://www.poder360.com.br/poder-brasil/sobe-para-3-o-numero-de-mortos-em-desabamento-em-franco-da-rocha/",
-      "date": "2026-12-24T10:57:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Ukraine and European allies call for 48-hour truce to be extended",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-      "date": "2026-12-24T10:53:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "date": "2026-12-24T10:50:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Al Jazeera",
-      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-      "date": "2026-12-24T10:46:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Onda de calor no Natal: quando as temperaturas devem voltar a cair?",
-      "url": "https://www.infomoney.com.br/brasil/onda-de-calor-no-natal-quando-as-temperaturas-devem-voltar-a-cair/",
-      "date": "2026-12-24T10:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Última e maior superlua desde 2019 ilumina o céu ao redor do mundo",
-      "url": "https://www.bbc.com/portuguese/articles/c61mmlp1kevxo",
-      "date": "2026-12-24T10:44:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "International Stabilisation Force to deploy in Gaza by February",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-      "date": "2026-12-24T10:44:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
-      "date": "2026-12-24T10:41:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese woman mocked for building US$16,000 courtyard that looks like graveyard",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379277/chinese-woman-mocked-building-us16000-courtyard-looks-graveyard",
-      "date": "2026-12-24T10:39:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Afghanistan claims retaliatory strikes on Pakistan",
-      "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-24T10:38:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-      "date": "2026-12-24T10:34:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "It should be easier for women to have more babies, says minister – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-      "date": "2026-12-24T10:32:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Police arrest 119 over scams totalling HK$120m, including fake concert tickets",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379273/police-arrest-119-over-scams-totalling-hk120m-including-fake-concert-tickets",
-      "date": "2026-12-24T10:31:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Brasil investe R$ 189 milhões em foguete próprio para lançar satélites",
-      "url": "https://www.infomoney.com.br/brasil/brasil-investe-r-189-milhoes-em-foguete-proprio-para-lancar-satelites/",
-      "date": "2026-12-24T10:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Trampolim está com 500 vagas abertas em cursos profissionalizantes gratuitos",
-      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/trampolim-esta-com-500-vagas-abertas-em-cursos-profissionalizantes-gratuitos/",
-      "date": "2026-12-24T10:28:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Christmas charity street fair blends fundraising with community placemaking",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379272/christmas-charity-street-fair-blends-fundraising-community-placemaking",
-      "date": "2026-12-24T10:15:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Quem são os cristãos que não comemoram o Natal?",
-      "url": "https://www.bbc.com/portuguese/articles/cqj99jkgr8ego",
-      "date": "2026-12-24T10:15:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
-      "date": "2026-12-24T10:10:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "date": "2026-12-24T10:10:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-      "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-      "date": "2026-12-24T10:07:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ukraine: Foster families offer children a new home",
-      "url": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-      "date": "2026-12-24T10:01:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-      "date": "2026-12-24T10:01:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Singapore’s 2026 viral highlights: minister’s Dear You slip, haze row and AI risks",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379185/singapores-2026-viral-highlights-ministers-dear-you-slip-haze-row-and-ai-risks",
-      "date": "2026-12-24T10:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-      "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
-      "date": "2026-12-24T10:00:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "MIT Technology Review",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "date": "2026-12-24T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Da pejotização às emendas: os julgamentos que o STF deixou para 2027",
-      "url": "https://www.infomoney.com.br/politica/da-pejotizacao-as-emendas-os-julgamentos-que-o-stf-deixou-para-2027/",
-      "date": "2026-12-24T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho",
-      "url": "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/",
-      "date": "2026-12-24T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "France: 2027 presidential election dates changed",
-      "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-      "date": "2026-12-24T09:59:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Holiday travellers face delays as storms sweep across US",
-      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-      "date": "2026-12-24T09:59:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Bethlehem: Christians fear for their future amid regional tensions",
-      "url": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
-      "date": "2026-12-24T09:55:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-      "date": "2026-12-24T09:55:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Christmas truce takes effect in war-weary Ukraine",
-      "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-      "date": "2026-12-24T09:53:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-      "date": "2026-12-24T09:50:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-      "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-24T09:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "url": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo",
-      "date": "2026-12-24T09:49:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-      "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-      "date": "2026-12-24T09:34:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "STAT",
-      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
-      "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/",
-      "date": "2026-12-24T09:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "STAT",
-      "title": "Opinion: Women’s health needs more than recognition. It needs science",
-      "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/",
-      "date": "2026-12-24T09:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "STAT",
-      "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
-      "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/",
-      "date": "2026-12-24T09:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "SCMP",
-      "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
-      "date": "2026-12-24T09:29:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China patrols near Sabina Shoal in push for routine presence in contested waters",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
-      "date": "2026-12-24T09:18:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Top court to review 4 legal issues in subversion case, rejects injustice claims",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379259/top-court-review-4-legal-issues-subversion-case-rejects-injustice-claims",
-      "date": "2026-12-24T09:17:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Com vitória democrata, a Washington de 2027 será uma cidade dividida",
@@ -6067,16 +6055,6 @@
       "title": "Cinco intérpretes dão corpo a caminhos distintos no teatro em 2026",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/12/cinco-interpretes-dao-corpo-a-caminhos-distintos-no-teatro-em-2026.shtml",
       "date": "2026-12-22T14:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Na Câmara dos Deputados, o cristianismo agora tem dono",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rodrigo-toniol/2026/12/na-camara-dos-deputados-o-cristianismo-agora-tem-dono.shtml",
-      "date": "2026-12-22T10:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
