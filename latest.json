@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-25T01:25:14.054719+00:00",
-  "start": "2026-12-24T01:25:14.054719+00:00",
+  "cutoff": "2026-12-25T03:05:06.564180+00:00",
+  "start": "2026-12-24T03:05:06.564180+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,163 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 609,
-  "cluster_count": 596,
+  "raw_count": 604,
+  "cluster_count": 592,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "date": "2026-12-25T03:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "SCMP",
+      "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+      "date": "2026-12-25T03:00:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
+      "url": "https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll",
+      "date": "2026-12-25T02:58:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Lavish China dowry of 5 flats, 2 cars, 3kg gold, US$300,000 cash sparks hilarity online",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379299/lavish-china-dowry-5-flats-2-cars-3kg-gold-us300000-cash-sparks-hilarity-online",
+      "date": "2026-12-25T02:40:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "date": "2026-12-25T02:37:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "date": "2026-12-25T02:30:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "date": "2026-12-25T02:30:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "date": "2026-12-25T02:23:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Argentina’s Milei bets on Trump ties to ‘recover’ Falklands from UK",
+      "url": "https://www.scmp.com/news/world/americas/article/3379297/argentinas-milei-bets-trump-ties-recover-falklands-uk",
+      "date": "2026-12-25T02:07:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
+      "date": "2026-12-25T02:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Sobre o Natal em Cuba e o Réveillon na Flórida",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-greenhalgh/2026/12/sobre-o-natal-em-cuba-e-o-reveillon-na-florida.shtml",
+      "date": "2026-12-25T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Champanhe está caro? Prove o crémant",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/isabelle-moreira-lima/2026/12/champanhe-esta-caro-prove-o-cremant.shtml",
+      "date": "2026-12-25T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong’s child protection reforms are a start, not the finish line",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378989/hong-kongs-child-protection-reforms-are-start-not-finish-line",
+      "date": "2026-12-25T01:30:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "date": "2026-12-25T01:19:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "date": "2026-12-25T01:15:21+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -4160,15 +4310,7 @@
       "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
       "date": "2026-12-24T11:08:00+00:00",
       "date_kind": "published",
-      "related": [
-        {
-          "source": "Al Jazeera",
-          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "date": "2026-12-24T02:10:17+00:00",
-          "date_kind": "published"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -5590,171 +5732,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "PT divulga vídeo de fim de ano e convoca para posse de Lula",
-      "url": "https://www.poder360.com.br/poder-partidos-politicos/pt-divulga-video-de-fim-de-ano-e-convoca-para-posse-de-lula/",
-      "date": "2026-12-24T03:04:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
-      "date": "2026-12-24T03:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Malaysia’s economy grew 5.5 per cent – why are families budgeting week by week?",
-      "url": "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week",
-      "date": "2026-12-24T03:00:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Calor extremo: Inmet põe 16 Estados e DF em alerta vermelho",
-      "url": "https://www.poder360.com.br/poder-brasil/calor-extremo-inmet-poe-16-estados-e-df-em-alerta-vermelho/",
-      "date": "2026-12-24T02:58:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Watch: Santa's many faces and festivities around the world",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o",
-      "date": "2026-12-24T02:57:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
-      "date": "2026-12-24T02:43:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Can West Africa stay economically united after the Sahel split?",
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-      "date": "2026-12-24T02:33:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
-      "date": "2026-12-24T02:24:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Airport Authority sacks contractor who used travellers’ email addresses to rig survey",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379188/airport-authority-sacks-contractor-who-used-travellers-email-addresses-rig-survey",
-      "date": "2026-12-24T02:15:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Catherine Pollard sworn in as interim UN chief amid deadlock",
-      "url": "https://www.scmp.com/news/world/article/3379186/catherine-pollard-sworn-interim-un-chief-amid-deadlock",
-      "date": "2026-12-24T02:14:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Lula regulamenta licença-paternidade de 10 dias a partir de 2027",
-      "url": "https://www.poder360.com.br/poder-governo/lula-regulamenta-licenca-paternidade-de-10-dias-a-partir-de-2027/",
-      "date": "2026-12-24T02:03:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "date": "2026-12-24T02:00:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Christmas spirit endures as historic Hong Kong hillside chapel enters new chapter",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379166/christmas-spirit-endures-historic-hong-kong-hillside-chapel-enters-new-chapter",
-      "date": "2026-12-24T02:00:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Com vitória democrata, a Washington de 2027 será uma cidade dividida",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml",
       "date": "2026-12-24T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Man in France allegedly throws twin babies from third-floor window",
-      "url": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
-      "date": "2026-12-24T01:54:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Singapore store lowers shutters for Jungkook’s shopping spree as fans jostle",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379182/singapore-store-lowers-shutters-jungkooks-shopping-spree-fans-jostle",
-      "date": "2026-12-24T01:39:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Has Hong Kong forgotten how to enjoy its prosperity?",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378833/has-hong-kong-forgotten-how-enjoy-its-prosperity",
-      "date": "2026-12-24T01:30:05+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6265,36 +6247,6 @@
       "title": "Na Câmara dos Deputados, o cristianismo agora tem dono",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rodrigo-toniol/2026/12/na-camara-dos-deputados-o-cristianismo-agora-tem-dono.shtml",
       "date": "2026-12-22T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Avenida Paulista terá mais um centro cultural no ano que vem, o novo FGV Arte",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/plastico/2026/12/avenida-paulista-tera-mais-um-centro-cultural-no-ano-que-vem-o-novo-fgv-arte.shtml",
-      "date": "2026-12-22T02:20:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "A angústia de ficar presa no elevador",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/miriangoldenberg/2026/12/a-angustia-de-ficar-presa-no-elevador.shtml",
-      "date": "2026-12-22T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Aros maiores impulsionam a alta de danos em pneus e rodas no país, mostra estudo",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eduardosodre/2026/12/aros-maiores-impulsionam-a-alta-de-danos-em-pneus-e-rodas-no-pais-mostra-estudo.shtml",
-      "date": "2026-12-22T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
