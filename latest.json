@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-26T20:51:05.124580+00:00",
-  "start": "2026-12-25T20:51:05.124580+00:00",
+  "cutoff": "2026-12-26T22:48:49.121146+00:00",
+  "start": "2026-12-25T22:48:49.121146+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "The read operation timed out"
     },
     {
       "source": "Ars Technica",
@@ -229,19 +229,309 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 473,
-  "cluster_count": 464,
+  "raw_count": 488,
+  "cluster_count": 479,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "date": "2026-12-26T22:40:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Kassab vai de secretário de Tarcísio a ministro de Lula em 9 meses",
+      "url": "https://www.poder360.com.br/poder-governo/kassab-vai-de-secretario-de-tarcisio-a-ministro-de-lula-em-9-meses/",
+      "date": "2026-12-26T22:31:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tuniscope.com",
+      "title": "Addiction : 25 consultations gratuites disponibles dans 18 gouvernorats",
+      "url": "https://www.tuniscope.com/article/447636/actualites/societe/sante-addiction-161821",
+      "date": "2026-12-26T22:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Kayseride bıçaklı kavgada ağır yaralanan 19 yaşındaki genç hastaneye kaldırıldı",
+      "url": "https://www.haberler.com/guncel/kayseri-de-bicakli-kavgada-agir-yaralanan-19-20565190-haberi/",
+      "date": "2026-12-26T22:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursahakimiyet.com.tr",
+      "title": "MHP MYK yedek üyesi Mesut Gönül Boluda ATV kazasında hayatını kaybetti",
+      "url": "https://www.bursahakimiyet.com.tr/gundem/mhp-myk-yedek-uyesi-mesut-gonul-bolu-da-atv-kazasinda-hayatini-kaybetti-1782614",
+      "date": "2026-12-26T22:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "akhbarona.com",
+      "title": "صعقة كهربائية كادت تنهي حياة عامل داخل مخبزة بإقليم الحوز",
+      "url": "https://www.akhbarona.com/society/438316.html",
+      "date": "2026-12-26T22:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "blog.udn.com",
+      "title": "臺灣數名教師輕生反映的問題 - 天蠍浪子的咖啡杯",
+      "url": "https://blog.udn.com/blues1112a/193275805",
+      "date": "2026-12-26T22:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
+      "url": "https://www.infomoney.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "date": "2026-12-26T22:28:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "date": "2026-12-26T22:19:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Inmet emite alerta laranja de tempestade para 5 Estados no domingo",
+      "url": "https://www.poder360.com.br/poder-brasil/inmet-emite-alerta-laranja-de-tempestade-para-5-estados-no-domingo/",
+      "date": "2026-12-26T22:17:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "date": "2026-12-26T22:15:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences",
+      "date": "2026-12-26T22:00:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Brasil",
+      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
+      "url": "https://www.bbc.com/portuguese/articles/cm742wqxjkz5o",
+      "date": "2026-12-26T21:54:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "date": "2026-12-26T21:51:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Rio Grande do Sul registra as maiores temperaturas do País por 2 dias consecutivos",
+      "url": "https://www.infomoney.com.br/brasil/rio-grande-do-sul-registra-as-maiores-temperaturas-do-pais-por-2-dias-consecutivos/",
+      "date": "2026-12-26T21:49:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "date": "2026-12-26T21:44:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+      "date": "2026-12-26T21:43:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "date": "2026-12-26T21:38:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "date": "2026-12-26T21:37:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Iraque entra em alerta após ameaça de milícia apoiada pelo Irã",
+      "url": "https://www.poder360.com.br/poder-internacional/iraque-entra-em-alerta-apos-ameaca-de-milicia-apoiada-pelo-ira/",
+      "date": "2026-12-26T21:34:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "The clock is ticking for Western tech to lock in a stake in China’s future",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379037/clock-ticking-western-tech-lock-stake-chinas-future",
+      "date": "2026-12-26T21:30:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "date": "2026-12-26T21:25:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "China deve arrecadar recorde de R$ 1,68 tri em IR em 2026",
+      "url": "https://www.poder360.com.br/poder-china/china-deve-arrecadar-recorde-de-r-168-tri-em-ir-em-2026/",
+      "date": "2026-12-26T21:25:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "date": "2026-12-26T21:21:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "date": "2026-12-26T21:11:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula diz que voltará ao Fórum Econômico Mundial, em Davos",
+      "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-voltara-ao-forum-economico-mundial-em-davos/",
+      "date": "2026-12-26T20:56:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "No ano novo de 2027, a Europa se prepara para um novo tipo de guerra",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/no-ano-novo-de-2027-a-europa-se-prepara-para-um-novo-tipo-de-guerra.shtml",
+      "date": "2026-12-26T20:51:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "date": "2026-12-26T20:47:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção",
       "url": "https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/",
       "date": "2026-12-26T20:34:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
+      "date": "2026-12-26T20:33:37+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -261,6 +551,16 @@
       "source": "DW",
       "title": "Syrian mother and toddler daughter deported from Germany",
       "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-26T20:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-26T20:30:00+00:00",
       "date_kind": "published",
       "related": [],
@@ -4419,51 +4719,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "date": "2026-12-25T22:23:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "date": "2026-12-25T22:13:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
-      "url": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo",
-      "date": "2026-12-25T22:09:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Flores para 2027     ",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/flores-para-2027.shtml",
       "date": "2026-12-25T22:09:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "date": "2026-12-25T22:07:57+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4479,56 +4739,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "date": "2026-12-25T21:58:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Defesa Civil registra Natal mais quente em 83 anos na estação do Mirante de Santana, na capital paulista",
-      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/capital-paulista-tem-natal-mais-quente-em-83-anos-informa-defesa-civil/",
-      "date": "2026-12-25T21:55:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "PGR propõe excluir 4 ministros de sorteio para relatoria do Master",
-      "url": "https://www.poder360.com.br/poder-justica/pgr-propoe-excluir-4-ministros-de-sorteio-para-relatoria-do-master/",
-      "date": "2026-12-25T21:52:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Arsesp fiscaliza falta de água em municípios e determina medidas para normalizar o abastecimento",
-      "url": "https://www.agenciasp.sp.gov.br/infraestrutura/arsesp-fiscaliza-falta-de-agua-em-municipios-e-determina-medidas-para-normalizar-o-abastecimento/",
-      "date": "2026-12-25T21:33:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Israel investiga policiais por selfie com idosa palestina desacordada",
-      "url": "https://www.poder360.com.br/poder-internacional/israel-investiga-policiais-por-selfie-com-idosa-palestina-desacordada/",
-      "date": "2026-12-25T21:18:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Almir Suruí retorna liderança do movimento indígena após 25 anos",
@@ -4539,61 +4749,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "32% avaliam negativamente o Congresso, diz Datafolha",
-      "url": "https://www.poder360.com.br/poder-pesquisas/32-avaliam-negativamente-o-congresso-diz-datafolha/",
-      "date": "2026-12-25T21:11:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-      "date": "2026-12-25T21:01:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Investigação dos ministros do STF tornou-se inevitável",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/investigacao-dos-ministros-do-stf-tornou-se-inevitavel.shtml",
       "date": "2026-12-25T21:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "date": "2026-12-25T20:56:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-25T20:54:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "date": "2026-12-25T20:51:52+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4934,16 +5094,6 @@
       "title": "Economia de terceira via     ",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/economia-de-terceira-via.shtml",
       "date": "2026-12-23T22:49:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "IPCN faz 51 anos e mantém viva a luta por uma pauta antirracista",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/tom-farias/2026/12/ipcn-faz-51-anos-e-mantem-viva-a-luta-por-uma-pauta-antirracista.shtml",
-      "date": "2026-12-23T22:14:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
