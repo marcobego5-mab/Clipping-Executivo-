@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-26T14:50:33.670701+00:00",
-  "start": "2026-12-25T14:50:33.670701+00:00",
+  "cutoff": "2026-12-26T16:51:53.465207+00:00",
+  "start": "2026-12-25T16:51:53.465207+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 28
+      "count": 27
     },
     {
       "source": "Guardian World",
@@ -75,7 +75,7 @@
     {
       "source": "Senado",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "mismatched tag: line 178, column 2"
     },
     {
       "source": "BBC Brasil",
@@ -139,13 +139,13 @@
     },
     {
       "source": "Ministerio da Saude",
-      "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "count": 15
     },
     {
       "source": "Camara",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "syntax error: line 1, column 0"
     },
     {
       "source": "Poder360",
@@ -160,7 +160,7 @@
     {
       "source": "Anvisa",
       "status": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Estadao editoriais",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -229,13 +229,431 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 452,
-  "cluster_count": 443,
+  "raw_count": 463,
+  "cluster_count": 453,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+      "date": "2026-12-26T16:45:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "date": "2026-12-26T16:39:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Mada Masr case in Egypt puts independent journalism on trial",
+      "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-26T16:36:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula brinca que tem clones para substituí-lo em viagens",
+      "url": "https://www.poder360.com.br/poder-governo/lula-brinca-que-tem-clones-para-substitui-lo-em-viagens/",
+      "date": "2026-12-26T16:25:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "date": "2026-12-26T16:23:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Da guerra de preços à inovação: os bastidores da transformação da Seara",
+      "url": "https://www.infomoney.com.br/business/seara-jbs-transformacao-estrategia-inovacao/",
+      "date": "2026-12-26T16:22:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias para o banho",
+      "url": "https://www.infomoney.com.br/brasil/cetesb-aponta-que-308-das-praias-do-litoral-paulista-estao-improprias-para-o-banho/",
+      "date": "2026-12-26T16:16:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
+      "url": "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/",
+      "date": "2026-12-26T16:15:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "date": "2026-12-26T16:14:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Após negar novos anúncios, Lula cita Kassab e Domingos Neto no 4º mandato",
+      "url": "https://www.poder360.com.br/poder-governo/apos-negar-novos-anuncios-lula-cita-kassab-e-domingos-neto-no-4o-mandato/",
+      "date": "2026-12-26T16:08:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "EUA, Cuba e a teoria da fruta madura",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/eua-cuba-e-a-teoria-da-fruta-madura.shtml",
+      "date": "2026-12-26T16:07:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "O mais novo luxo nas pistas: neve feita com água de esgoto tratada",
+      "url": "https://www.infomoney.com.br/business/o-mais-novo-luxo-nas-pistas-neve-feita-com-agua-de-esgoto-tratada/",
+      "date": "2026-12-26T16:06:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-26T16:03:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Babuínos majestosos e uma elefanta em luto: as melhores fotos da natureza de 2026",
+      "url": "https://www.bbc.com/portuguese/articles/cv0llw6pdenxo",
+      "date": "2026-12-26T15:54:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Fact check: Did you fall for these viral fakes in 2026?",
+      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-26T15:50:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Janones diz que errou em voto que dificulta aborto legal para menores",
+      "url": "https://www.poder360.com.br/poder-congresso/janones-diz-que-errou-em-voto-que-dificulta-aborto-legal-para-menores/",
+      "date": "2026-12-26T15:47:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "date": "2026-12-26T15:46:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso",
+      "url": "https://www.infomoney.com.br/politica/incendio-em-sc-lula-diz-em-live-que-ministerio-do-idoso-fiscalizara-casas-de-repouso/",
+      "date": "2026-12-26T15:46:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+      "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-26T15:45:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula visita 10ª neta, filha do caçula Luís Cláudio",
+      "url": "https://www.poder360.com.br/poder-gente/lula-visita-10a-neta-filha-do-cacula-luis-claudio/",
+      "date": "2026-12-26T15:44:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+      "date": "2026-12-26T15:44:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "date": "2026-12-26T15:43:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+      "date": "2026-12-26T15:42:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "King Charles wins Christmas Day TV ratings battle",
+      "url": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+      "date": "2026-12-26T15:41:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
+      "date": "2026-12-26T15:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula diz que homem “de verdade” não deixa mulher pagar a conta",
+      "url": "https://www.poder360.com.br/poder-governo/lula-diz-que-homem-de-verdade-nao-deixa-mulher-pagar-a-conta/",
+      "date": "2026-12-26T15:34:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Roupa Nova anuncia fim da banda após quase 50 anos de carreira",
+      "url": "https://www.infomoney.com.br/consumo/roupa-nova-anuncia-fim-da-banda-apos-quase-50-anos-de-carreira/",
+      "date": "2026-12-26T15:33:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+      "date": "2026-12-26T15:32:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Lulinha vai falar todos os dias” em 2027, diz presidente",
+      "url": "https://www.poder360.com.br/poder-governo/lulinha-vai-falar-todos-os-dias-em-2027-diz-presidente/",
+      "date": "2026-12-26T15:28:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "date": "2026-12-26T15:27:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+      "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+      "date": "2026-12-26T15:25:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Por que os rumores de uma intervenção dos EUA em Cuba aumentaram?",
+      "url": "https://www.infomoney.com.br/mundo/por-que-os-rumores-de-uma-intervencao-dos-eua-em-cuba-aumentaram/",
+      "date": "2026-12-26T15:22:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula volta a criticar a imprensa e questiona cobertura da “Globo”",
+      "url": "https://www.poder360.com.br/poder-governo/lula-volta-a-criticar-a-imprensa-e-questiona-cobertura-da-globo/",
+      "date": "2026-12-26T15:19:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+      "url": "https://www.infomoney.com.br/mercados/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5/",
+      "date": "2026-12-26T15:19:42+00:00",
+      "date_kind": "published",
+      "related": [
+        {
+          "source": "Agencia Brasil geral",
+          "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+          "date": "2026-12-26T14:55:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "date": "2026-12-26T15:13:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Fachin dá prazo a Mendonça antes de decidir sobre o caso Master",
+      "url": "https://www.poder360.com.br/poder-justica/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master/",
+      "date": "2026-12-26T15:11:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Psol terá candidatura contra reeleição de Hugo Motta, diz deputado",
+      "url": "https://www.poder360.com.br/poder-congresso/psol-tera-candidatura-contra-reeleicao-de-hugo-motta-diz-deputado/",
+      "date": "2026-12-26T15:09:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+      "date": "2026-12-26T15:05:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "date": "2026-12-26T15:04:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "date": "2026-12-26T15:00:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Ressaca ou intolerância ao álcool? Saiba como diferenciar",
+      "url": "https://www.bbc.com/portuguese/articles/c6pww2pr0r7yo",
+      "date": "2026-12-26T14:53:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -287,6 +705,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+      "date": "2026-12-26T14:31:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
@@ -302,6 +730,26 @@
       "title": "Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo",
       "url": "https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
       "date": "2026-12-26T14:30:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+      "date": "2026-12-26T14:24:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Russia restarts strikes across Ukraine",
+      "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "date": "2026-12-26T14:18:37+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4019,276 +4467,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-      "date": "2026-12-25T16:49:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Japão aceita pagar recorde de US$ 10 bi para hospedar tropas dos EUA",
-      "url": "https://www.infomoney.com.br/mundo/japao-aceita-pagar-recorde-de-us-10-bi-para-hospedar-tropas-dos-eua/",
-      "date": "2026-12-25T16:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "date": "2026-12-25T16:42:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "De lenda medieval a 'Harry Potter': a verdadeira história de Nicolas Flamel e da pedra filosofal",
-      "url": "https://www.bbc.com/portuguese/articles/cm899xx08d03o",
-      "date": "2026-12-25T16:41:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
-      "url": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
-      "date": "2026-12-25T16:33:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Astronautas fazem caminhada espacial para reparos em estação internacional",
-      "url": "https://www.poder360.com.br/poder-tech/astronautas-fazem-caminhada-espacial-para-reparos-em-estacao-internacional/",
-      "date": "2026-12-25T16:28:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Fachin diz que analisará pedido da PGR para reassumir caso Master",
-      "url": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
-      "date": "2026-12-25T16:20:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Japão elevará em 50% repasse para tropas dos EUA",
-      "url": "https://www.poder360.com.br/poder-internacional/japao-elevara-em-50-repasse-para-tropas-dos-eua/",
-      "date": "2026-12-25T16:16:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
-      "url": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
-      "date": "2026-12-25T16:11:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "date": "2026-12-25T16:09:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "IA identifica clarão de teste nuclear em foto da Apollo 8",
-      "url": "https://www.poder360.com.br/poder-tech/ia-identifica-clarao-de-teste-nuclear-em-foto-da-apollo-8/",
-      "date": "2026-12-25T16:09:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-      "date": "2026-12-25T16:09:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Avanço da IA eleva preços e pesa nos juros do Japão, diz Ueda",
-      "url": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/",
-      "date": "2026-12-25T16:02:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
-      "url": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
-      "date": "2026-12-25T15:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Condenada à morte, ex-premiê planeja voltar a Bangladesh",
-      "url": "https://www.poder360.com.br/poder-internacional/condenada-a-morte-ex-premie-planeja-voltar-a-bangladesh/",
-      "date": "2026-12-25T15:42:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/",
-      "date": "2026-12-25T15:38:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Polícia em SP joga bombas de gás para dispersar bailes funk",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/policia-em-sp-joga-bombas-de-gas-para-dispersar-bailes-funk/",
-      "date": "2026-12-25T15:35:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-      "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-      "date": "2026-12-25T15:30:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-      "url": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
-      "date": "2026-12-25T15:27:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-      "date": "2026-12-25T15:26:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-      "date": "2026-12-25T15:18:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
-      "url": "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/",
-      "date": "2026-12-25T15:14:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "date": "2026-12-25T15:11:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-      "date": "2026-12-25T15:10:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "date": "2026-12-25T15:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
-      "url": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal/",
-      "date": "2026-12-25T15:05:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "date": "2026-12-25T15:02:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "O manifesto de Eastwood",
@@ -4299,71 +4477,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N1",
-      "source": "Agencia Brasil politica",
-      "title": "GDF cria estatal para administrar reestruturação do BRB",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
-      "date": "2026-12-25T15:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Potent US Christmas storm knocks out power and disrupts travel",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-      "date": "2026-12-25T15:00:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Medo da masturbação ou algo mais? O que será que atrapalha esse prazer?",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-muller/2026/12/medo-da-masturbacao-ou-algo-mais-o-que-sera-que-atrapalha-esse-prazer.shtml",
       "date": "2026-12-25T15:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Brasil tem 30 municípios sob risco extremo de calor, diz governo",
-      "url": "https://www.poder360.com.br/poder-saude/30-municipios-estao-em-risco-extremo-de-calor-diz-ministerio-da-saude/",
-      "date": "2026-12-25T14:58:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "date": "2026-12-25T14:57:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-      "date": "2026-12-25T14:55:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Myanmar: Tense Christmas in Karen region",
-      "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-      "date": "2026-12-25T14:50:44+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4724,16 +4842,6 @@
       "title": "Estranhos em família: o Natal como chance de transformar o incômodo em redescoberta",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/amor-cronico/2026/12/estranhos-em-familia-o-natal-como-chance-de-transformar-o-incomodo-em-redescoberta.shtml",
       "date": "2026-12-23T17:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Quantos empresários a sua empresa já formou?",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/natalia-beauty/2026/12/quantos-empresarios-a-sua-empresa-ja-formou.shtml",
-      "date": "2026-12-23T16:40:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
