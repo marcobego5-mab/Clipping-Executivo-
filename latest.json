@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-27T16:52:02.754437+00:00",
-  "start": "2026-12-26T16:52:02.754437+00:00",
+  "cutoff": "2026-12-27T18:59:44.686957+00:00",
+  "start": "2026-12-26T18:59:44.686957+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 26
+      "count": 24
     },
     {
       "source": "Guardian World",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -230,18 +230,468 @@
     {
       "source": "GDELT health",
       "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "The read operation timed out"
     }
   ],
-  "raw_count": 539,
-  "cluster_count": 508,
+  "raw_count": 540,
+  "cluster_count": 510,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar",
+      "url": "https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/",
+      "date": "2026-12-27T18:58:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+      "date": "2026-12-27T18:49:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "date": "2026-12-27T18:46:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+      "date": "2026-12-27T18:46:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Defesa Civil alerta para riscos de banhos em reservatórios, córregos, piscinões e outras estruturas urbanas",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-riscos-de-banhos-em-reservatorios-corregos-piscinoes-e-outras-estruturas-urbanas/",
+      "date": "2026-12-27T18:41:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+      "date": "2026-12-27T18:34:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "A raridade evolutiva do Jacu-cigano, o 'pássaro fedorento' da Amazônia que come como uma vaca",
+      "url": "https://www.bbc.com/portuguese/articles/cq800v45dekno",
+      "date": "2026-12-27T18:32:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Rio Paraguai bate recorde e chega ao maior nível em 43 anos",
+      "url": "https://www.poder360.com.br/poder-internacional/rio-paraguai-bate-recorde-e-chega-ao-maior-nivel-em-43-anos/",
+      "date": "2026-12-27T18:30:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+      "date": "2026-12-27T18:26:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Jogadora Lelê Villar deixa prisão na Rússia após acordo de extradição com Brasil",
+      "url": "https://www.infomoney.com.br/brasil/jogadora-lele-villar-deixa-prisao-na-russia-apos-acordo-de-extradicao-com-brasil/",
+      "date": "2026-12-27T18:26:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Corredores pedem mudança na largada da São Silvestre por causa do calor",
+      "url": "https://www.poder360.com.br/poder-brasil/corredores-pedem-mudanca-na-largada-da-sao-silvestre-por-causa-do-calor/",
+      "date": "2026-12-27T18:24:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Agencia Brasil economia",
+      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+      "date": "2026-12-27T18:24:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Sai fora”, diz Nikolas a recado de Jair Renan",
+      "url": "https://www.poder360.com.br/poder-congresso/sai-fora-diz-nikolas-a-recado-de-jair-renan/",
+      "date": "2026-12-27T18:19:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "date": "2026-12-27T18:18:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Nenhuma aposta leva prêmio da Timemania, que acumula e vai a R$ 1,5 milhão",
+      "url": "https://www.infomoney.com.br/consumo/nenhuma-aposta-leva-premio-da-timemania-que-acumula-e-vai-a-r-15-milhao/",
+      "date": "2026-12-27T18:16:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália",
+      "url": "https://www.infomoney.com.br/mundo/trump-pretende-proibir-que-somalis-enviem-dinheiro-dos-eua-para-somalia/",
+      "date": "2026-12-27T18:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "date": "2026-12-27T18:04:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "date": "2026-12-27T18:01:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Irã diz que manterá programa nuclear e afirma estar mais forte após ataques",
+      "url": "https://www.infomoney.com.br/mundo/ira-diz-que-mantera-programa-nuclear-e-afirma-estar-mais-forte-apos-ataques/",
+      "date": "2026-12-27T18:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "São Silvestre pode ter mudanças na programação devido ao calor intenso em São Paulo",
+      "url": "https://www.infomoney.com.br/brasil/sao-silvestre-pode-ter-mudancas-na-programacao-devido-ao-calor-intenso-em-sao-paulo/",
+      "date": "2026-12-27T18:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Mais poder para quem preside a Câmara",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+      "date": "2026-12-27T18:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "date": "2026-12-27T17:59:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Dia de Sorte: ninguém leva prêmio principal, que vai a R$ 2,4 milhões",
+      "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-ninguem-leva-premio-principal-que-vai-a-r-24-milhoes/",
+      "date": "2026-12-27T17:58:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Economia Circular vai integrar currículos da Educação Profissional",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+      "date": "2026-12-27T17:57:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+      "date": "2026-12-27T17:56:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "date": "2026-12-27T17:54:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Eisenkot fala em rigor contra violência em protestos em Israel",
+      "url": "https://www.poder360.com.br/poder-internacional/eisenkot-fala-em-rigor-contra-violencia-em-protestos-em-israel/",
+      "date": "2026-12-27T17:54:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "US northeast braces for another powerful winter storm ",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+      "date": "2026-12-27T17:48:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+      "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+      "date": "2026-12-27T17:42:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Réveillon: veja quais praias do litoral de SP estão impróprias para banho",
+      "url": "https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/",
+      "date": "2026-12-27T17:41:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+      "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-27T17:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Guardian editorials",
+      "title": "The Guardian view on gerontocracy: no shortage of countries for old men",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/the-guardian-view-on-gerontocracy-no-shortage-of-countries-for-old-men",
+      "date": "2026-12-27T17:30:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ninguém leva prêmio principal da +Milionária, que acumula e vai a R$ 131 milhões",
+      "url": "https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/",
+      "date": "2026-12-27T17:30:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Incêndio atinge apartamento no Rio e 22 pessoas são socorridas",
+      "url": "https://www.poder360.com.br/poder-brasil/incendio-atinge-apartamento-no-rio-e-22-pessoas-sao-socorridas/",
+      "date": "2026-12-27T17:26:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Quina hoje: ninguém acerta números do concurso 7196  e prêmio acumula",
+      "url": "https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/",
+      "date": "2026-12-27T17:22:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "EBC esclarece atuação na cobertura da posse",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
+      "date": "2026-12-27T17:19:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
+      "url": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo",
+      "date": "2026-12-27T17:17:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Gunshots at one of the biggest US malls prompts large police response",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+      "date": "2026-12-27T17:14:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+      "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+      "date": "2026-12-27T17:10:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Cameroon: Many killed in Tiakola concert crush",
+      "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-27T17:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Governo deve arrecadar R$ 429 mi com apostas da Mega da Virada",
+      "url": "https://www.poder360.com.br/poder-governo/governo-deve-arrecadar-r-429-mi-com-apostas-da-mega-da-virada/",
+      "date": "2026-12-27T17:06:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "date": "2026-12-27T17:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "2027 será o ano da superinteligência?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/2027-sera-o-ano-da-superinteligencia.shtml",
+      "date": "2026-12-27T17:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+      "date": "2026-12-27T16:55:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
       "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
       "date": "2026-12-27T16:50:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "date": "2026-12-27T16:48:23+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2181,6 +2631,16 @@
       "title": "Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3379445/hong-kong-rolls-out-nearly-20-30-first-batch-ai-projects-boost-public-services",
       "date": "2026-12-27T08:15:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "date": "2026-12-27T08:03:38+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4721,221 +5181,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Marmita no trabalho: como novos hábitos de consumo inspiram a Seara",
-      "url": "https://www.infomoney.com.br/business/seara-marmitas-congeladas-habitos-consumo/",
-      "date": "2026-12-26T18:59:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Mada Masr case puts press freedom on trial in Egypt",
-      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T18:59:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Iraque coloca forças de segurança do país em alerta máximo após ameaça de milícia",
-      "url": "https://www.infomoney.com.br/mundo/iraque-coloca-forcas-de-seguranca-do-pais-em-alerta-maximo-apos-ameaca-de-milicia/",
-      "date": "2026-12-26T18:55:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Congo afirma que número de mortos no surto de ebola ultrapassa 7 mil",
-      "url": "https://www.infomoney.com.br/mundo/congo-afirma-que-numero-de-mortos-no-surto-de-ebola-ultrapassa-7-mil/",
-      "date": "2026-12-26T18:47:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "date": "2026-12-26T18:44:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
-      "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
-      "date": "2026-12-26T18:40:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "‘Last Christmas’ bate recorde no Reino Unido dez anos após a morte de George Michael",
-      "url": "https://www.infomoney.com.br/consumo/last-christmas-bate-recorde-no-reino-unido-dez-anos-apos-a-morte-de-george-michael/",
-      "date": "2026-12-26T18:39:23+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Kassab diz que priorizará habitação, mobilidade e saneamento",
-      "url": "https://www.poder360.com.br/poder-governo/kassab-diz-que-priorizara-habitacao-mobilidade-e-saneamento/",
-      "date": "2026-12-26T18:27:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-      "date": "2026-12-26T18:27:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil justica",
-      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
-      "date": "2026-12-26T18:24:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Réveillon em Copacabana terá o maior palco da história",
-      "url": "https://www.poder360.com.br/poder-brasil/reveillon-em-copacabana-tera-o-maior-palco-da-historia/",
-      "date": "2026-12-26T18:23:15+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Perdão de dívidas do MEI: veja quais débitos serão zerados em 2027",
-      "url": "https://www.infomoney.com.br/minhas-financas/perdao-de-dividas-do-mei-veja-quais-debitos-serao-zerados-em-2027/",
-      "date": "2026-12-26T18:20:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-      "date": "2026-12-26T18:18:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Israeli strikes on Gaza kill at least 11, including child",
-      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-      "date": "2026-12-26T18:17:40+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Maldivas tranquilizam turistas após críticas a proibição de símbolos de Natal",
-      "url": "https://www.infomoney.com.br/mundo/maldivas-tranquilizam-turistas-apos-criticas-a-proibicao-de-simbolos-de-natal/",
-      "date": "2026-12-26T18:13:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "7ª Pesquisa de Percepção do Turismo paulista se estende até 24 de janeiro",
-      "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-paulista-24-janeiro/",
-      "date": "2026-12-26T18:11:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Netanyahu convoca novo protesto em Israel contra governo de Eisenkot",
-      "url": "https://www.poder360.com.br/poder-internacional/netanyahu-convoca-novo-protesto-em-israel-contra-governo-de-eisenkot/",
-      "date": "2026-12-26T18:04:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Como Cuba se preparou por décadas para uma invasão dos EUA",
-      "url": "https://www.bbc.com/portuguese/articles/cr15535wkeq1o",
-      "date": "2026-12-26T18:04:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Assassinar macacos-pregos",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/muniz-sodre/2026/12/assassinar-macacos-pregos.shtml",
       "date": "2026-12-26T18:04:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Justiça manda restabelecer energia a consumidores no Rio",
-      "url": "https://www.poder360.com.br/poder-justica/justica-manda-restabelecer-energia-a-consumidores-no-rio/",
-      "date": "2026-12-26T18:02:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Militantes do Boko Haram fugiram para o Níger após matar 56, diz presidente do Chade",
-      "url": "https://www.infomoney.com.br/mundo/militantes-do-boko-haram-fugiram-para-o-niger-apos-matar-56-diz-presidente-do-chade/",
-      "date": "2026-12-26T18:01:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Quanto renderam R$ 10 mil investidos no Itaú (ITUB4) em janeiro de 2026?",
-      "url": "https://www.infomoney.com.br/mercados/quanto-renderam-r-10-mil-investidos-no-itau-itub4-em-janeiro-de-2026/",
-      "date": "2026-12-26T18:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4961,56 +5211,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "date": "2026-12-26T17:54:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Avalanche e queda de pedregulho matam sete pessoas na Caxemira indiana após nevascas",
-      "url": "https://www.infomoney.com.br/mundo/avalanche-e-queda-de-pedregulho-matam-sete-pessoas-na-caxemira-indiana-apos-nevascas/",
-      "date": "2026-12-26T17:51:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil politica",
-      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-      "date": "2026-12-26T17:51:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Casa de repouso em SC estava com alvarás regulares antes de incêndio",
-      "url": "https://www.poder360.com.br/poder-brasil/casa-de-repouso-em-sc-estava-com-alvaras-regulares-antes-de-incendio/",
-      "date": "2026-12-26T17:50:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-      "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-      "date": "2026-12-26T17:46:58+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "A busca por novos caminhos",
@@ -5026,174 +5226,6 @@
       "title": "Sob as minhas rugas de preocupação",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/antonioprata/2026/12/sob-as-minhas-rugas-de-preocupacao.shtml",
       "date": "2026-12-26T17:40:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": " Programação leva público ao Museu da Imagem e do Som no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
-      "date": "2026-12-26T17:37:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-      "date": "2026-12-26T17:24:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "date": "2026-12-26T17:24:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
-      "date": "2026-12-26T17:21:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Two women killed in Riyadh as Yemen fighting escalates",
-      "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T17:20:00+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "DW",
-          "title": "2 women killed in Riyadh as Yemen fighting escalates",
-          "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-          "date": "2026-12-26T17:20:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Biossensor ultrassensível pode detectar vírus da mpox",
-      "url": "https://www.poder360.com.br/poder-saude/biossensor-ultrassensivel-pode-detectar-virus-da-mpox/",
-      "date": "2026-12-26T17:11:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T17:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Arsesp intensifica fiscalização e monitora operação da Sabesp durante todo o final de ano",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/arsesp-intensifica-fiscalizacao-e-monitora-operacao-da-sabesp-durante-todo-o-final-de-ano/",
-      "date": "2026-12-26T17:06:58+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "date": "2026-12-26T17:05:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
-      "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-kassab-e-fatima-bezerra-no-4o-mandato/",
-      "date": "2026-12-26T17:04:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Serbia to hold presidential election",
-      "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-      "date": "2026-12-26T17:00:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
-      "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
-      "date": "2026-12-26T16:59:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "date": "2026-12-26T16:58:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Boko Haram attacks kill 56 in Chad",
-      "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-      "date": "2026-12-26T16:56:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Tumulto mata pelo menos 20 pessoas em evento de Natal na Nigéria, afirma governador",
-      "url": "https://www.infomoney.com.br/mundo/tumulto-mata-pelo-menos-20-pessoas-em-evento-de-natal-na-nigeria-afirma-governador/",
-      "date": "2026-12-26T16:56:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "date": "2026-12-26T16:55:29+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5522,26 +5554,6 @@
       "title": "Um realismo esperançoso ou esperança realista para o Natal e 2027",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/um-realismo-esperancoso-ou-esperanca-realista-para-o-natal-e-2027.shtml",
       "date": "2026-12-24T20:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Pedir por mulheres no STF é querer apurar supostos crimes sexuais do Master",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/djamila-ribeiro/2026/12/pedir-por-mulheres-no-stf-e-querer-apurar-supostos-crimes-sexuais-do-master.shtml",
-      "date": "2026-12-24T18:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "O teste de Toffoli",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/o-teste-de-toffoli.shtml",
-      "date": "2026-12-24T18:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
