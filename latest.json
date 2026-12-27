@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-27T08:57:50.966564+00:00",
-  "start": "2026-12-26T08:57:50.966564+00:00",
+  "cutoff": "2026-12-27T10:50:50.875039+00:00",
+  "start": "2026-12-26T10:50:50.875039+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -59,8 +59,8 @@
     },
     {
       "source": "G1 geral",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Agencia Brasil geral",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -229,13 +229,502 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 491,
-  "cluster_count": 466,
+  "raw_count": 518,
+  "cluster_count": 486,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fire in Japan’s Hokkaido leaves 3 dead, others missing",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
+      "date": "2026-12-27T10:48:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Suspected illegal petrol station found after car yard blaze damaged 5 vehicles",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379452/suspected-illegal-petrol-station-found-after-car-yard-blaze-damaged-5-vehicles",
+      "date": "2026-12-27T10:44:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+      "date": "2026-12-27T10:39:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+      "date": "2026-12-27T10:34:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "date": "2026-12-27T10:33:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
+      "url": "https://www.bbc.com/portuguese/articles/cmdxxyg0dvdwo",
+      "date": "2026-12-27T10:29:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "gmx.ch",
+      "title": "Höchste Infektionszahlen seit 1991 : CDC stellt neue Strategie vor",
+      "url": "https://www.gmx.ch/magazine/politik/us-politik/hoechste-infektionszahlen-1991-cdc-stellt-strategie-43089254",
+      "date": "2026-12-27T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Çorluda ısıtıcı yangınında dumandan etkilenen anne ile kızı hastaneye kaldırıldı",
+      "url": "https://www.haberler.com/guncel/corlu-da-isitici-yangininda-dumandan-etkilenen-20565931-haberi/",
+      "date": "2026-12-27T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "haberler.com",
+      "title": "Kahramanmaraş  ın Onikişubat ilçesinde otomobil ağaca çarptı , 2 kişi yaralandı",
+      "url": "https://www.haberler.com/3-sayfa/kahramanmaras-in-onikisubat-ilcesinde-otomobil-20565778-haberi/",
+      "date": "2026-12-27T10:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Cuba approves homegrown Alzheimer’s drug",
+      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "date": "2026-12-27T10:14:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "SP pode enfrentar 42°C e temporais com granizo nos próximos dias",
+      "url": "https://www.poder360.com.br/poder-brasil/sp-pode-enfrentar-42c-e-temporais-com-granizo-nos-proximos-dias/",
+      "date": "2026-12-27T10:13:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chinese man raises ‘music chickens’ that listen to classical tunes while roaming forest",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379451/chinese-man-raises-music-chickens-listen-classical-tunes-while-roaming-forest",
+      "date": "2026-12-27T10:10:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+      "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+      "date": "2026-12-27T10:08:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Charles Dickens’ Bleak House decoded in new exhibition to mark 175th anniversary",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+      "date": "2026-12-27T10:00:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Cientistas criam pele de silicone para robôs que gera energia",
+      "url": "https://www.poder360.com.br/poder-tech/cientistas-criam-pele-de-silicone-para-robos-que-gera-energia/",
+      "date": "2026-12-27T10:00:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "India’s airlines keep failing, even as millions take to the skies",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379342/indias-airlines-keep-failing-even-millions-take-skies",
+      "date": "2026-12-27T10:00:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s students flock to gardening, baking classes to escape academic burnout",
+      "url": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout",
+      "date": "2026-12-27T10:00:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Por que o quarto mandato de Lula será diferente dos três anteriores?",
+      "url": "https://www.infomoney.com.br/mercados/por-que-o-quarto-mandato-de-lula-sera-diferente-dos-tres-anteriores/",
+      "date": "2026-12-27T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A vitória do fazer sobre o saber",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-machado-dias/2026/12/a-vitoria-do-fazer-sobre-o-saber.shtml",
+      "date": "2026-12-27T10:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-64/",
+      "date": "2026-12-27T10:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-59/",
+          "date": "2026-12-27T08:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-56/",
+          "date": "2026-12-27T08:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-52/",
+          "date": "2026-12-27T07:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-51/",
+          "date": "2026-12-27T06:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-46/",
+          "date": "2026-12-27T05:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-42/",
+          "date": "2026-12-27T04:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-40/",
+          "date": "2026-12-27T04:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-38/",
+          "date": "2026-12-27T03:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-36/",
+          "date": "2026-12-27T03:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-35/",
+          "date": "2026-12-27T02:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-32/",
+          "date": "2026-12-27T02:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-31/",
+          "date": "2026-12-27T01:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-22/",
+          "date": "2026-12-26T23:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-20/",
+          "date": "2026-12-26T23:00:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursahakimiyet.com.tr",
+      "title": "Özel hastanede doğum için 60 bin TL ödedi ! Hakem heyetinden 46 bin TL iade kararı",
+      "url": "https://www.bursahakimiyet.com.tr/gundem/ozel-hastanede-dogum-icin-60-bin-tl-odedi-hakem-heyetinden-46-bin-tl-iade-karari-1782707",
+      "date": "2026-12-27T10:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
+      "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
+      "date": "2026-12-27T09:55:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Israel: Gadi Eisenkot holds emergency meeting",
+      "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+      "date": "2026-12-27T09:52:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Pro-Netanyahu supporters clash with police, set fires",
+      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+      "date": "2026-12-27T09:51:51+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Chasing a white Christmas: Hong Kong travellers press ahead amid Hokkaido snow",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379448/chasing-white-christmas-hong-kong-travellers-press-ahead-amid-hokkaido-snow",
+      "date": "2026-12-27T09:48:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Serbia votes for president in shadow of factory blasts",
+      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-27T09:46:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "vesti.ru",
+      "title": "В Новом Уренгое один пострадавший при взрыве газа находится в тяжелом состоянии",
+      "url": "https://www.vesti.ru/ns/v-novom-urengoe-odin-postradavshij-ot-vzryva-gaza-nakhoditsya-v-tyazhelom-sostoyanii",
+      "date": "2026-12-27T09:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "date": "2026-12-27T09:41:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+      "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "date": "2026-12-27T09:31:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+      "date": "2026-12-27T09:22:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "date": "2026-12-27T09:15:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Republicanos começará 2027 governando o maior eleitorado do país",
+      "url": "https://www.poder360.com.br/poder-eleicoes-2026/republicanos-comecara-2027-governando-o-maior-eleitorado-do-pais/",
+      "date": "2026-12-27T09:00:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+      "date": "2026-12-27T09:00:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Gilmar estende decisão de Zeca Dirceu a outros políticos",
+      "url": "https://www.poder360.com.br/poder-justica/gilmar-estende-decisao-de-zeca-dirceu-a-outros-politicos/",
+      "date": "2026-12-27T09:00:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+      "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
+      "date": "2026-12-27T09:00:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+      "date": "2026-12-27T08:59:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379447/russian-court-fines-chinese-tourist-inciting-hatred-vladivostok-video",
+      "date": "2026-12-27T08:59:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "date": "2026-12-27T08:56:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "date": "2026-12-27T08:54:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "DW",
@@ -247,11 +736,53 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-12/",
+      "date": "2026-12-27T08:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-8/",
+          "date": "2026-12-27T05:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-3/",
+          "date": "2026-12-27T03:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-2/",
+          "date": "2026-12-27T02:45:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "DW",
       "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-27T08:44:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "date": "2026-12-27T08:36:45+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -347,6 +878,56 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "nwaonline.com",
+      "title": "El Dorado Baptist Health becomes regional medical hub for south Arkansas as towns cut services",
+      "url": "https://www.nwaonline.com/news/2026/dec/26/el-dorado-baptist-health-regional-hub-south-arkansas/",
+      "date": "2026-12-27T08:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thehindu.com",
+      "title": "Health Wrap Episode 65 looks back at 2026 major health developments , advances and challenges",
+      "url": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-65-looks-back-at-2026s-major-health-developments-advances-and-challenges/article71861349.ece",
+      "date": "2026-12-27T08:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dailyexcelsior.com",
+      "title": "Snowfall Cripples Srinagar , Leaves Large Parts Without Power , Disrupts Traffic",
+      "url": "https://www.dailyexcelsior.com/snowfall-cripples-srinagar-leaves-large-parts-without-power-disrupts-traffic/",
+      "date": "2026-12-27T08:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "weser-kurier.de",
+      "title": "Bremen - Nord : Was sich am Klinikum im nächsten Jahr ändern könnte",
+      "url": "https://www.weser-kurier.de/bremen/stadtteil-blumenthal/bremen-nord-was-sich-am-klinikum-im-naechsten-jahr-aendern-koennte-doc890vedwcwkh1jtipykqn",
+      "date": "2026-12-27T08:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "turktime.com",
+      "title": "Başkentte bir yılda 76 milyon muayene – Güncel Haberler , Son Dakika Haberleri , Turktime Haber Portalı",
+      "url": "https://www.turktime.com/haber/baskentte-bir-yilda-76-milyon-muayene/761254",
+      "date": "2026-12-27T08:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "France 24",
       "title": "Polls open in Serbian presidential vote in wake of deadly factory blasts",
@@ -417,6 +998,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "novilist.hr",
+      "title": "Siromašni ne mogu do liječnika , na pretragu se čeka i po dvije godine : kaos stvaraju i e - Liste čekanja",
+      "url": "https://www.novilist.hr/novosti/siromasni-ne-mogu-do-lijecnika-na-pretragu-se-ceka-i-po-dvije-godine-kaos-stvaraju-i-e-liste-cekanja/",
+      "date": "2026-12-27T07:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N6",
       "source": "BBC Science",
       "title": "Beavers and their baby create new wetland habitat",
@@ -477,6 +1068,36 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "fakti.bg",
+      "title": "Повече от година необходим медикамент за пациенти с рак на щитовидната жлеза не се доставя в България ᐉ Новини от Fakti . bg - България",
+      "url": "https://fakti.bg/bulgaria/1115102-poveche-ot-godina-neobhodim-medikament-za-pacienti-s-rak-na-shtitovidnata-jleza-ne-se-dostava-v-balgaria",
+      "date": "2026-12-27T07:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "jamaica-gleaner.com",
+      "title": "Healing legacy",
+      "url": "https://jamaica-gleaner.com/article/news/20261227/healing-legacy",
+      "date": "2026-12-27T07:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thehitavada.com",
+      "title": "Dr Aashish Chaudhry , Dr Dharmendra Gupta to address CIMCON  27",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/27/dr-aashish-chaudhry-dr-dharmendra-gupta-to-address-cimcon27.html",
+      "date": "2026-12-27T07:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "One killed as two trains collide in northern Egypt",
@@ -493,6 +1114,26 @@
       "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
       "date": "2026-12-27T06:58:06+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.shafaqna.com",
+      "title": "Pakistan faces growing population challenge as calls for urgent action mount - Shafaqna English",
+      "url": "https://en.shafaqna.com/502766/pakistan-faces-growing-population-challenge-as-calls-for-urgent-action-mount/",
+      "date": "2026-12-27T06:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bursahakimiyet.com.tr",
+      "title": "Bursada gece yarısı bıçaklı kavga ! 26 yaşındaki genç ağır yaralandı",
+      "url": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-gece-yarisi-bicakli-kavga-26-yasindaki-genc-agir-yaralandi-1782656",
+      "date": "2026-12-27T06:45:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -533,6 +1174,16 @@
       "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-27T06:17:00+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "listindiario.com",
+      "title": "Lo que vivieron hospitales del Gran Santo Domingo tras los festejos de Navidad",
+      "url": "https://listindiario.com/la-republica/sector-salud/20261227/hospitales-gran-santo-domingo-llamado-prudencia_935089.html",
+      "date": "2026-12-27T06:15:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -587,6 +1238,56 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "tribune.com.pk",
+      "title": "Seasonal ailments strain hospitals",
+      "url": "https://tribune.com.pk/story/2647614/seasonal-ailments-strain-hospitals",
+      "date": "2026-12-27T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "albeu.com",
+      "title": "Flooding at Vlora Hospital prompts official response : What caused the water leak and the current situation",
+      "url": "https://albeu.com/english/flooding-at-vlora-hospital-prompts-official-response-what-caused-the-water-leak-and-the-current-situation/1155966/",
+      "date": "2026-12-27T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bdnews24.com",
+      "title": "2 women die , Bangladeshi among 24 injured by debris from Houthi missile intercepted in Riyadh",
+      "url": "https://bdnews24.com/bangladesh/e497asvadl",
+      "date": "2026-12-27T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "baomoi.com",
+      "title": "Đại tướng Nguyễn Trọng Nghĩa dự tổng kết chương trình  Rạng ngời đôi mắt Việt Nam  ",
+      "url": "https://baomoi.com/dai-tuong-nguyen-trong-nghia-du-tong-ket-chuong-trinh-rang-ngoi-doi-mat-viet-nam-c56859501.epi",
+      "date": "2026-12-27T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "unwire.hk",
+      "title": "Orlando Health 遭 AI 黑客工具攻擊 醫護改用紙筆",
+      "url": "https://unwire.hk/2026/12/27/orlando-health-artex-ai-cyberattack-epic-mychart/tech-secure/",
+      "date": "2026-12-27T05:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Guardian World",
       "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
@@ -614,73 +1315,6 @@
       "date": "2026-12-27T04:31:45+00:00",
       "date_kind": "published",
       "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "ghanamma.com",
-      "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-42/",
-      "date": "2026-12-27T04:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-40/",
-          "date": "2026-12-27T04:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-38/",
-          "date": "2026-12-27T03:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-36/",
-          "date": "2026-12-27T03:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-35/",
-          "date": "2026-12-27T02:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-32/",
-          "date": "2026-12-27T02:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-31/",
-          "date": "2026-12-27T01:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-22/",
-          "date": "2026-12-26T23:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-20/",
-          "date": "2026-12-26T23:00:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
       "evidence": "candidate_only"
     },
     {
@@ -1031,24 +1665,6 @@
       "date": "2026-12-27T03:00:00+00:00",
       "date_kind": "indexed",
       "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "ghanamma.com",
-      "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-3/",
-      "date": "2026-12-27T03:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "ghanamma.com",
-          "title": "MTN Ghana donates Christmas baby hampers to mothers at Komfo Anokye Teaching Hospital – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-ghana-donates-christmas-baby-hampers-to-mothers-at-komfo-anokye-teaching-hospital-2/",
-          "date": "2026-12-27T02:45:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
       "evidence": "candidate_only"
     },
     {
@@ -4147,15 +4763,7 @@
       "url": "https://www.infomoney.com.br/brasil/incendio-em-lar-de-idosos-deixa-ao-menos-14-mortos-em-santa-catarina/",
       "date": "2026-12-26T12:08:30+00:00",
       "date_kind": "published",
-      "related": [
-        {
-          "source": "BBC Brasil",
-          "title": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
-          "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo",
-          "date": "2026-12-26T10:42:02+00:00",
-          "date_kind": "published"
-        }
-      ],
+      "related": [],
       "evidence": "candidate_only"
     },
     {
@@ -4349,371 +4957,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Cousin of slain New York chef Jacky Liang to break news to his mother in China",
-      "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
-      "date": "2026-12-26T10:50:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Temperatura no Rio deve chegar a 43ºC e em São Paulo a 39ºC neste sábado",
-      "url": "https://www.poder360.com.br/poder-brasil/temperatura-no-rio-deve-chegar-a-43oc-e-em-sao-paulo-a-39oc-neste-sabado/",
-      "date": "2026-12-26T10:49:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "US warship spotted off Cuban coast",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-      "date": "2026-12-26T10:48:12+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T10:48:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
-      "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T10:47:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong’s Muslims call for more mosques as small but significant population grows",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379403/hong-kongs-muslims-call-more-mosques-small-significant-population-grows",
-      "date": "2026-12-26T10:41:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "date": "2026-12-26T10:31:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "date": "2026-12-26T10:25:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "China says US must ‘stop threatening Cuba’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "date": "2026-12-26T10:24:52+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "date": "2026-12-26T10:23:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "date": "2026-12-26T10:12:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
-      "url": "https://www.bbc.com/portuguese/articles/cr899lzj70yno",
-      "date": "2026-12-26T10:09:50+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Comissão aprova sistema para mapear violência contra mulheres deficientes",
-      "url": "https://www.poder360.com.br/poder-congresso/comissao-aprova-sistema-para-mapear-violencia-contra-mulheres-deficientes/",
-      "date": "2026-12-26T10:00:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
-      "date": "2026-12-26T10:00:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "date": "2026-12-26T10:00:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese finger-dancer draws national fame as young fans rally behind viral act",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379389/chinese-finger-dancer-draws-national-fame-young-fans-rally-behind-viral-act",
-      "date": "2026-12-26T10:00:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
-      "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
-      "date": "2026-12-26T10:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "O que a nova composição do Senado pode significar para o STF?",
-      "url": "https://www.infomoney.com.br/politica/o-que-a-nova-composicao-do-senado-pode-significar-para-o-stf/",
-      "date": "2026-12-26T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Cambalacho dos 'lobos-gigantes' mostra que biologia não é mágica",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/cambalacho-dos-lobos-gigantes-mostra-que-biologia-nao-e-magica.shtml",
       "date": "2026-12-26T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "date": "2026-12-26T09:48:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T09:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Funai usará tecnologia para comprovar presença ancestral indígena",
-      "url": "https://www.poder360.com.br/poder-brasil/funai-usara-tecnologia-para-comprovar-presenca-ancestral-indigena/",
-      "date": "2026-12-26T09:40:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Peru mudslide death toll rises to 73",
-      "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-      "date": "2026-12-26T09:37:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ex PM Hasina to return to Bangladesh on Monday",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-      "date": "2026-12-26T09:36:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "date": "2026-12-26T09:35:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Vucic's SNS boycotting presidential vote",
-      "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-      "date": "2026-12-26T09:34:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
-      "url": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o",
-      "date": "2026-12-26T09:34:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Suspected Russian plane near Porvoo",
-      "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-      "date": "2026-12-26T09:31:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong woman, 20, loses HK$130,000 worth of valuables in suspected burglary",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary",
-      "date": "2026-12-26T09:30:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos",
-      "url": "https://www.poder360.com.br/poder-brasil/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos/",
-      "date": "2026-12-26T09:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-      "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-      "date": "2026-12-26T09:27:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
-      "url": "https://www.poder360.com.br/poder-justica/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura/",
-      "date": "2026-12-26T09:10:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Estudo indica que artrópodes gigantes surgiram por falta de predadores",
-      "url": "https://www.poder360.com.br/poder-brasil/estudo-indica-que-artropodes-gigantes-surgiram-por-falta-de-predadores/",
-      "date": "2026-12-26T09:10:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "date": "2026-12-26T09:08:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "30 órgãos do governo Lula usam nuvens de Amazon, Google ou Microsoft",
-      "url": "https://www.poder360.com.br/poder-governo/30-orgaos-do-governo-lula-usam-nuvens-de-amazon-google-ou-microsoft/",
-      "date": "2026-12-26T09:00:30+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-      "date": "2026-12-26T09:00:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Indústria tem maior nível preocupação em 40 anos, diz presidente da Fiemg",
-      "url": "https://www.poder360.com.br/poder-economia/industria-tem-maior-nivel-preocupacao-em-40-anos-diz-presidente-da-fiemg/",
-      "date": "2026-12-26T09:00:15+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
