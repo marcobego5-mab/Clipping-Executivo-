@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-27T18:59:44.686957+00:00",
-  "start": "2026-12-26T18:59:44.686957+00:00",
+  "cutoff": "2026-12-27T20:50:57.255604+00:00",
+  "start": "2026-12-26T20:50:57.255604+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -229,19 +229,511 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 540,
-  "cluster_count": 510,
+  "raw_count": 598,
+  "cluster_count": 555,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Incêndio em casa de repouso mata idosa e deixa 4 feridas em SP",
+      "url": "https://www.poder360.com.br/poder-brasil/incendio-em-casa-de-repouso-mata-idosa-e-deixa-4-feridas-em-sp/",
+      "date": "2026-12-27T20:50:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+      "url": "https://www.bbc.com/portuguese/articles/ck4ggqpzdv9zo",
+      "date": "2026-12-27T20:43:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "date": "2026-12-27T20:41:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Quanto falta para Elon Musk se tornar o primeiro trilionário do mundo?",
+      "url": "https://www.infomoney.com.br/mundo/quanto-falta-para-elon-musk-se-tornar-o-primeiro-trilionario-do-mundo/",
+      "date": "2026-12-27T20:39:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+      "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+      "date": "2026-12-27T20:36:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+      "date": "2026-12-27T20:34:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Vingadores: Doutor Destino” chega a US$ 1,54 bilhão em bilheteria",
+      "url": "https://www.poder360.com.br/poder-cultura/vingadores-doutor-destino-chega-a-us-154-bilhao-em-bilheteria/",
+      "date": "2026-12-27T20:34:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
+      "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-27T20:31:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "myjoyonline.com",
+      "title": "MELPWU strike : Korle Bu secures approvals to appoint substantive Allied Health Director",
+      "url": "https://www.myjoyonline.com/melpwu-strike-korle-bu-secures-approvals-to-appoint-substantive-allied-health-director/",
+      "date": "2026-12-27T20:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "MELPWU strike : Korle Bu secures approvals to appoint substantive Allied Health Director – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/melpwu-strike-korle-bu-secures-approvals-to-appoint-substantive-allied-health-director/",
+          "date": "2026-12-27T19:00:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-11/",
+      "date": "2026-12-27T20:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "graphic.com.gh",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running",
+          "url": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
+          "date": "2026-12-27T20:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-5/",
+          "date": "2026-12-27T19:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-4/",
+          "date": "2026-12-27T18:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-3/",
+          "date": "2026-12-27T18:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "presstv.co.uk",
+      "title": "  Our father is innocent : Family demands release of Gaza hospital director",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784211/our-father-is-innocent-family-demands-release-of-gaza-hospital-director",
+      "date": "2026-12-27T20:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Norte-americanos acompanham menos as notícias do que há 10 anos",
+      "url": "https://www.poder360.com.br/poder-midia/norte-americanos-acompanham-menos-as-noticias-do-que-ha-10-anos/",
+      "date": "2026-12-27T20:26:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Dona do Claude tem 7 dos 10 bilionários que mais enriqueceram em 2026",
+      "url": "https://www.poder360.com.br/poder-economia/dona-do-claude-tem-7-dos-10-bilionarios-que-mais-enriquecem-em-2026/",
+      "date": "2026-12-27T20:20:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "url": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+      "date": "2026-12-27T20:13:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Poder360",
+      "title": "Custo de proteção contra calote de empresas de IA bate recorde",
+      "url": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+      "date": "2026-12-27T20:04:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Custo de infecção respiratória depende de UTI, diz estudo",
+      "url": "https://www.poder360.com.br/poder-saude/custo-de-infeccao-respiratoria-depende-de-uti-diz-estudo/",
+      "date": "2026-12-27T20:02:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "date": "2026-12-27T20:01:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+      "url": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+      "date": "2026-12-27T20:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos",
+      "url": "https://www.infomoney.com.br/esportes/tatyana-tarasova-treinadora-de-muitos-campeoes-olimpicos-morre-aos-79-anos/",
+      "date": "2026-12-27T19:55:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "date": "2026-12-27T19:53:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "date": "2026-12-27T19:52:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Jogadora brasileira volta ao país após mais de 1 ano presa na Rússia",
+      "url": "https://www.poder360.com.br/poder-internacional/jogadora-brasileira-volta-ao-pais-apos-mais-de-1-ano-presa-na-russia/",
+      "date": "2026-12-27T19:39:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Psiquiatra condenada pela morte de Maradona diz que sentença é injusta",
+      "url": "https://www.poder360.com.br/poder-internacional/psiquiatra-condenada-pela-morte-de-maradona-diz-que-sentenca-e-injusta/",
+      "date": "2026-12-27T19:37:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Quando acaba a onda de calor? Temperaturas devem seguir elevadas até 2027",
+      "url": "https://www.infomoney.com.br/brasil/quando-acaba-a-onda-de-calor-temperaturas-devem-seguir-elevadas-ate-2027/",
+      "date": "2026-12-27T19:34:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Democratas dos EUA e alguns republicanos alertam contra ataque de Trump a Cuba",
+      "url": "https://www.infomoney.com.br/mundo/democratas-dos-eua-e-alguns-republicanos-alertam-contra-ataque-de-trump-a-cuba/",
+      "date": "2026-12-27T19:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Axis Bank, da Índia, detecta incidente de segurança cibernética",
+      "url": "https://www.infomoney.com.br/business/axis-bank-da-india-detecta-incidente-de-seguranca-cibernetica/",
+      "date": "2026-12-27T19:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Relatos Selvagens: polarização eleitoral e cinismo cívico",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/relatos-selvagens-polarizacao-eleitoral-e-cinismo-civico.shtml",
+      "date": "2026-12-27T19:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "date": "2026-12-27T19:29:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "date": "2026-12-27T19:27:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-27T19:25:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
+      "url": "https://www.bbc.com/portuguese/articles/cr622qg2371xo",
+      "date": "2026-12-27T19:24:46+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+      "date": "2026-12-27T19:21:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "date": "2026-12-27T19:20:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "NeoFeed",
+      "title": "O professor que quase virou suco disputa o “Nobel da Educação”",
+      "url": "https://neofeed.com.br/finde/o-professor-que-quase-virou-suco-disputa-o-nobel-da-educacao/",
+      "date": "2026-12-27T19:20:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump diz que proibirá envio de dinheiro dos EUA para a Somália",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-proibira-envio-de-dinheiro-dos-eua-para-a-somalia/",
+      "date": "2026-12-27T19:20:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "NeoFeed",
+      "title": "A modernização bilionária para tirar o JFK da fila dos aeroportos antiquados",
+      "url": "https://neofeed.com.br/finde/a-modernizacao-bilionaria-para-tirar-o-jfk-da-fila-dos-aeroportos-antiquados/",
+      "date": "2026-12-27T19:18:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Temporada 2027 do futebol começa em 9 de janeiro com estaduais",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/temporada-2027-do-futebol-comeca-em-9-de-janeiro-com-estaduais/",
+      "date": "2026-12-27T19:09:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+      "date": "2026-12-27T19:07:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Inside the student movement reshaping Serbia",
+      "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+      "date": "2026-12-27T19:06:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "date": "2026-12-27T19:04:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "IA: Um cataclismo ao virar da esquina?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/ia-um-cataclismo-ao-virar-da-esquina.shtml",
+      "date": "2026-12-27T19:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "kalw.org",
+      "title": "Dementia symptoms can cause a psychiatric crisis . Healthcare systems arent prepared",
+      "url": "https://www.kalw.org/npr-news/2026-12-27/dementia-symptoms-can-cause-a-psychiatric-crisis-healthcare-systems-arent-prepared",
+      "date": "2026-12-27T19:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "wamc.org",
+          "title": "Dementia symptoms can cause a psychiatric crisis . Healthcare systems arent prepared",
+          "url": "https://www.wamc.org/2026-12-27/dementia-symptoms-can-cause-a-psychiatric-crisis-healthcare-systems-arent-prepared",
+          "date": "2026-12-27T18:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "wnyc.org",
+          "title": "Dementia symptoms can cause a psychiatric crisis . Healthcare systems arent prepared",
+          "url": "https://wnyc.org/npr/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+          "date": "2026-12-27T15:45:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar",
       "url": "https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/",
       "date": "2026-12-27T18:58:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+      "date": "2026-12-27T18:56:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ataques russo na capital ucraniana Kiev matam uma pessoa e ferem seis, diz prefeito",
+      "url": "https://www.infomoney.com.br/mundo/ataques-russo-na-capital-ucraniana-kiev-matam-uma-pessoa-e-ferem-seis-diz-prefeito/",
+      "date": "2026-12-27T18:54:28+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -273,6 +765,46 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
       "date": "2026-12-27T18:46:12+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Vodafone afirma ter sido alvo de um ataque cibernético antes do Natal",
+      "url": "https://www.infomoney.com.br/business/vodafone-afirma-ter-sido-alvo-de-um-ataque-cibernetico-antes-do-natal/",
+      "date": "2026-12-27T18:45:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "palinfo.com",
+      "title": "العفو الدولية : الحرية لحسام أبو صفية ولجميع المعتقلين",
+      "url": "https://palinfo.com/news/2026/12/27/1127403/",
+      "date": "2026-12-27T18:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "palinfo.com",
+      "title": "وصلا لمستشفى ناصر .. أسيران من غزة يتنسمان الحرية",
+      "url": "https://palinfo.com/news/2026/12/27/1127418/",
+      "date": "2026-12-27T18:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "techcrunch.com",
+      "title": "Asia - Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "date": "2026-12-27T18:45:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -383,6 +915,16 @@
       "url": "https://www.infomoney.com.br/consumo/nenhuma-aposta-leva-premio-da-timemania-que-acumula-e-vai-a-r-15-milhao/",
       "date": "2026-12-27T18:16:13+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "cubaheadlines.com",
+      "title": "Private Firm to Manage Cleaning at Guantánamo Provincial Hospital Amid Chronic Worker Shortage",
+      "url": "https://www.cubaheadlines.com/articles/349252",
+      "date": "2026-12-27T18:15:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -517,6 +1059,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "middleeasteye.net",
+      "title": "Israeli genocide devastates healthcare : Gaza records more than 6 , 500 miscarriages in nine months",
+      "url": "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare",
+      "date": "2026-12-27T17:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "SCMP",
       "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
@@ -567,6 +1119,46 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "banglamirrornews.com",
+      "title": "Govt plans pilot project to introduce e - health card for 1 . 64cr people",
+      "url": "https://banglamirrornews.com/2026/12/27/216534/",
+      "date": "2026-12-27T17:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "news.bg",
+      "title": "Повече от година липсва важен медикамент за пациенти с рак на щитовидната жлеза",
+      "url": "https://news.bg/health/poveche-ot-godina-lipsva-vazhen-medikament-za-patsienti-s-rak-na-shtitovidnata-zhleza-1.html",
+      "date": "2026-12-27T17:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "raya.ps",
+      "title": "العفو الدولية : استمرار اعتقال أبو صفية يجسد استهداف إسرائيل الممنهج للصحة بغزة",
+      "url": "https://www.raya.ps/news/1231472.html",
+      "date": "2026-12-27T17:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "banglamirrornews.com",
+      "title": "People want to see Sheikh Hasina face justice : Muktadir",
+      "url": "https://banglamirrornews.com/2026/12/27/216528/",
+      "date": "2026-12-27T17:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N1",
       "source": "Poder360",
       "title": "Incêndio atinge apartamento no Rio e 22 pessoas são socorridas",
@@ -603,6 +1195,26 @@
       "url": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo",
       "date": "2026-12-27T17:17:25+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "nypost.com",
+      "title": "Disney cuts health insurance for working spouses of US employees",
+      "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/",
+      "date": "2026-12-27T17:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "naturalnews.com",
+      "title": "Unlocking the healing power of bergamot – NaturalNews . com",
+      "url": "https://www.naturalnews.com/2026-12-27-unlocking-the-healing-power-of-bergamot.html",
+      "date": "2026-12-27T17:15:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -897,6 +1509,86 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "ammonnews.net",
+      "title": "مستشفى الكندي يُعلن عن فتح باب التسجيل للعديد من الدورات التدريبية | صورة وخبر",
+      "url": "https://www.ammonnews.net/article/1055299",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "de.euronews.com",
+      "title": "Mutter ( 47 ) stirbt in Notaufnahme : Versagen im ungarischen Gesundheitswesen ? ",
+      "url": "https://de.euronews.com/2026/12/27/mutter-stirbt-notaufnahme-ungarn-gesundheitswesen",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "oa.no",
+      "title": "Debatt , Sykehuset Innlandet | Hvor er helseministeren ? ",
+      "url": "https://www.oa.no/hvor-er-helseministeren/o/80-35-90299",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thehindubusinessline.com",
+      "title": "Single - speciality healthcare acquisitions set to continue in 2027 , Tier - II , III cities in focus",
+      "url": "https://www.thehindubusinessline.com/economy/single-speciality-healthcare-acquisitions-set-to-continue-in-2027-tier-ii-iii-cities-in-focus/article71861821.ece",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ammonnews.net",
+      "title": "مركز صحي الحسا الشامل يحصد شهادة الاعتماد وفق معايير الجودة الصحية | شرق وغرب",
+      "url": "https://www.ammonnews.net/article/1055313",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ammonnews.net",
+      "title": "العين الحسبان : الصحة ركيزة أساسية للإنتاجية والنمو الاقتصادي وقوة الدولة | البرلمان",
+      "url": "https://www.ammonnews.net/article/1055254",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "vg.no",
+      "title": "Mann kritisk skadet etter at bil havnet i vannet",
+      "url": "https://www.vg.no/nyheter/i/8PBMME/mann-kritisk-skadet-etter-at-bil-havnet-i-vannet",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thisdaylive.com",
+      "title": "To Promote Responsible Leadership , Rally Support for Otti Re - election , Green - Amakwe Moves to Engage Abia Youths – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/27/to-promote-responsible-leadership-rally-support-for-ottis-re-election-green-amakwe-moves-to-engage-abia-youths/",
+      "date": "2026-12-27T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "France 24",
       "title": "Hasina faces arrest threat from Bangladeshi government",
@@ -934,6 +1626,129 @@
       "date": "2026-12-27T15:46:28+00:00",
       "date_kind": "published",
       "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-87/",
+      "date": "2026-12-27T15:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-86/",
+          "date": "2026-12-27T15:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-64/",
+          "date": "2026-12-27T10:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-59/",
+          "date": "2026-12-27T08:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-56/",
+          "date": "2026-12-27T08:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-52/",
+          "date": "2026-12-27T07:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-51/",
+          "date": "2026-12-27T06:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-46/",
+          "date": "2026-12-27T05:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-42/",
+          "date": "2026-12-27T04:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-40/",
+          "date": "2026-12-27T04:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-38/",
+          "date": "2026-12-27T03:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-36/",
+          "date": "2026-12-27T03:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-35/",
+          "date": "2026-12-27T02:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-32/",
+          "date": "2026-12-27T02:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-31/",
+          "date": "2026-12-27T01:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-22/",
+          "date": "2026-12-26T23:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-20/",
+          "date": "2026-12-26T23:00:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
       "evidence": "candidate_only"
     },
     {
@@ -1175,6 +1990,72 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "alanbatnews.net",
+      "title": "مستشفى الكندي يُعلن عن فتح باب التسجيل للعديد من الدورات التدريبية",
+      "url": "https://alanbatnews.net/article/488663",
+      "date": "2026-12-27T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "punjabitribuneonline.com",
+      "title": "Canada Hospital Wait Times : ਮੈਨੀਟੋਬਾ ਦੇ ਹਸਪਤਾਲਾਂ  ਚ ਇਲਾਜ ਕਰਵਾਉਣ ਲਈ ਇੰਤਜ਼ਾਰ ਕਰਨ ਦਾ ਸਮਾਂ ਵਧਿਆ",
+      "url": "https://www.punjabitribuneonline.com/news/diaspora/canada-hospital-wait-times-waiting-times-for-treatment-in-manitoba-hospitals-have-increased/",
+      "date": "2026-12-27T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "tribuneindia.com",
+      "title": "Kashmir snowfall : Omar Abdullah warns doctors of disciplinary action over absence from duty",
+      "url": "https://www.tribuneindia.com/news/j-k/kashmir-snowfall-omar-abdullah-warns-doctors-of-disciplinary-action-over-absence-from-duty/",
+      "date": "2026-12-27T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "wa.de",
+      "title": "Ausländische Pflegekräfte : Siegmunds Vorstoß trifft auf Hürden",
+      "url": "https://www.wa.de/wirtschaft/auslaendische-pflegekraefte-afd-siegmund-pflegenotstand-deutschland-zr-94655190.html",
+      "date": "2026-12-27T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "come-on.de",
+          "title": "Ausländische Pflegekräfte : Siegmunds Vorstoß trifft auf Hürden",
+          "url": "https://www.come-on.de/wirtschaft/auslaendische-pflegekraefte-afd-siegmund-pflegenotstand-deutschland-zr-94655190.html",
+          "date": "2026-12-27T13:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "Essential services remain operational despite laboratory worker strike – Korle Bu – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/27/essential-services-remain-operational-despite-laboratory-workers-strike-korle-bu-5/",
+      "date": "2026-12-27T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "Essential services remain operational despite laboratory worker strike – Korle Bu – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/essential-services-remain-operational-despite-laboratory-workers-strike-korle-bu-4/",
+          "date": "2026-12-27T14:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Timemania hoje, concurso 2486: confira o resultado sorteado neste domingo (27)",
@@ -1251,6 +2132,44 @@
       "url": "https://www.poder360.com.br/poder-saude/em-video-lula-e-padilha-orientam-sobre-calor-extremo-no-pais/",
       "date": "2026-12-27T14:30:10+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "virginislandsnewsonline.com",
+      "title": "BVIHSA receives 5 wheelchairs through Your Turn Holiday Initiative",
+      "url": "https://www.virginislandsnewsonline.com/en/news/bvihsa-receives-5-wheelchairs-through-your-turn-holiday-initiative",
+      "date": "2026-12-27T14:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "virginislandsnewsonline.com",
+          "title": "BVIHSA receives 5 wheelchairs through Your Turn Holiday Initiative",
+          "url": "https://www.virginislandsnewsonline.com/en/news/bvihsa-receives-5-wheelchairs-through-your-turn-holiday-initiative/",
+          "date": "2026-12-27T14:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "alakhbar.info",
+      "title": "مركز الاستطباب يوقّع اتفاقية شراكة مع  ميديكال بوينت  التركية",
+      "url": "https://www.alakhbar.info/6b3116021d94e1000135163f/",
+      "date": "2026-12-27T14:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bworldonline.com",
+      "title": "Shaping healthier communities through partnerships - BusinessWorld Online",
+      "url": "https://bworldonline.com/opinion/2026/12/27/803342/shaping-healthier-communities-through-partnerships/",
+      "date": "2026-12-27T14:30:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -1695,6 +2614,54 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "abcnyheter.no",
+      "title": "Bil kjørte i vannet ved Sogndal – tilstanden skal være kritisk for ung mann",
+      "url": "https://www.abcnyheter.no/nyheter/bil-kjorte-i-vannet-ved-sogndal-tilstanden-skal-vaere-kritisk-for-ung-mann/1774413",
+      "date": "2026-12-27T12:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "asiaone.com",
+      "title": "Living in Novena and what to expect in this central neighbourhood",
+      "url": "https://www.asiaone.com:443/lifestyle/living-novena-and-what-expect-central-neighbourhood",
+      "date": "2026-12-27T12:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "asiaone.com",
+          "title": "Living in Novena and what to expect in this central neighbourhood",
+          "url": "https://www.asiaone.com/lifestyle/living-novena-and-what-expect-central-neighbourhood",
+          "date": "2026-12-27T12:15:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "segre.com",
+      "title": "Tretze queixes formals sobre la gestió de les residències de Balàfia en els últims 6 anys",
+      "url": "https://www.segre.com/ca/lleida/261227/tretze-queixes-formals-sobre-gestio-les-residencies-balafia-els-ultims-6-anys_1439850.html",
+      "date": "2026-12-27T12:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "nyasatimes.com",
+      "title": "Chilima foundation raises K250 million for Zomba dialysis machine",
+      "url": "https://www.nyasatimes.com/chilima-foundation-raises-k250-million-for-zomba-dialysis-machine/",
+      "date": "2026-12-27T12:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "Al Jazeera",
       "title": "Why have US lawmakers warned Trump over attacking Cuba?",
@@ -1761,6 +2728,36 @@
       "url": "https://www.infomoney.com.br/brasil/clima-extremo-semana-em-sp-deve-ter-onda-de-calor-de-ate-42oc-chuvas-e-ventania/",
       "date": "2026-12-27T12:00:00+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thepeninsulaqatar.com",
+      "title": "Healthcare sector advances precision medicine , specialised care in 2026",
+      "url": "https://thepeninsulaqatar.com/article/27/12/2026/healthcare-sector-advances-precision-medicine-specialised-care-in-2026",
+      "date": "2026-12-27T12:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "thepeninsulaqatar.com",
+      "title": "Health | The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/category/health",
+      "date": "2026-12-27T12:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "gjsentinel.com",
+      "title": "Colorado under emergency blood shortage , more Health Headlines",
+      "url": "https://www.gjsentinel.com/news/western_colorado/colorado-under-emergency-blood-shortage-more-health-headlines/article_ca7cda7e-0be0-4e83-ac2b-baa7e32a2893.html",
+      "date": "2026-12-27T12:00:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -2055,6 +3052,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "vetogate.com",
+      "title": "اللجان النوعية بالنواب تناقش طلبات إحاطة بشأن المنظومة الصحية وملف الطرق",
+      "url": "https://www.vetogate.com/5799815",
+      "date": "2026-12-27T10:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "SCMP",
       "title": "Suspected illegal petrol station found after car yard blaze damaged 5 vehicles",
@@ -2232,115 +3239,6 @@
       "date": "2026-12-27T10:00:00+00:00",
       "date_kind": "published",
       "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "ghanamma.com",
-      "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-64/",
-      "date": "2026-12-27T10:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-59/",
-          "date": "2026-12-27T08:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-56/",
-          "date": "2026-12-27T08:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-52/",
-          "date": "2026-12-27T07:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-51/",
-          "date": "2026-12-27T06:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-46/",
-          "date": "2026-12-27T05:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-42/",
-          "date": "2026-12-27T04:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-40/",
-          "date": "2026-12-27T04:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-38/",
-          "date": "2026-12-27T03:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-36/",
-          "date": "2026-12-27T03:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-35/",
-          "date": "2026-12-27T02:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-32/",
-          "date": "2026-12-27T02:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-31/",
-          "date": "2026-12-27T01:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-22/",
-          "date": "2026-12-26T23:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "MTN celebrates newborns , mothers and health workers at Christmas – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/26/mtn-celebrates-newborns-mothers-and-health-workers-at-christmas-20/",
-          "date": "2026-12-26T23:00:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
       "evidence": "candidate_only"
     },
     {
@@ -4831,316 +5729,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-      "date": "2026-12-26T20:47:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção",
-      "url": "https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/",
-      "date": "2026-12-26T20:34:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-      "date": "2026-12-26T20:33:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "São Paulo registra 37,2 °C e bate recorde de calor do ano",
-      "url": "https://www.poder360.com.br/poder-brasil/sao-paulo-registra-372-c-e-bate-recorde-de-calor-do-ano/",
-      "date": "2026-12-26T20:33:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Syrian mother and toddler daughter deported from Germany",
-      "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T20:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
-      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T20:30:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Man kills 4, including 3 children, in Florida stabbing",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
-      "date": "2026-12-26T20:24:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sarney apresenta melhora depois de ajuste em dreno pleural",
-      "url": "https://www.poder360.com.br/poder-gente/sarney-apresenta-melhora-depois-de-ajuste-em-dreno-pleural/",
-      "date": "2026-12-26T20:24:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-      "date": "2026-12-26T20:22:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Justiça dá 72h para EBC explicar transmissão de show de Roger Waters",
-      "url": "https://www.poder360.com.br/poder-justica/justica-da-72h-para-ebc-explicar-transmissao-de-show-de-roger-waters/",
-      "date": "2026-12-26T20:08:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-      "date": "2026-12-26T20:08:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Lula retorna a Davos após 20 anos para defender multilateralismo",
-      "url": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
-      "date": "2026-12-26T20:04:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-      "date": "2026-12-26T20:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
-      "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
-      "date": "2026-12-26T19:56:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Lula já confirmou 20 nomes para os 41 ministérios de 2027",
-      "url": "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/",
-      "date": "2026-12-26T19:55:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
-      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
-      "date": "2026-12-26T19:43:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Cidade de São Paulo bate recorde de calor neste sábado com 37,2º",
-      "url": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o/",
-      "date": "2026-12-26T19:41:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "date": "2026-12-26T19:35:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Rio Paraguai bate recorde histórico, provoca enchente e desaloja moradores",
-      "url": "https://www.infomoney.com.br/mundo/rio-paraguai-bate-recorde-historico-provoca-enchente-e-desaloja-moradores/",
-      "date": "2026-12-26T19:33:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Rio Grande do Sul tem maior temperatura do país pelo 2º dia seguido",
-      "url": "https://www.poder360.com.br/poder-brasil/rio-grande-do-sul-tem-maior-temperatura-do-pais-pelo-2o-dia-seguido/",
-      "date": "2026-12-26T19:33:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "date": "2026-12-26T19:31:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Campo de Marte, em SP, retoma voos comerciais após 9 décadas",
-      "url": "https://www.poder360.com.br/poder-infra/campo-de-marte-em-sp-retoma-voos-comerciais-apos-9-decadas/",
-      "date": "2026-12-26T19:24:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado",
-      "url": "https://www.infomoney.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-sc-teve-26-do-corpo-queimado/",
-      "date": "2026-12-26T19:21:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "Taybeh, o último vilarejo totalmente cristão da Cisjordânia, que vive sob ataques de colonos judeus",
-      "url": "https://www.bbc.com/portuguese/articles/c6744572vq7eo",
-      "date": "2026-12-26T19:19:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Dois atletas do Palmeiras concorrem contra Messi no Rei da América; veja finalistas",
-      "url": "https://www.infomoney.com.br/esportes/dois-atletas-do-palmeiras-concorrem-contra-messi-no-rei-da-america-veja-finalistas/",
-      "date": "2026-12-26T19:18:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
-      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
-      "date": "2026-12-26T19:13:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick",
-      "url": "https://www.infomoney.com.br/mundo/paquistao-fecha-as-operacoes-da-al-jazeera-por-cobertura-de-ataque-a-mina-da-barrick/",
-      "date": "2026-12-26T19:09:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
-      "url": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
-      "date": "2026-12-26T19:06:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-      "date": "2026-12-26T19:04:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Can the US block China’s access to AI chips?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "date": "2026-12-26T19:04:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-      "date": "2026-12-26T19:03:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Nordeste lidera o ranking proporcional de carros elétricos e desafia estereótipos",
@@ -5151,31 +5739,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "DW",
-      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-26T19:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Fim da reeleição não resolve os males da política",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fim-da-reeleicao-nao-resolve-os-males-da-politica.shtml",
       "date": "2026-12-26T19:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Bets não regulamentadas serão proibidas de patrocinar clubes da Premier League",
-      "url": "https://www.infomoney.com.br/business/bets-nao-regulamentadas-serao-proibidas-de-patrocinar-clubes-da-premier-league/",
-      "date": "2026-12-26T18:59:48+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5534,26 +6102,6 @@
       "title": "Os neurônios da lulinha vêm de fora do cérebro",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/suzanaherculanohouzel/2026/12/os-neuronios-da-lulinha-vem-de-fora-do-cerebro.shtml",
       "date": "2026-12-24T21:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "A inoportuna presença de Waters",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml",
-      "date": "2026-12-24T20:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Um realismo esperançoso ou esperança realista para o Natal e 2027",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/um-realismo-esperancoso-ou-esperanca-realista-para-o-natal-e-2027.shtml",
-      "date": "2026-12-24T20:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
