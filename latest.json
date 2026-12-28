@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-28T11:07:16.034082+00:00",
-  "start": "2026-12-25T11:07:16.034082+00:00",
+  "cutoff": "2026-12-28T11:34:07.214984+00:00",
+  "start": "2026-12-25T11:34:07.214984+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 22
+      "count": 23
     },
     {
       "source": "Guardian World",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -229,13 +229,83 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
   "raw_count": 1526,
   "cluster_count": 1432,
   "candidates": [
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/",
+      "date": "2026-12-28T11:28:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Crédito para produtoras rurais soma R$ 52 milhões e dobra valor disponível por beneficiária em SP",
+      "url": "https://www.agenciasp.sp.gov.br/agro/credito-para-produtoras-rurais-soma-r52-milhoes-e-dobra-valor-disponivel-por-beneficiaria-em-sp/",
+      "date": "2026-12-28T11:24:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Veja fotos de drones de Cuba descritos como ameaça aos EUA por Trump",
+      "url": "https://www.poder360.com.br/poder-internacional/veja-fotos-de-drones-de-cuba-descritos-como-ameaca-aos-eua-por-trump/",
+      "date": "2026-12-28T11:16:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+      "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+      "date": "2026-12-28T11:15:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "“Atacar Cuba é atacar a soberania de toda a América Latina”, diz ministro de Lula",
+      "url": "https://www.infomoney.com.br/politica/atacar-cuba-e-atacar-a-soberania-de-toda-a-america-latina-diz-ministro-de-lula/",
+      "date": "2026-12-28T11:09:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "date": "2026-12-28T11:09:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "date": "2026-12-28T11:06:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "DW",
@@ -262,6 +332,26 @@
       "title": "Tentativa de compra, embargos e ataque: entenda a tensa relação entre EUA e Cuba",
       "url": "https://www.infomoney.com.br/mundo/tentativa-de-compra-risco-guerra-e-embargos-a-sempre-tensa-relacao-de-eua-e-cuba/",
       "date": "2026-12-28T11:01:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "date": "2026-12-28T11:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "date": "2026-12-28T11:00:17+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -312,6 +402,16 @@
       "title": "Por que as ferramentas de 'nudify' devem ser banidas?",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/papo-de-responsa/2026/12/por-que-as-ferramentas-de-nudify-devem-ser-banidas.shtml",
       "date": "2026-12-28T11:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+      "date": "2026-12-28T10:58:53+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -407,11 +507,31 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Trump diz que EUA atacaram alvos militares em Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba",
+      "date": "2026-12-28T10:36:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N2",
       "source": "SCMP",
       "title": "Thai court suspends 25 senators in vote rigging case",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
       "date": "2026-12-28T10:33:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona ",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
+      "date": "2026-12-28T10:31:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -15133,126 +15253,6 @@
       "title": "Santa visits war-torn Goma, DRC",
       "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
       "date": "2026-12-25T11:37:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Estudo identifica sinais cerebrais que podem anteceder o Alzheimer",
-      "url": "https://www.poder360.com.br/poder-saude/estudo-identifica-sinais-cerebrais-que-podem-anteceder-o-alzheimer/",
-      "date": "2026-12-25T11:33:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Kyiv, Moscow trade blame over ceasefire violations",
-      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-      "date": "2026-12-25T11:33:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "date": "2026-12-25T11:32:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
-      "date": "2026-12-25T11:30:13+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Desidratação pode comprometer o aproveitamento do whey protein",
-      "url": "https://www.poder360.com.br/poder-saude/desidratacao-pode-comprometer-o-aproveitamento-do-whey-protein/",
-      "date": "2026-12-25T11:27:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "19% dos apostadores consideram jogar em bets ilegais, diz Ipsos-Ipec",
-      "url": "https://www.poder360.com.br/poder-pesquisas/19-dos-apostadores-consideram-jogar-em-bets-ilegais-diz-ipsos-ipec/",
-      "date": "2026-12-25T11:19:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-      "url": "https://www.poder360.com.br/poder-internacional/cuba-nao-tem-petroleo-diz-trump-ao-comparar-ilha-com-venezuela/",
-      "date": "2026-12-25T11:19:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "BC limita repasses de dinheiro à noite e nos fins de semana",
-      "url": "https://www.poder360.com.br/poder-economia/bc-limita-repasses-de-dinheiro-a-noite-e-nos-fins-de-semana/",
-      "date": "2026-12-25T11:19:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "date": "2026-12-25T11:17:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-      "url": "https://www.poder360.com.br/poder-brasil/santarem-volta-a-registrar-fumaca-e-baixa-qualidade-do-ar/",
-      "date": "2026-12-25T11:10:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Bom Prato: confira o funcionamento dos restaurantes neste fim de semana",
-      "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-confira-o-funcionamento-dos-restaurantes-neste-fim-de-semana-3/",
-      "date": "2026-12-25T11:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Ondas de calor são desastres silenciosos, diz pesquisadora",
-      "url": "https://www.poder360.com.br/poder-sustentavel/ondas-de-calor-sao-desastres-silenciosos-diz-pesquisadora/",
-      "date": "2026-12-25T11:09:08+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
