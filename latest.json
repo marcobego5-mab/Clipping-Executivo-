@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-28T15:04:57.684873+00:00",
-  "start": "2026-12-25T15:04:57.684873+00:00",
+  "cutoff": "2026-12-28T17:07:02.118756+00:00",
+  "start": "2026-12-25T17:07:02.118756+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -89,8 +89,8 @@
     },
     {
       "source": "France 24",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "count": 24
     },
     {
       "source": "DW",
@@ -145,7 +145,7 @@
     {
       "source": "Camara",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "syntax error: line 1, column 0"
     },
     {
       "source": "Poder360",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,679 @@
       "count": 75
     }
   ],
-  "raw_count": 1538,
-  "cluster_count": 1437,
+  "raw_count": 1582,
+  "cluster_count": 1481,
   "candidates": [
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Série celebra Sócrates antes de expor o custo do álcool",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/vida-de-alcoolatra/2026/12/serie-celebra-socrates-antes-de-expor-o-custo-do-alcool.shtml",
+      "date": "2026-12-28T17:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Parem de culpar o mercado e vendam logo, diz CEO do Goldman a gestores de crédito",
+      "url": "https://www.infomoney.com.br/onde-investir/parem-de-culpar-o-mercado-e-vendam-logo-diz-ceo-do-goldman-a-gestores-de-credito/",
+      "date": "2026-12-28T17:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "IPOs em 2027: após retomada tímida, bancos veem obstáculos para novas estreias na B3",
+      "url": "https://www.infomoney.com.br/mercados/ipos-em-2027-apos-retomada-timida-bancos-veem-obstaculos-para-novas-estreias-na-b3/",
+      "date": "2026-12-28T17:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "A São Silvestre carioca",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/no-corre/2026/12/a-sao-silvestre-carioca.shtml",
+      "date": "2026-12-28T17:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Nikolas rebate Jair Renan após deputado eleito dizer que estarão juntos na Câmara",
+      "url": "https://www.infomoney.com.br/politica/nikolas-rebate-jair-renan-apos-deputado-eleito-dizer-que-estarao-juntos-na-camara/",
+      "date": "2026-12-28T16:56:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ministro de Lula diz que ataque a Cuba ameaça a paz da América Latina",
+      "url": "https://www.poder360.com.br/poder-governo/ministro-de-lula-diz-que-ataque-a-cuba-ameaca-a-paz-da-america-latina/",
+      "date": "2026-12-28T16:47:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "date": "2026-12-28T16:45:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil justica",
+      "title": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
+      "date": "2026-12-28T16:45:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Trump’s Cuba strikes trigger global backlash",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
+      "date": "2026-12-28T16:43:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "No, Israel isn’t getting ready to ban Christianity",
+      "url": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
+      "date": "2026-12-28T16:42:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Trump says Cuba had 'unbelievably sophisticated' weapons",
+      "url": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+      "date": "2026-12-28T16:41:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Cuba: Trump issues stark warning after US airstrikes",
+      "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+      "date": "2026-12-28T16:38:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Passageiros da CPTM têm até 31 de dezembro para utilizar bilhetes magnéticos",
+      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/passageiros-da-cptm-tem-ate-31-de-dezembro-para-utilizar-bilhetes-magneticos/",
+      "date": "2026-12-28T16:37:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump não apresenta prova de plano cubano para atacar os EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-nao-apresenta-prova-de-plano-cubano-para-atacar-os-eua/",
+      "date": "2026-12-28T16:35:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "date": "2026-12-28T16:35:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ato pró-Cuba tem bandeira dos EUA queimada em frente a embaixada",
+      "url": "https://www.poder360.com.br/poder-internacional/ato-pro-cuba-tem-bandeira-dos-eua-queimada-em-frente-a-embaixada/",
+      "date": "2026-12-28T16:35:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+      "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+      "date": "2026-12-28T16:34:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Why Cuba's economy is collapsing",
+      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T16:33:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao",
+      "date": "2026-12-28T16:31:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "date": "2026-12-28T16:27:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Concursos em 2027: confira mais de 8,1 mil vagas e salários de até R$ 22,9 mil",
+      "url": "https://www.infomoney.com.br/carreira/concursos-em-2027-confira-mais-de-81-mil-vagas-e-salarios-de-ate-r-229-mil/",
+      "date": "2026-12-28T16:24:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "InfoMoney",
+      "title": "Anvisa suspende distribuição de dispositivos médicos da VR Medical",
+      "url": "https://www.infomoney.com.br/brasil/anvisa-suspende-distribuicao-de-dispositivos-medicos-da-vr-medical/",
+      "date": "2026-12-28T16:22:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Chefe da ONU condena ataques dos EUA a Cuba e pede redução das tensões",
+      "url": "https://www.infomoney.com.br/mundo/chefe-da-onu-condena-ataques-dos-eua-a-cuba-e-pede-reducao-das-tensoes/",
+      "date": "2026-12-28T16:21:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula se reúne com presidente do BB em meio à expectativa por anúncio sobre comando",
+      "url": "https://www.infomoney.com.br/politica/lula-se-reune-com-presidente-do-bb-em-meio-a-expectativa-por-anuncio-sobre-comando/",
+      "date": "2026-12-28T16:20:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "China ameaça adotar contramedidas se projeto dos EUA sobre chips virar lei",
+      "url": "https://www.infomoney.com.br/mundo/china-ameaca-adotar-contramedidas-se-projeto-dos-eua-sobre-chips-virar-lei/",
+      "date": "2026-12-28T16:20:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ministro diz que Brasil aguarda solicitação da Opas para ajudar Cuba",
+      "url": "https://www.poder360.com.br/poder-governo/ministro-diz-que-brasil-aguarda-solicitacao-da-opas-para-ajudar-cuba/",
+      "date": "2026-12-28T16:18:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "SP Global Tech soma R$ 146,4 milhões em negócios projetados e conecta startups paulistas a mais de 35 países",
+      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/sp-global-tech-soma-r-1464-milhoes-em-negocios-projetados-e-conecta-startups-paulistas-a-mais-de-35-paises/",
+      "date": "2026-12-28T16:17:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Leia a íntegra da declaração de Cuba em resposta ao ataque dos EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/leia-a-integra-da-declaracao-de-cuba-em-resposta-ao-ataque-dos-eua/",
+      "date": "2026-12-28T16:15:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "premiumtimesng.com",
+      "title": "Jigawa gov hails Remi Tinubu , NITDA DG for providing free kidney disease treatment",
+      "url": "https://www.premiumtimesng.com/promoted/935297-jigawa-gov-hails-remi-tinubu-nitda-dg-for-providing-free-kidney-disease-treatment.html",
+      "date": "2026-12-28T16:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
+      "date": "2026-12-28T16:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+      "date": "2026-12-28T16:06:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+      "date": "2026-12-28T16:05:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Trump diz que Cuba desenvolvia drones e mísseis secretos e ameaça “ir até o fim”",
+      "url": "https://www.infomoney.com.br/mundo/trump-diz-que-cuba-era-ameaca-direta-aos-eua-e-nao-descarta-novos-ataques/",
+      "date": "2026-12-28T16:02:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro",
+      "date": "2026-12-28T16:01:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "albeu.com",
+      "title": "Health Ministry : Testing continues for the recruitment of the second group of specialist trainees",
+      "url": "https://albeu.com/english/health-ministry-testing-continues-for-the-recruitment-of-the-second-group-of-specialist-trainees/1157554/",
+      "date": "2026-12-28T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "itemlive.com",
+      "title": "Online Nursing Education and the US Workforce Shortage",
+      "url": "https://itemlive.com/sponsored-content/how-online-nursing-education-is-helping-address-americas-healthcare-workforce-challenges/",
+      "date": "2026-12-28T16:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
+      "url": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
+      "date": "2026-12-28T15:57:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "US strike on Cuba raises questions over Trump’s wider ambitions in western hemisphere",
+      "url": "https://www.scmp.com/news/us/article/3379594/us-strike-cuba-draws-global-condemnation-trump-warns-further-action",
+      "date": "2026-12-28T15:54:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "clickondetroit.com",
+      "title": "Officials warn of measles exposure risk at mid - Michigan ER on Christmas Day",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/28/officials-warn-of-measles-exposure-risk-at-mid-michigan-er-on-christmas-day/",
+      "date": "2026-12-28T15:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "samaa.tv",
+      "title": "Bilawal stresses need for greater devolution , effective local govt system",
+      "url": "https://www.samaa.tv/2087363024-bilawal-stresses-need-for-greater-devolution-effective-local-govt-system",
+      "date": "2026-12-28T15:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+      "url": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+      "date": "2026-12-28T15:38:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "NeoFeed",
+      "title": "Fersen Lambranho e Denis Minev apostaram na deep tech brasileira. O VC agora confirma a tese",
+      "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
+      "date": "2026-12-28T15:35:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+      "date": "2026-12-28T15:34:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Uma guerra para superar outras guerras?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/uma-guerra-para-superar-outras-guerras.shtml",
+      "date": "2026-12-28T15:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.antaranews.com",
+      "title": "President Prabowo targets quality hospitals in all Papua provinces",
+      "url": "https://en.antaranews.com/news/451748/president-prabowo-targets-quality-hospitals-in-all-papua-provinces",
+      "date": "2026-12-28T15:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "africanews.com",
+      "title": "MSF suspends operations in South Sudan as escalating violence forces residents to flee",
+      "url": "https://www.africanews.com/2026/12/28/msf-suspends-operations-in-south-sudan-as-escalating-violence-forces-residents-to-flee/",
+      "date": "2026-12-28T15:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.antaranews.com",
+      "title": "Hospital - based PPDS tackles specialist shortage in Papua : Minister",
+      "url": "https://en.antaranews.com/news/451760/hospital-based-ppds-tackles-specialist-shortage-in-papua-minister",
+      "date": "2026-12-28T15:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "Agencia Brasil economia",
+      "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "date": "2026-12-28T15:27:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Four Hills Tournament: Women jump for the first time",
+      "url": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T15:25:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump ameaça Cuba com ataque “devastador” se houver reação",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-ameaca-cuba-com-ataque-devastador-se-houver-reacao/",
+      "date": "2026-12-28T15:24:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Cuba rompe relações com os EUA após ataques",
+      "url": "https://www.poder360.com.br/poder-internacional/cuba-rompe-relacoes-com-os-eua-apos-ataques/",
+      "date": "2026-12-28T15:24:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US-Cuba: A history of tensions between two neighbours",
+      "url": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
+      "date": "2026-12-28T15:24:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US launches strike on Cuba: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+      "date": "2026-12-28T15:22:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+      "date": "2026-12-28T15:22:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\"",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with",
+      "date": "2026-12-28T15:20:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\"",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
+      "date": "2026-12-28T15:16:32+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "date": "2026-12-28T15:13:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US-Cuba: Marco Rubio's relationship with the island",
+      "url": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
+      "date": "2026-12-28T15:10:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ataque dos EUA é uma violação da Carta da ONU, diz Celso Amorim",
+      "url": "https://www.poder360.com.br/poder-internacional/ataque-dos-eua-e-uma-violacao-da-carta-da-onu-diz-celso-amorim/",
+      "date": "2026-12-28T15:09:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "date": "2026-12-28T15:06:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
+      "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+      "date": "2026-12-28T15:06:04+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+      "date": "2026-12-28T15:06:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Indian students detained during protest against US strike on Cuba",
+      "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+      "date": "2026-12-28T15:04:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
+      "url": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
+      "date": "2026-12-28T15:04:27+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US launches long-threatened attack on Cuban military targets",
+      "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+      "date": "2026-12-28T15:02:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+      "date": "2026-12-28T15:00:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+      "url": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "date": "2026-12-28T15:00:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -252,6 +922,26 @@
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
       "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
       "date": "2026-12-28T15:00:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
+      "date": "2026-12-28T15:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+      "date": "2026-12-28T14:55:28+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -855,6 +1545,16 @@
     },
     {
       "module": "N2",
+      "source": "DW",
+      "title": "Can Africa build its own humanoid robots?",
+      "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T14:09:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "SCMP",
       "title": "Standard Chartered apologises for online banking service disruptions in Hong Kong",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
@@ -945,6 +1645,16 @@
     },
     {
       "module": "N2",
+      "source": "France 24",
+      "title": "Here's what to know about the US military strikes on Cuba",
+      "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
+      "date": "2026-12-28T13:51:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "Guardian World",
       "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
@@ -959,6 +1669,16 @@
       "title": "Circuito Mais Mulher supera 100 mil participantes em quatro anos",
       "url": "https://www.agenciasp.sp.gov.br/esportes/circuito-mais-mulher-supera-100-mil-participantes-em-quatro-anos/",
       "date": "2026-12-28T13:48:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Seen and heard in Havana after US strikes on Cuba",
+      "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
+      "date": "2026-12-28T13:47:40+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1009,6 +1729,16 @@
       "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
       "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
       "date": "2026-12-28T13:33:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes Cuba, warns against retaliation",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+      "date": "2026-12-28T13:33:07+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -1507,6 +2237,16 @@
       "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
       "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
       "date": "2026-12-28T12:06:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "US strikes on Cuba: The situation on the ground",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
+      "date": "2026-12-28T12:05:32+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -2678,6 +3418,16 @@
       "source": "DW",
       "title": "US strikes Cuba drone facility, Havana denies posing a threat",
       "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T08:42:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Trump threatens Cuba with 'crippling' attack if it retaliates",
+      "url": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-28T08:42:00+00:00",
       "date_kind": "published",
       "related": [],
@@ -15040,316 +15790,6 @@
       "title": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca",
       "url": "https://www.infomoney.com.br/mundo/ira-classifica-marinha-australiana-como-organizacao-terrorista-em-medida-reciproca/",
       "date": "2026-12-25T17:15:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Conanda repudia norma que dificulta aborto a vítimas de abuso",
-      "url": "https://www.poder360.com.br/poder-brasil/conanda-repudia-norma-que-dificulta-aborto-a-vitimas-de-abuso/",
-      "date": "2026-12-25T17:03:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-      "date": "2026-12-25T17:00:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Eleições no Senado: Marinho fará giro pelo país para ampliar apoio",
-      "url": "https://www.poder360.com.br/poder-congresso/eleicoes-no-senado-marinho-fara-giro-pelo-pais-para-ampliar-apoio/",
-      "date": "2026-12-25T17:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?",
-      "url": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
-      "date": "2026-12-25T17:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-      "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
-      "date": "2026-12-25T16:56:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-      "date": "2026-12-25T16:49:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Japão aceita pagar recorde de US$ 10 bi para hospedar tropas dos EUA",
-      "url": "https://www.infomoney.com.br/mundo/japao-aceita-pagar-recorde-de-us-10-bi-para-hospedar-tropas-dos-eua/",
-      "date": "2026-12-25T16:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "date": "2026-12-25T16:42:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "De lenda medieval a 'Harry Potter': a verdadeira história de Nicolas Flamel e da pedra filosofal",
-      "url": "https://www.bbc.com/portuguese/articles/cm899xx08d03o",
-      "date": "2026-12-25T16:41:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
-      "url": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
-      "date": "2026-12-25T16:33:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Astronautas fazem caminhada espacial para reparos em estação internacional",
-      "url": "https://www.poder360.com.br/poder-tech/astronautas-fazem-caminhada-espacial-para-reparos-em-estacao-internacional/",
-      "date": "2026-12-25T16:28:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Fachin diz que analisará pedido da PGR para reassumir caso Master",
-      "url": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
-      "date": "2026-12-25T16:20:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Japão elevará em 50% repasse para tropas dos EUA",
-      "url": "https://www.poder360.com.br/poder-internacional/japao-elevara-em-50-repasse-para-tropas-dos-eua/",
-      "date": "2026-12-25T16:16:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
-      "url": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
-      "date": "2026-12-25T16:11:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "date": "2026-12-25T16:09:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "IA identifica clarão de teste nuclear em foto da Apollo 8",
-      "url": "https://www.poder360.com.br/poder-tech/ia-identifica-clarao-de-teste-nuclear-em-foto-da-apollo-8/",
-      "date": "2026-12-25T16:09:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-      "date": "2026-12-25T16:09:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Avanço da IA eleva preços e pesa nos juros do Japão, diz Ueda",
-      "url": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/",
-      "date": "2026-12-25T16:02:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
-      "url": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
-      "date": "2026-12-25T15:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Condenada à morte, ex-premiê planeja voltar a Bangladesh",
-      "url": "https://www.poder360.com.br/poder-internacional/condenada-a-morte-ex-premie-planeja-voltar-a-bangladesh/",
-      "date": "2026-12-25T15:42:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N4",
-      "source": "Agencia SP",
-      "title": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/",
-      "date": "2026-12-25T15:38:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Polícia em SP joga bombas de gás para dispersar bailes funk",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/policia-em-sp-joga-bombas-de-gas-para-dispersar-bailes-funk/",
-      "date": "2026-12-25T15:35:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-      "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-      "date": "2026-12-25T15:30:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-      "url": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
-      "date": "2026-12-25T15:27:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-      "date": "2026-12-25T15:26:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Agencia Brasil saude",
-      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-      "date": "2026-12-25T15:18:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
-      "url": "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/",
-      "date": "2026-12-25T15:14:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "date": "2026-12-25T15:11:51+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-      "date": "2026-12-25T15:10:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "date": "2026-12-25T15:10:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
-      "url": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal/",
-      "date": "2026-12-25T15:05:05+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
