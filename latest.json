@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-28T13:26:36.443802+00:00",
-  "start": "2026-12-25T13:26:36.443802+00:00",
+  "cutoff": "2026-12-28T15:04:57.684873+00:00",
+  "start": "2026-12-25T15:04:57.684873+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -145,7 +145,7 @@
     {
       "source": "Camara",
       "status": "error",
-      "error": "syntax error: line 1, column 0"
+      "error": "<urlopen error timed out>"
     },
     {
       "source": "Poder360",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,820 @@
     },
     {
       "source": "GDELT health",
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 75
     }
   ],
-  "raw_count": 1498,
-  "cluster_count": 1408,
+  "raw_count": 1538,
+  "cluster_count": 1437,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
+      "date": "2026-12-28T15:00:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "IEEE Spectrum",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "date": "2026-12-28T15:00:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Concurso do BC tem 170 vagas e salários de até R$ 20 mil; veja regras",
+      "url": "https://www.infomoney.com.br/carreira/concurso-do-bc-tem-170-vagas-e-salarios-de-ate-r-20-mil-veja-regras/",
+      "date": "2026-12-28T14:53:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Aporte em PGBL para deduzir IR entra na reta final; Manchester orienta investidores",
+      "url": "https://www.infomoney.com.br/advisor/manchester-pgbl-deducao-imposto-renda/",
+      "date": "2026-12-28T14:51:30+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
+      "url": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
+      "date": "2026-12-28T14:49:59+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+      "date": "2026-12-28T14:47:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Cubans in Miami celebrate US strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+      "date": "2026-12-28T14:45:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "NeoFeed",
+      "title": "Nomos faz quarta aquisição no ano e chega a R$ 12 bilhões sob custódia",
+      "url": "https://neofeed.com.br/wealth-management/nomos-faz-quarta-aquisicao-no-ano-e-chega-a-r-12-bilhoes-sob-custodia/",
+      "date": "2026-12-28T14:45:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "bdnews24.com",
+      "title": "Government aims to take modern eye services to 500 upazilas",
+      "url": "https://bdnews24.com/health/vezcjxah61",
+      "date": "2026-12-28T14:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Fachin propõe choque de República para reorganizar os Poderes",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fachin-propoe-choque-de-republica-para-reorganizar-os-poderes.shtml",
+      "date": "2026-12-28T14:44:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+      "date": "2026-12-28T14:40:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "date": "2026-12-28T14:37:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Can Sudan’s war finally end in 2027?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+      "date": "2026-12-28T14:37:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+      "date": "2026-12-28T14:33:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Mega da Virada: ganhador único pode entrar para a lista dos 255 mais ricos do país",
+      "url": "https://www.infomoney.com.br/consumo/mega-da-virada-ganhador-unico-pode-entrar-para-a-lista-dos-300-mais-ricos-do-pais/",
+      "date": "2026-12-28T14:33:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Líderes mundiais reagem ao ataque dos EUA contra Cuba",
+      "url": "https://www.poder360.com.br/poder-internacional/lideres-mundiais-reagem-ao-ataque-dos-eua-contra-cuba/",
+      "date": "2026-12-28T14:31:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Chanceler de Cuba anuncia rompimento de relações com EUA",
+      "url": "https://www.infomoney.com.br/mundo/chanceler-de-cuba-anuncia-rompimento-de-relacoes-com-eua/",
+      "date": "2026-12-28T14:31:28+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Taxas dos DIs sobem em sintonia com avanço do dólar ante o real",
+      "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real/",
+      "date": "2026-12-28T14:30:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ao vivo: Trump fala sobre ataque a Cuba",
+      "url": "https://www.poder360.com.br/poder-internacional/ao-vivo-trump-fala-sobre-ataque-a-cuba/",
+      "date": "2026-12-28T14:30:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "ghanamma.com",
+      "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-83/",
+      "date": "2026-12-28T14:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-82/",
+          "date": "2026-12-28T14:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-81/",
+          "date": "2026-12-28T14:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-79/",
+          "date": "2026-12-28T13:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-78/",
+          "date": "2026-12-28T13:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-74/",
+          "date": "2026-12-28T12:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-73/",
+          "date": "2026-12-28T12:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-70/",
+          "date": "2026-12-28T11:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-69/",
+          "date": "2026-12-28T11:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-66/",
+          "date": "2026-12-28T10:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-63/",
+          "date": "2026-12-28T09:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-61/",
+          "date": "2026-12-28T09:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-59/",
+          "date": "2026-12-28T08:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-58/",
+          "date": "2026-12-28T08:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-57/",
+          "date": "2026-12-28T08:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-56/",
+          "date": "2026-12-28T07:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-55/",
+          "date": "2026-12-28T07:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-53/",
+          "date": "2026-12-28T07:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-52/",
+          "date": "2026-12-28T06:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-51/",
+          "date": "2026-12-28T06:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-50/",
+          "date": "2026-12-28T06:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-49/",
+          "date": "2026-12-28T06:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-48/",
+          "date": "2026-12-28T05:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-46/",
+          "date": "2026-12-28T05:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-42/",
+          "date": "2026-12-28T04:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-39/",
+          "date": "2026-12-28T03:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-35/",
+          "date": "2026-12-28T02:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-29/",
+          "date": "2026-12-28T01:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-27/",
+          "date": "2026-12-28T00:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-25/",
+          "date": "2026-12-28T00:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-22/",
+          "date": "2026-12-27T23:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-21/",
+          "date": "2026-12-27T23:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-20/",
+          "date": "2026-12-27T22:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-14/",
+          "date": "2026-12-27T21:15:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-11/",
+          "date": "2026-12-27T20:30:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "graphic.com.gh",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running",
+          "url": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
+          "date": "2026-12-27T20:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-5/",
+          "date": "2026-12-27T19:00:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-4/",
+          "date": "2026-12-27T18:45:00+00:00",
+          "date_kind": "indexed"
+        },
+        {
+          "source": "ghanamma.com",
+          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
+          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-3/",
+          "date": "2026-12-27T18:30:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Não está claro se programa de drones de Cuba ameaça os EUA, dizem especialistas",
+      "url": "https://www.infomoney.com.br/business/global/nao-esta-claro-se-programa-de-drones-de-cuba-ameaca-os-eua-dizem-especialistas/",
+      "date": "2026-12-28T14:28:37+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+      "date": "2026-12-28T14:25:55+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "date": "2026-12-28T14:22:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "date": "2026-12-28T14:22:05+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sikh temple shooting in California leaves multiple injured",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+      "date": "2026-12-28T14:19:38+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Concessão de crédito cresce 9,8% e inadimplência bate recorde em novembro",
+      "url": "https://www.poder360.com.br/poder-economia/concessao-de-credito-cresce-98-e-inadimplencia-bate-recorde-em-novembro/",
+      "date": "2026-12-28T14:19:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Why has the US launched an attack on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+      "date": "2026-12-28T14:19:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df",
+      "date": "2026-12-28T14:19:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+      "date": "2026-12-28T14:16:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "date": "2026-12-28T14:15:21+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Edinho Silva: ataque dos EUA a Cuba exige resposta da comunidade internacional",
+      "url": "https://www.infomoney.com.br/politica/edinho-silva-ataque-dos-eua-a-cuba-e-exige-resposta-da-comunidade-internacional/",
+      "date": "2026-12-28T14:14:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Onda de calor se estende até a terça em áreas do Sudeste, Centro-Oeste e Nordeste",
+      "url": "https://www.infomoney.com.br/brasil/onda-de-calor-se-estende-ate-a-terca-em-areas-do-sudeste-centro-oeste-e-nordeste/",
+      "date": "2026-12-28T14:14:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "ETFs de ouro: negociação dobra e atinge volume médio diário de R$ 80,5 milhões",
+      "url": "https://www.infomoney.com.br/onde-investir/etfs-de-ouro-negociacao-dobra-e-atinge-volume-medio-diario-de-r-805-milhoes/",
+      "date": "2026-12-28T14:12:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+      "date": "2026-12-28T14:11:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Humanoid robots in Africa: Can the continent build its own?",
+      "url": "https://www.dw.com/en/humanoid-robots-in-africa-can-the-continent-build-its-own/a-80288161?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T14:09:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Standard Chartered apologises for online banking service disruptions in Hong Kong",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
+      "date": "2026-12-28T14:07:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+      "date": "2026-12-28T14:06:41+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "date": "2026-12-28T14:04:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
+      "date": "2026-12-28T14:04:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "First Thing: Trump says US has attacked Cuba",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+      "date": "2026-12-28T14:01:21+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "Ars Technica",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "date": "2026-12-28T14:00:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts",
+      "date": "2026-12-28T14:00:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "postandcourier.com",
+      "title": "Aiken Regional sale to Piedmont is top healthcare story",
+      "url": "https://www.postandcourier.com/aikenstandard/aikenstandard/news/local/aiken-regional-medical-centers-piedmont-sale/article_57490ebb-3d16-4ced-8c78-386956eb9c23.html",
+      "date": "2026-12-28T14:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba",
+      "url": "https://www.poder360.com.br/poder-internacional/politicos-brasileiros-reagem-ao-ataque-dos-estados-unidos-a-cuba/",
+      "date": "2026-12-28T13:54:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "date": "2026-12-28T13:51:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Circuito Mais Mulher supera 100 mil participantes em quatro anos",
+      "url": "https://www.agenciasp.sp.gov.br/esportes/circuito-mais-mulher-supera-100-mil-participantes-em-quatro-anos/",
+      "date": "2026-12-28T13:48:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "vetogate.com",
+      "title": "صحة الشرقية : تنفيذ 6 قوافل طبية مجانية للكشف والعلاج خلال الشهر الجاري",
+      "url": "https://www.vetogate.com/5800651",
+      "date": "2026-12-28T13:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Troca de presentes? Procon-SP orienta consumidores sobre direitos após compras no Natal",
+      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/procon-sp-natal/",
+      "date": "2026-12-28T13:42:15+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "date": "2026-12-28T13:41:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-28T13:34:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+      "date": "2026-12-28T13:33:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "The US chip bill’s real danger for China? A little-known maintenance ban",
+      "url": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban",
+      "date": "2026-12-28T13:30:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "deutschlandfunk.de",
+      "title": "Ungarn , Indien , Ghana - Unser Blick in Medien weltweit am 28 . 12 . 2026",
+      "url": "https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-28-12-100.html",
+      "date": "2026-12-28T13:30:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Líderes mundiais condenam ataques dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba",
+      "date": "2026-12-28T13:28:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -319,6 +1126,16 @@
     {
       "module": "N2",
       "source": "Al Jazeera",
+      "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
+      "date": "2026-12-28T13:12:47+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
       "title": "China warns of countermeasures over proposed US AI chip restrictions",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
       "date": "2026-12-28T13:11:35+00:00",
@@ -352,6 +1169,16 @@
       "title": "Vídeos mostram explosões em Havana durante ataque dos EUA",
       "url": "https://www.poder360.com.br/poder-internacional/videos-mostram-explosoes-em-havana-durante-ataque-dos-eua/",
       "date": "2026-12-28T13:07:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Cuba reagirá com força, mas evitará escalada militar,  diz Díaz-Canel",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-reagira-com-forca-mas-evitara-escalada-militar-diz-diaz-canel",
+      "date": "2026-12-28T13:07:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -537,6 +1364,24 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N5",
+      "source": "asiaone.com",
+      "title": "Mount Alvernia Hospital cyberattack : About 12 , 300 patient records possibly exposed ; medical and financial data spared",
+      "url": "https://www.asiaone.com:443/singapore/mount-alvernia-patient-records-cyberattack",
+      "date": "2026-12-28T12:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [
+        {
+          "source": "asiaone.com",
+          "title": "Mount Alvernia Hospital cyberattack : About 12 , 300 patient records possibly exposed ; medical and financial data spared",
+          "url": "https://www.asiaone.com/singapore/mount-alvernia-patient-records-cyberattack",
+          "date": "2026-12-28T11:00:00+00:00",
+          "date_kind": "indexed"
+        }
+      ],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N1",
       "source": "Poder360",
       "title": "Itamaraty condena ataque dos EUA a Cuba",
@@ -708,6 +1553,36 @@
     },
     {
       "module": "N5",
+      "source": "baotintuc.vn",
+      "title": "Sổ sức khỏe điện tử VNeID hỗ trợ khám , chữa bệnh tiện lợi",
+      "url": "https://baotintuc.vn/so-suc-khoe-dien-tu-ho-tro-nhieu-khau-trong-kham-chua-benh-post1414624.html",
+      "date": "2026-12-28T12:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "shorouknews.com",
+      "title": "محافظ أسوان يتابع التجهيزات النهائية لمستشفى الصدر بإدفو تمهيدًا لتشغيله ضمن التأمين الصحي الشامل",
+      "url": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=bc5b98b3-7390-47dc-8951-84b79ff9e379",
+      "date": "2026-12-28T12:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "eva.vn",
+      "title": "Hàng trăm người ở Chợ Rẫy cầm hoa trắng tiễn biệt bác sĩ qua đời tuổi 50",
+      "url": "https://eva.vn/suc-khoe/hang-tram-nguoi-o-cho-ray-cam-hoa-trang-tien-biet-bac-si-qua-doi-tuoi-50-c131a693673.html",
+      "date": "2026-12-28T12:00:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
       "source": "Al Jazeera",
       "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
       "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
@@ -733,6 +1608,26 @@
       "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
       "date": "2026-12-28T11:45:15+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "dailymirror.lk",
+      "title": "Provincial hospitals falling into disrepair due to maintenance failures : Doctor - Breaking News",
+      "url": "https://www.dailymirror.lk/breaking-news/Provincial-hospitals-falling-into-disrepair-due-to-maintenance-failures-Doctor/108-358144",
+      "date": "2026-12-28T11:45:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "en.antaranews.com",
+      "title": "Prabowo inaugurates Jayapura hospital , boost Papua health care access",
+      "url": "https://en.antaranews.com/news/451736/prabowo-inaugurates-jayapura-hospital-boost-papua-health-care-access",
+      "date": "2026-12-28T11:45:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -963,6 +1858,16 @@
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/papo-de-responsa/2026/12/por-que-as-ferramentas-de-nudify-devem-ser-banidas.shtml",
       "date": "2026-12-28T11:00:00+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "channelnewsasia.com",
+      "title": "About 12 , 300 Mount Alvernia Hospital patient records potentially compromised in IT security incident",
+      "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411",
+      "date": "2026-12-28T11:00:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -1214,220 +2119,6 @@
       "date": "2026-12-28T10:15:00+00:00",
       "date_kind": "indexed",
       "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "ghanamma.com",
-      "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-66/",
-      "date": "2026-12-28T10:15:00+00:00",
-      "date_kind": "indexed",
-      "related": [
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-63/",
-          "date": "2026-12-28T09:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-61/",
-          "date": "2026-12-28T09:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-59/",
-          "date": "2026-12-28T08:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-58/",
-          "date": "2026-12-28T08:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-57/",
-          "date": "2026-12-28T08:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-56/",
-          "date": "2026-12-28T07:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-55/",
-          "date": "2026-12-28T07:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-53/",
-          "date": "2026-12-28T07:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-52/",
-          "date": "2026-12-28T06:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-51/",
-          "date": "2026-12-28T06:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-50/",
-          "date": "2026-12-28T06:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-49/",
-          "date": "2026-12-28T06:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-48/",
-          "date": "2026-12-28T05:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-46/",
-          "date": "2026-12-28T05:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-42/",
-          "date": "2026-12-28T04:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-39/",
-          "date": "2026-12-28T03:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-35/",
-          "date": "2026-12-28T02:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-29/",
-          "date": "2026-12-28T01:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/28/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-27/",
-          "date": "2026-12-28T00:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-25/",
-          "date": "2026-12-28T00:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-22/",
-          "date": "2026-12-27T23:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-21/",
-          "date": "2026-12-27T23:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-20/",
-          "date": "2026-12-27T22:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-14/",
-          "date": "2026-12-27T21:15:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-11/",
-          "date": "2026-12-27T20:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "graphic.com.gh",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running",
-          "url": "https://www.graphic.com.gh/news/general-news/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running.html",
-          "date": "2026-12-27T20:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-5/",
-          "date": "2026-12-27T19:00:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-4/",
-          "date": "2026-12-27T18:45:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "ghanamma.com",
-          "title": "Lab worker strike : Korle Bu says surgeries , lab and X - Ray services still running – Ghanamma . com",
-          "url": "https://www.ghanamma.com/2026/12/27/lab-workers-strike-korle-bu-says-surgeries-lab-and-x-ray-services-still-running-3/",
-          "date": "2026-12-27T18:30:00+00:00",
-          "date_kind": "indexed"
-        }
-      ],
       "evidence": "candidate_only"
     },
     {
@@ -1951,7 +2642,15 @@
       "url": "https://www.dw.com/en/germany-1-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
       "date": "2026-12-28T08:53:00+00:00",
       "date_kind": "published",
-      "related": [],
+      "related": [
+        {
+          "source": "DW",
+          "title": "Germany: 2 dead, several missing after apartment building collapses",
+          "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
+          "date": "2026-12-28T08:53:00+00:00",
+          "date_kind": "published"
+        }
+      ],
       "evidence": "candidate_only"
     },
     {
@@ -5482,6 +6181,16 @@
       "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
       "date": "2026-12-27T15:00:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "IEEE Spectrum",
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "date": "2026-12-27T15:00:02+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -14641,346 +15350,6 @@
       "title": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
       "url": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal/",
       "date": "2026-12-25T15:05:05+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "date": "2026-12-25T15:02:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "O manifesto de Eastwood",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/o-manifesto-de-eastwood.shtml",
-      "date": "2026-12-25T15:02:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil politica",
-      "title": "GDF cria estatal para administrar reestruturação do BRB",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
-      "date": "2026-12-25T15:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Potent US Christmas storm knocks out power and disrupts travel",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-      "date": "2026-12-25T15:00:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Medo da masturbação ou algo mais? O que será que atrapalha esse prazer?",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/laura-muller/2026/12/medo-da-masturbacao-ou-algo-mais-o-que-sera-que-atrapalha-esse-prazer.shtml",
-      "date": "2026-12-25T15:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Brasil tem 30 municípios sob risco extremo de calor, diz governo",
-      "url": "https://www.poder360.com.br/poder-saude/30-municipios-estao-em-risco-extremo-de-calor-diz-ministerio-da-saude/",
-      "date": "2026-12-25T14:58:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "date": "2026-12-25T14:57:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-      "date": "2026-12-25T14:55:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Myanmar: Tense Christmas in Karen region",
-      "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-      "date": "2026-12-25T14:50:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-      "date": "2026-12-25T14:46:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Brasil não pode vender minerais críticos a preço de banana, diz Lula",
-      "url": "https://www.poder360.com.br/poder-economia/brasil-nao-pode-vender-minerais-criticos-a-preco-de-banana-diz-lula/",
-      "date": "2026-12-25T14:45:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-      "date": "2026-12-25T14:42:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Por que a geração do Spotify está comprando CDs?",
-      "url": "https://www.infomoney.com.br/business/por-que-geracao-spotify-esta-comprando-cds/",
-      "date": "2026-12-25T14:35:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "date": "2026-12-25T14:29:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "China launches remote-sensing satellites",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "date": "2026-12-25T14:28:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-      "date": "2026-12-25T14:15:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Ataque hacker expõe dados de 860 mil pessoas na Coreia do Sul",
-      "url": "https://www.poder360.com.br/poder-internacional/ataque-hacker-expoe-dados-de-860-mil-pessoas-na-coreia-do-sul/",
-      "date": "2026-12-25T14:03:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
-      "url": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/",
-      "date": "2026-12-25T14:03:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-      "date": "2026-12-25T14:01:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora ",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
-      "date": "2026-12-25T14:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-      "date": "2026-12-25T14:00:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-      "date": "2026-12-25T14:00:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Can China-Russia ties survive a shifting balance of power?",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
-      "date": "2026-12-25T14:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
-      "url": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
-      "date": "2026-12-25T14:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Reabertura de Ormuz depende de os EUA encerrarem guerra, diz Irã",
-      "url": "https://www.poder360.com.br/poder-internacional/reabertura-de-ormuz-depende-de-os-eua-encerrarem-guerra-diz-ira/",
-      "date": "2026-12-25T13:55:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Ndjili River overflows banks, causing landslides",
-      "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-      "date": "2026-12-25T13:54:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "A ligação histórica entre o El Niño e o Natal",
-      "url": "https://www.bbc.com/portuguese/articles/cw8r78y4z331o",
-      "date": "2026-12-25T13:52:31+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Bispo de Formosa chama governo Lula de “podre” e “comunista”",
-      "url": "https://www.poder360.com.br/poder-brasil/bispo-de-formosa-chama-governo-lula-de-podre-e-comunista/",
-      "date": "2026-12-25T13:52:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Internautas cristãos criticam post de Natal de Israel por trocadilho com “oy”",
-      "url": "https://www.poder360.com.br/poder-internacional/internautas-cristaos-criticam-post-de-natal-de-israel-por-trocadilho-com-oy/",
-      "date": "2026-12-25T13:51:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "China pede fim de ameaças de força dos EUA contra Cuba",
-      "url": "https://www.poder360.com.br/poder-internacional/china-pede-fim-de-ameacas-de-forca-dos-eua-contra-cuba/",
-      "date": "2026-12-25T13:47:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Finland downed suspected Russian cruise missile, Stubb says",
-      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-25T13:45:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Natal com máximas de 33°C a 41°C: veja a previsão para as 27 capitais",
-      "url": "https://www.infomoney.com.br/brasil/natal-calor-previsao-tempo-27-capitais/",
-      "date": "2026-12-25T13:44:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "José Sarney tem melhora e pode sair da UTI na semana que vem",
-      "url": "https://www.poder360.com.br/poder-brasil/jose-sarney-tem-melhora-e-pode-sair-da-uti-na-semana-que-vem/",
-      "date": "2026-12-25T13:35:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-25T13:34:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
