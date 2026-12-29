@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-29T11:33:50.058098+00:00",
-  "start": "2026-12-28T11:33:50.058098+00:00",
+  "cutoff": "2026-12-29T11:44:10.094833+00:00",
+  "start": "2026-12-28T11:44:10.094833+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 6151"
+      "error": "not well-formed (invalid token): line 1, column 8246"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -185,7 +185,7 @@
     {
       "source": "Fiocruz",
       "status": "error",
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Ars Technica",
@@ -233,9 +233,69 @@
       "count": 75
     }
   ],
-  "raw_count": 650,
-  "cluster_count": 638,
+  "raw_count": 656,
+  "cluster_count": 644,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fatal landslide site owned by Hong Kong businessman who bought it for HK$128m",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379698/fatal-landslide-site-owned-hong-kong-businessman-who-bought-it-hk128m",
+      "date": "2026-12-29T11:43:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Do rio Jordão ao Supremo, a religião no noticiário em 2026",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rodrigo-toniol/2026/12/do-rio-jordao-ao-supremo-a-religiao-no-noticiario-em-2026.shtml",
+      "date": "2026-12-29T11:40:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+      "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "date": "2026-12-29T11:39:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+      "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+      "date": "2026-12-29T11:37:49+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+      "date": "2026-12-29T11:37:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "Discounter retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+      "date": "2026-12-29T11:34:35+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N3",
       "source": "InfoMoney",
@@ -298,6 +358,26 @@
     },
     {
       "module": "N2",
+      "source": "Guardian World",
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "date": "2026-12-29T11:27:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "date": "2026-12-29T11:23:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "France 24",
       "title": "Breakdancing tries to find its place in Kinshasa",
       "url": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
@@ -333,6 +413,26 @@
       "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america",
       "date": "2026-12-29T11:19:27+00:00",
       "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "mprnews.org",
+      "title": "Minnesota healthcare systems see wave of mergers in 2026",
+      "url": "https://www.mprnews.org/story/2026/12/29/minnesota-healthcare-systems-see-wave-of-mergers-in-2026",
+      "date": "2026-12-29T11:15:00+00:00",
+      "date_kind": "indexed",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N5",
+      "source": "aol.com",
+      "title": "Congress should not penalize Florida for its fiscal responsibility | Column",
+      "url": "https://www.aol.com/articles/congress-not-penalize-florida-fiscal-101000000.html",
+      "date": "2026-12-29T11:15:00+00:00",
+      "date_kind": "indexed",
       "related": [],
       "evidence": "candidate_only"
     },
@@ -6293,46 +6393,6 @@
       "url": "https://en.antaranews.com/news/451736/prabowo-inaugurates-jayapura-hospital-boost-papua-health-care-access",
       "date": "2026-12-28T11:45:00+00:00",
       "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "World reacts to US military attack on Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-      "date": "2026-12-28T11:43:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Agencia Brasil geral",
-      "title": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso",
-      "date": "2026-12-28T11:42:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Who is Radomir Saicic, Serbia’s new president?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-      "date": "2026-12-28T11:40:55+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong man pleads guilty over 2019 bow plot after bomb-trial acquittal",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379574/hong-kong-man-pleads-guilty-over-2019-bow-plot-after-bomb-trial-acquittal",
-      "date": "2026-12-28T11:35:50+00:00",
-      "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
     },
