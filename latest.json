@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-30T01:23:03.822884+00:00",
-  "start": "2026-12-29T01:23:03.822884+00:00",
+  "cutoff": "2026-12-30T03:04:48.380579+00:00",
+  "start": "2026-12-29T03:04:48.380579+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -15,7 +15,7 @@
     {
       "source": "BBC World",
       "status": "ok",
-      "count": 29
+      "count": 28
     },
     {
       "source": "Guardian World",
@@ -110,7 +110,7 @@
     {
       "source": "BBC Business",
       "status": "ok",
-      "count": 50
+      "count": 49
     },
     {
       "source": "InfoMoney",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,253 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 701,
-  "cluster_count": 686,
+  "raw_count": 688,
+  "cluster_count": 675,
   "candidates": [
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+      "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+      "date": "2026-12-30T03:00:16+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "date": "2026-12-30T02:58:57+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "South Korea’s first home-grown helicopter missile flies closer to deployment",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379749/south-koreas-first-home-grown-helicopter-missile-flies-closer-deployment",
+      "date": "2026-12-30T02:52:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Cartéis só entendem “linguagem da espada”, diz secretário de Guerra dos EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/carteis-so-entendem-linguagem-da-espada-diz-secretario-de-guerra-dos-eua/",
+      "date": "2026-12-30T02:47:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "date": "2026-12-30T02:30:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "SCMP",
+      "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
+      "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+      "date": "2026-12-30T02:27:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "date": "2026-12-30T02:19:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Fake Hong Kong university exam papers being sold online for 1,500 yuan",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3379744/fake-hong-kong-university-exam-papers-being-sold-online-1500-yuan",
+      "date": "2026-12-30T02:17:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
+      "url": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/",
+      "date": "2026-12-30T02:16:02+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong youth turn technology into climate solutions for the communities that need them most",
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/future-ecopreneur-programme/article/3379564/hong-kong-youth-turn-technology-climate-solutions-communities-need-them-most",
+      "date": "2026-12-30T02:12:07+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Opponents of Congo President released from 20 year prison sentence",
+      "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+      "date": "2026-12-30T02:12:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Smart work badges raise fears of workplace surveillance, spark privacy debate in China",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379743/smart-work-badges-raise-fears-workplace-surveillance-spark-privacy-debate-china",
+      "date": "2026-12-30T02:01:56+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Will new Johor-Singapore rail link fast-track cross-border relocation?",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379719/will-new-johor-singapore-rail-link-fast-track-cross-border-relocation",
+      "date": "2026-12-30T02:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Cuba, Iran and Venezuela: 3 US attacks and what it means for China",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
+      "date": "2026-12-30T02:00:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Trump fez um gol de placa",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
+      "date": "2026-12-30T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Como atravessar 2027 sem perder o futuro",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/bruno-funchal/2026/12/como-atravessar-2027-sem-perder-o-futuro.shtml",
+      "date": "2026-12-30T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Haverá espaço para um eixo do bom senso após ataque dos EUA a Cuba?",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/havera-espaco-para-um-eixo-do-bom-senso-apos-ataque-dos-eua-a-cuba.shtml",
+      "date": "2026-12-30T02:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Aviso",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/aviso.shtml",
+      "date": "2026-12-30T01:59:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "F-16 fighter jets catch fire after colliding on ground at US airport",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
+      "date": "2026-12-30T01:56:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "“Teremos uma Cuba livre”, diz Trump",
+      "url": "https://www.poder360.com.br/poder-internacional/teremos-uma-cuba-livre-diz-trump/",
+      "date": "2026-12-30T01:52:34+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump diz que armas de Cuba podem ter tecnologia iraniana",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-armas-de-cuba-podem-ter-tecnologia-iraniana/",
+      "date": "2026-12-30T01:46:33+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "BBC Business",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+      "date": "2026-12-30T01:40:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC World",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+      "date": "2026-12-30T01:33:11+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "date": "2026-12-30T01:13:25+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "BBC World",
@@ -375,6 +615,16 @@
       "title": "Em telefonema, presidente cubano agradece apoio de Lula após ataque",
       "url": "https://www.poder360.com.br/poder-governo/em-telefonema-presidente-cubano-agradece-apoio-de-lula-apos-ataque/",
       "date": "2026-12-30T00:58:40+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "date": "2026-12-30T00:56:56+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -6426,231 +6676,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N3",
-      "source": "Guardian Business",
-      "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
-      "date": "2026-12-29T03:00:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills",
-      "url": "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills",
-      "date": "2026-12-29T03:00:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? ",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
-      "date": "2026-12-29T02:49:28+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
-      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "date": "2026-12-29T02:48:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chomping for charity: medical group ends fundraising drive with games, eating contest",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379613/chomping-charity-medical-group-ends-fundraising-drive-games-eating-contest",
-      "date": "2026-12-29T02:43:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "date": "2026-12-29T02:30:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Assista ao discurso do presidente de Cuba após ataque dos EUA",
-      "url": "https://www.poder360.com.br/poder-internacional/assista-ao-discurso-do-presidente-de-cuba-apos-ataque-dos-eua/",
-      "date": "2026-12-29T02:29:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy falters",
-      "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
-      "date": "2026-12-29T02:29:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-      "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-      "date": "2026-12-29T02:25:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
-      "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/",
-      "date": "2026-12-29T02:21:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
-      "url": "https://www.poder360.com.br/poder-brasil/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
-      "date": "2026-12-29T02:17:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "tienphong.vn",
-      "title": "Vì sao bệnh viện trở thành  miếng mồi  của tin tặc ? ",
-      "url": "https://tienphong.vn/vi-sao-benh-vien-tro-thanh-mieng-moi-cua-tin-tac-post1907109.tpo",
-      "date": "2026-12-29T02:15:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "amny.com",
-      "title": "Attorney representing victims of alleged misconduct at St . John hospital says number of impacted patients  far exceed 46 identified by the state",
-      "url": "https://www.amny.com/new-york/st-johns-abuse-exceeds-state-count/",
-      "date": "2026-12-29T02:15:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
-      "url": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
-      "date": "2026-12-29T02:11:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-      "date": "2026-12-29T02:11:39+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "“Não somos a Venezuela”: cubanos marcham em Havana após ataque dos EUA",
-      "url": "https://www.infomoney.com.br/mundo/nao-somos-a-venezuela-cubanos-marcham-em-havana-apos-ataque-dos-eua/",
-      "date": "2026-12-29T02:06:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Brasil, Canadá e México pedem que EUA evitem novas ações militares em Cuba",
-      "url": "https://www.infomoney.com.br/mercados/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-acoes-militares-em-cuba/",
-      "date": "2026-12-29T02:03:02+00:00",
-      "date_kind": "published",
-      "related": [
-        {
-          "source": "InfoMoney",
-          "title": "Brasil, Canadá e México pedem que EUA evitem novas ações militares em Cuba",
-          "url": "https://www.infomoney.com.br/mundo/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-acoes-militares-em-cuba/",
-          "date": "2026-12-29T02:03:02+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Poder360",
-          "title": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
-          "url": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/",
-          "date": "2026-12-29T01:27:04+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista",
-      "url": "https://www.infomoney.com.br/politica/stj-tem-78-desembargadores-na-disputa-por-tres-vagas-de-ministro-sp-lidera-lista/",
-      "date": "2026-12-29T02:00:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China teacher slammed for offering make-up exams in exchange for organ donor sign-ups",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379608/china-teacher-slammed-offering-make-exams-exchange-organ-donor-sign-ups",
-      "date": "2026-12-29T02:00:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Hong Kong silver seizures jump sevenfold as chip demand fuels smuggling",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling",
-      "date": "2026-12-29T02:00:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
-      "date": "2026-12-29T02:00:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Em 2027, eu vou ser uma velha sem vergonha",
@@ -6676,106 +6701,6 @@
       "title": "Uma rede de proteção social efetiva unifica programas",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/uma-rede-de-protecao-social-efetiva-unifica-programas.shtml",
       "date": "2026-12-29T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "dailyexcelsior.com",
-      "title": "11 landslide - hit spots delay NH - 44 reopening : Itoo",
-      "url": "https://www.dailyexcelsior.com/11-landslide-hit-spots-delay-nh-44-reopening-itoo/",
-      "date": "2026-12-29T02:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Embaixador de Cuba no Brasil chama justificativa dos EUA para ataque de “caluniosa”",
-      "url": "https://www.infomoney.com.br/mundo/embaixador-de-cuba-no-brasil-chama-justificativa-dos-eua-para-ataque-de-caluniosa/",
-      "date": "2026-12-29T01:58:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-      "date": "2026-12-29T01:57:06+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "date": "2026-12-29T01:54:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Conta de luz deve ficar sem cobrança extra em 2027, projeta CCEE",
-      "url": "https://www.infomoney.com.br/minhas-financas/conta-de-luz-deve-ficar-sem-cobranca-extra-em-2027-projeta-ccee/",
-      "date": "2026-12-29T01:54:14+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
-      "url": "https://www.poder360.com.br/poder-energia/41-774-clientes-da-light-estao-sem-luz-no-estado-do-rio/",
-      "date": "2026-12-29T01:41:43+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-      "date": "2026-12-29T01:41:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "date": "2026-12-29T01:33:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sarney está estável e pode deixar a UTI, diz assessoria",
-      "url": "https://www.poder360.com.br/poder-gente/sarney-esta-estavel-e-pode-deixar-a-uti-diz-assessoria/",
-      "date": "2026-12-29T01:32:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Can Burnham’s bold 10-year plan to reset Britain succeed?",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3379504/can-burnhams-bold-10-year-plan-reset-britain-succeed",
-      "date": "2026-12-29T01:30:06+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -7156,56 +7081,6 @@
       "title": "A vitória do fazer sobre o saber",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-machado-dias/2026/12/a-vitoria-do-fazer-sobre-o-saber.shtml",
       "date": "2026-12-27T10:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Instituições que aprendem e ensinam",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ana-paula-vescovi/2026/12/instituicoes-que-aprendem-e-ensinam.shtml",
-      "date": "2026-12-27T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Com popularidade em queda, Paz tenta mudar economia da Bolívia",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/com-popularidade-em-queda-paz-tenta-mudar-economia-da-bolivia.shtml",
-      "date": "2026-12-27T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Aviso",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/aviso.shtml",
-      "date": "2026-12-27T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Tema maternidade não se esgota nunca",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/tema-maternidade-nao-se-esgota-nunca.shtml",
-      "date": "2026-12-27T02:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "As coisas que deram certo em 2026",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/becky-korich/2026/12/as-coisas-que-deram-certo-em-2026.shtml",
-      "date": "2026-12-27T02:00:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
