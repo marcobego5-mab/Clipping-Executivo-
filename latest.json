@@ -1,6 +1,6 @@
 {
-  "cutoff": "2026-12-30T11:28:33.226583+00:00",
-  "start": "2026-12-29T11:28:33.226583+00:00",
+  "cutoff": "2026-12-30T11:40:26.982321+00:00",
+  "start": "2026-12-29T11:40:26.982321+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -174,8 +174,8 @@
     },
     {
       "source": "Fierce Healthcare",
-      "status": "empty",
-      "count": 0
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Healthcare IT News",
@@ -229,13 +229,103 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 716,
-  "cluster_count": 694,
+  "raw_count": 712,
+  "cluster_count": 690,
   "candidates": [
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Patria prepara parceria para construir galpões logísticos sob medida",
+      "url": "https://www.infomoney.com.br/onde-investir/hglg11-coinvestimento-galpoes-logisticos/",
+      "date": "2026-12-30T11:40:20+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ata do Fed deve detalhar debate sobre inflação e mudanças econômicas de longo prazo",
+      "url": "https://www.infomoney.com.br/economia/ata-do-fed-deve-detalhar-debate-sobre-inflacao-e-mudancas-economicas-de-longo-prazo/",
+      "date": "2026-12-30T11:40:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Germany news: Most expect far-right AfD support to grow",
+      "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-30T11:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
+      "url": "https://www.infomoney.com.br/politica/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi/",
+      "date": "2026-12-30T11:37:44+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Provão Paulista é porta de acesso ao ensino superior com 62,2 mil vagas para alunos da rede pública",
+      "url": "https://www.agenciasp.sp.gov.br/educacao/provao-paulista-622-mil-vagas/",
+      "date": "2026-12-30T11:36:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
+      "url": "https://www.infomoney.com.br/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio/",
+      "date": "2026-12-30T11:35:58+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+      "date": "2026-12-30T11:30:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+      "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+      "date": "2026-12-30T11:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Bolívia explica rota de voo presidencial após rumor de veto do Brasil",
+      "url": "https://www.poder360.com.br/poder-internacional/bolivia-explica-rota-de-voo-presidencial-apos-rumor-de-veto-do-brasil/",
+      "date": "2026-12-30T11:29:42+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -6796,126 +6886,6 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "France 24",
-      "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-      "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-      "date": "2026-12-29T11:39:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-      "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-      "date": "2026-12-29T11:37:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
-      "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
-      "date": "2026-12-29T11:37:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "In Miami, US strikes on Cuba draw mixed emotions",
-      "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-      "date": "2026-12-29T11:36:38+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
-      "date": "2026-12-29T11:34:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Discounter retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-      "date": "2026-12-29T11:34:35+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Conselho de Segurança da ONU fará reunião de emergência sobre ataques dos EUA a Cuba",
-      "url": "https://www.infomoney.com.br/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-ataques-dos-eua-a-cuba/",
-      "date": "2026-12-29T11:33:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "“CNN Brasil” chega à TV aberta no Espírito Santo na 6ª feira",
-      "url": "https://www.poder360.com.br/poder-midia/cnn-brasil-chega-a-tv-aberta-no-espirito-santo-na-6a-feira/",
-      "date": "2026-12-29T11:31:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
-      "date": "2026-12-29T11:30:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
-      "date": "2026-12-29T11:30:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Thousands protest worldwide against US strikes on Cuba",
-      "url": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
-      "date": "2026-12-29T11:29:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Putin admits 'responsibility' for missile entering Finland",
-      "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-      "date": "2026-12-29T11:28:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Brasil pode ajudar a redefinir a economia global da conservação",
@@ -7321,16 +7291,6 @@
       "title": "O novo exige compromisso",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/o-novo-exige-compromisso.shtml",
       "date": "2026-12-27T15:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Para 2027, sabedoria dos cipós, orixás e líquens",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/marceloleite/2026/12/para-2027-sabedoria-dos-cipos-orixas-e-liquens.shtml",
-      "date": "2026-12-27T11:30:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
