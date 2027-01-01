@@ -1,6 +1,6 @@
 {
-  "cutoff": "2027-01-01T07:31:12.027806+00:00",
-  "start": "2026-12-31T07:31:12.027806+00:00",
+  "cutoff": "2027-01-01T09:04:38.745468+00:00",
+  "start": "2026-12-31T09:04:38.745468+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -59,8 +59,8 @@
     },
     {
       "source": "G1 geral",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "status": "empty",
+      "count": 0
     },
     {
       "source": "Agencia Brasil geral",
@@ -229,13 +229,213 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 606,
-  "cluster_count": 594,
+  "raw_count": 590,
+  "cluster_count": 578,
   "candidates": [
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Saiba quais serão os feriados nacionais em 2027",
+      "url": "https://www.poder360.com.br/poder-brasil/saiba-quais-serao-os-feriados-nacionais-em-2027/",
+      "date": "2027-01-01T09:00:23+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+      "url": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+      "date": "2027-01-01T09:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
+      "date": "2027-01-01T09:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Incentivos de R$ 5 bi a data centers vencem em 2027 e devem ficar sem uso",
+      "url": "https://www.poder360.com.br/poder-infra/incentivos-de-r-5-bi-a-data-centers-vencem-em-2027-e-devem-ficar-sem-uso/",
+      "date": "2027-01-01T09:00:12+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Revolução Cubana completa 68 anos após ofensiva dos EUA",
+      "url": "https://www.poder360.com.br/poder-internacional/revolucao-cubana-completa-68-anos-apos-ofensiva-dos-eua/",
+      "date": "2027-01-01T09:00:08+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Hong Kong caps 2026 with record 360 million passenger trips as arrivals jump 11%",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380054/hong-kong-caps-2026-record-360-million-passenger-trips-arrivals-jump-11",
+      "date": "2027-01-01T08:48:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+      "date": "2027-01-01T08:45:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "date": "2027-01-01T08:43:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+      "date": "2027-01-01T08:37:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "date": "2027-01-01T08:36:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "Focusing on Ocean Park’s finances ignores its scientific potential",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379944/focusing-ocean-parks-finances-ignores-its-scientific-potential",
+      "date": "2027-01-01T08:30:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "date": "2027-01-01T08:12:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "date": "2027-01-01T08:07:19+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "date": "2027-01-01T08:00:14+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "date": "2027-01-01T08:00:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+      "date": "2027-01-01T08:00:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
+      "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+      "date": "2027-01-01T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "O mundo em 2027: veja dez questões que vão marcar a agenda internacional",
+      "url": "https://www.infomoney.com.br/mundo/o-mundo-em-2027-veja-dez-questoes-que-vao-marcar-a-agenda-internacional/",
+      "date": "2027-01-01T08:00:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "More than 1,300 fined for possessing alternative smoking products since ban",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
+      "date": "2027-01-01T07:58:09+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+      "date": "2027-01-01T07:48:50+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "SCMP",
@@ -418,6 +618,16 @@
     },
     {
       "module": "N2",
+      "source": "BBC World",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+      "date": "2027-01-01T06:13:43+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
       "source": "France 24",
       "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
       "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
@@ -431,6 +641,16 @@
       "source": "DW",
       "title": "Trump revives anti-communist Cold War law to",
       "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
+      "date": "2027-01-01T06:10:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Trump revives anti-communist Cold War law",
+      "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
       "date": "2027-01-01T06:10:00+00:00",
       "date_kind": "published",
       "related": [],
@@ -5369,391 +5589,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "date": "2026-12-31T09:03:59+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Presos pela imigração dos EUA já cumpriram 3.840 anos de prisão",
-      "url": "https://www.poder360.com.br/poder-internacional/presos-pela-imigracao-dos-eua-ja-cumpriram-3-840-anos-de-prisao/",
-      "date": "2026-12-31T09:00:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-      "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-      "date": "2026-12-31T09:00:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "Guardian Business",
-      "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-      "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-      "date": "2026-12-31T09:00:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "ONU começa 2027 sem escolher seu secretário-geral",
-      "url": "https://www.poder360.com.br/poder-internacional/onu-comeca-2027-sem-escolher-seu-secretario-geral/",
-      "date": "2026-12-31T09:00:42+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
-      "date": "2026-12-31T09:00:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Brasília lidera ranking de qualidade de vida no Brasil",
-      "url": "https://www.poder360.com.br/poder-brasil/brasilia-lidera-ranking-de-qualidade-de-vida-no-brasil/",
-      "date": "2026-12-31T09:00:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC Brasil",
-      "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-      "url": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o",
-      "date": "2026-12-31T09:00:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Sheinbaum lidera em aprovação entre 7 presidentes latino-americanos",
-      "url": "https://www.poder360.com.br/poder-internacional/sheinbaum-lidera-em-aprovacao-entre-7-presidentes-latino-americanos/",
-      "date": "2026-12-31T09:00:11+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "freemalaysiatoday.com",
-      "title": "Singapore healthcare sector faces rising cyberattacks , ransom demands",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/singapore-s-healthcare-sector-faces-rising-cyberattacks-ransom-demands",
-      "date": "2026-12-31T09:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "theyeshivaworld.com",
-      "title": "$263 MILLION TYPO : Arbitrators Approved A Massive Emergency Room Charge Caused By A Simple Typing Error",
-      "url": "https://www.theyeshivaworld.com/news/general/2643226/263-million-typo-arbitrators-approved-a-massive-emergency-room-charge-caused-by-a-simple-typing-error.html",
-      "date": "2026-12-31T09:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "vietq.vn",
-      "title": "Vinmec công bố bước tiến mới trong chiến lược quốc tế hóa tại Nhật Bản",
-      "url": "https://vietq.vn/vinmec-cong-bo-buoc-tien-moi-trong-chien-luoc-quoc-te-hoa-tai-nhat-ban-d246190.html",
-      "date": "2026-12-31T09:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-      "date": "2026-12-31T08:58:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
-      "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
-      "date": "2026-12-31T08:55:37+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-      "date": "2026-12-31T08:48:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "date": "2026-12-31T08:39:21+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "date": "2026-12-31T08:36:54+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-      "date": "2026-12-31T08:35:33+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-      "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-31T08:31:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Dozens killed after tour bus plunges down slope in Turkiye",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
-      "date": "2026-12-31T08:30:17+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "sunstar.com.ph",
-      "title": "Cebu hospitals still overcrowded despite hiring",
-      "url": "https://www.sunstar.com.ph/cebu/cebu-hospitals-still-overcrowded-despite-hiring",
-      "date": "2026-12-31T08:30:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "US: Trump signs bill banning Chinese cars until 2042",
-      "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-31T08:22:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "Guardian World",
-      "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "date": "2026-12-31T08:11:47+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "BBC Business",
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-      "date": "2026-12-31T08:11:04+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "At least 9 institutions bid for university town sites in Hong Kong’s Northern Metropolis",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
-      "date": "2026-12-31T08:07:49+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-      "date": "2026-12-31T08:06:57+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Legco weighs probe as lawmaker Johnny Ng’s links to landslide site owner deepen",
-      "url": "https://www.scmp.com/news/hong-kong/politics/article/3379933/legco-weighs-probe-lawmaker-johnny-ngs-links-landslide-site-owner-deepen",
-      "date": "2026-12-31T08:03:32+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "China’s new anti-spy rules target AI and drones, codify powers to inspect financial assets",
-      "url": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
-      "date": "2026-12-31T08:01:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Scientists taking ingenious steps in search for aliens",
-      "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-      "date": "2026-12-31T08:00:45+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "SCMP Plus previews what’s ahead in 2027",
-      "url": "https://www.scmp.com/plus/news/china/politics/article/3376731/scmp-plus-previews-whats-ahead-2027",
-      "date": "2026-12-31T08:00:09+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
-      "url": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/",
-      "date": "2026-12-31T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
-      "url": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
-      "date": "2026-12-31T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Criptomoeda da família Trump é a pior de 2026; veja maiores altas e baixas do ano",
-      "url": "https://www.infomoney.com.br/onde-investir/criptomoeda-da-familia-trump-e-a-pior-de-2026-veja-maiores-altas-e-baixas-do-ano/",
-      "date": "2026-12-31T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Retrospectiva de charges do Cláudio Hebdô de 2026     ",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/retrospectiva-de-charges-do-claudio-hebdo-de-2026.shtml",
       "date": "2026-12-31T08:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-      "date": "2026-12-31T07:55:36+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Mahathir still mourns wife, hopes Malaysia gets courageous leaders in 2027",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379930/mahathir-still-mourns-wife-hopes-malaysia-gets-courageous-leaders-2027",
-      "date": "2026-12-31T07:53:53+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
-      "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
-      "date": "2026-12-31T07:50:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-      "date": "2026-12-31T07:46:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "New Year's Eve live: World ushers in 2027",
-      "url": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-31T07:40:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
