@@ -1,6 +1,6 @@
 {
-  "cutoff": "2027-01-01T20:54:44.274764+00:00",
-  "start": "2026-12-31T20:54:44.274764+00:00",
+  "cutoff": "2027-01-01T22:51:09.299430+00:00",
+  "start": "2026-12-31T22:51:09.299430+00:00",
   "audit": [
     {
       "source": "Agencia Brasil politica",
@@ -95,7 +95,7 @@
     {
       "source": "DW",
       "status": "ok",
-      "count": 116
+      "count": 117
     },
     {
       "source": "SCMP",
@@ -145,7 +145,7 @@
     {
       "source": "Camara",
       "status": "error",
-      "error": "<urlopen error timed out>"
+      "error": "syntax error: line 1, column 0"
     },
     {
       "source": "Poder360",
@@ -155,7 +155,7 @@
     {
       "source": "CNN Brasil SP",
       "status": "error",
-      "error": "not well-formed (invalid token): line 1, column 8246"
+      "error": "not well-formed (invalid token): line 1, column 6151"
     },
     {
       "source": "Anvisa",
@@ -229,13 +229,303 @@
     },
     {
       "source": "GDELT health",
-      "status": "ok",
-      "count": 75
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ],
-  "raw_count": 557,
-  "cluster_count": 534,
+  "raw_count": 554,
+  "cluster_count": 533,
   "candidates": [
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Força-tarefa do Governo de SP monitora o abastecimento de água e alinha ações para a alta temporada",
+      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/forca-tarefa-do-governo-de-sp-monitora-o-abastecimento-de-agua-e-alinha-acoes-para-a-alta-temporada/",
+      "date": "2027-01-01T22:43:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "BYD vende mais de 1,8 milhão de veículos no exterior pela 1ª vez",
+      "url": "https://www.poder360.com.br/poder-china/byd-vende-mais-de-18-milhao-de-veiculos-no-exterior-pela-1a-vez/",
+      "date": "2027-01-01T22:38:39+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "DW",
+      "title": "Severe storm washes out New Year celebrations across California",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+      "date": "2027-01-01T22:38:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Aos 81 anos, Lula segue como o líder mais velho do G20 em 2027",
+      "url": "https://www.poder360.com.br/poder-governo/aos-81-anos-lula-segue-como-o-lider-mais-velho-do-g20-em-2027/",
+      "date": "2027-01-01T22:36:26+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Um quarto de século de Lula     ",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2027/01/um-quarto-de-seculo-de-lula.shtml",
+      "date": "2027-01-01T22:26:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N6",
+      "source": "BBC Science",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+      "date": "2027-01-01T22:23:24+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Professor é a ocupação mais comum entre os ministros de Lula 4",
+      "url": "https://www.poder360.com.br/poder-governo/professor-e-a-ocupacao-mais-comum-entre-os-ministros-de-lula-4/",
+      "date": "2027-01-01T22:12:13+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula terá 39 ministros com ensino superior completo no 4º mandato",
+      "url": "https://www.poder360.com.br/poder-governo/lula-tera-39-ministros-com-ensino-superior-completo-no-4o-mandato/",
+      "date": "2027-01-01T22:08:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "SCMP",
+      "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
+      "url": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
+      "date": "2027-01-01T22:00:18+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "BBC Brasil",
+      "title": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+      "url": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo",
+      "date": "2027-01-01T21:59:36+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+      "date": "2027-01-01T21:59:01+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "date": "2027-01-01T21:59:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Governo Lula terá ao menos 12 ministros de grupos minoritários em 2027",
+      "url": "https://www.poder360.com.br/poder-governo/governo-lula-tera-ao-menos-12-ministros-de-grupos-minoritarios-em-2027/",
+      "date": "2027-01-01T21:58:29+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N4",
+      "source": "Agencia SP",
+      "title": "Condenado pelo caso Eloá é recapturado em Bertioga após descumprir saída temporária",
+      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/condenado-pelo-caso-eloa-e-recapturado-em-bertioga-apos-descumprir-saida-temporaria/",
+      "date": "2027-01-01T21:56:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "date": "2027-01-01T21:54:17+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Ano nasce sem garantias para a floresta",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/txai-surui/2027/01/ano-nasce-sem-garantias-para-a-floresta.shtml",
+      "date": "2027-01-01T21:50:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Several injured after truck explodes in New York",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "date": "2027-01-01T21:49:52+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "New year storm hits California",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "date": "2027-01-01T21:46:06+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Ministros do Lula 4 terão, em média, 56 anos na posse",
+      "url": "https://www.poder360.com.br/poder-governo/ministros-do-lula-4-terao-em-media-56-anos-na-posse/",
+      "date": "2027-01-01T21:41:48+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Guardian World",
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "date": "2027-01-01T21:32:45+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "France 24",
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "date": "2027-01-01T21:31:53+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Lula veta regra que livrava Congresso de cortes no Orçamento",
+      "url": "https://www.poder360.com.br/poder-governo/lula-veta-regra-que-livrava-congresso-de-cortes-no-orcamento/",
+      "date": "2027-01-01T21:30:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Com festa da posse, Janja se consolida como a real ministra da Cultura",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/gustavo-alonso/2027/01/com-festa-da-posse-janja-se-consolida-como-a-real-ministra-da-cultura.shtml",
+      "date": "2027-01-01T21:30:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "French police investigate new year explosion that injured dozens",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "date": "2027-01-01T21:27:54+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Morreu António Damásio, venceu o corticocentrismo",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-machado-dias/2027/01/morreu-antonio-damasio-venceu-o-corticocentrismo.shtml",
+      "date": "2027-01-01T21:23:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Bolão que apostou R$ 11 milhões na Mega da Virada ganha R$ 294 mil",
+      "url": "https://www.infomoney.com.br/consumo/bolao-que-apostou-r-11-milhoes-na-mega-da-virada-ganha-r-294-mil/",
+      "date": "2027-01-01T21:19:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "E",
+      "source": "Folha opiniao",
+      "title": "Cuba, ilha de símbolos",
+      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2027/01/cuba-ilha-de-simbolos.shtml",
+      "date": "2027-01-01T21:14:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Poder360",
+      "title": "Trump diz não ter planos “iminentes” de nova ofensiva contra Irã",
+      "url": "https://www.poder360.com.br/poder-internacional/trump-diz-nao-ter-planos-iminentes-de-nova-ofensiva-contra-ira/",
+      "date": "2027-01-01T21:06:31+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N3",
+      "source": "InfoMoney",
+      "title": "Ganhador da Mega da Virada nunca buscou R$ 162 milhões; veja o destino do dinheiro",
+      "url": "https://www.infomoney.com.br/consumo/rascunho-automatico-8/",
+      "date": "2027-01-01T20:57:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
     {
       "module": "N2",
       "source": "BBC World",
@@ -277,6 +567,26 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N2",
+      "source": "Al Jazeera",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "date": "2027-01-01T20:41:10+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+      "date": "2027-01-01T20:37:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
@@ -307,6 +617,16 @@
       "evidence": "candidate_only"
     },
     {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+      "date": "2027-01-01T20:28:00+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
       "module": "N3",
       "source": "InfoMoney",
       "title": "Bolões da Mega da Virada ganham até R$ 1,3 milhão além da sena; entenda a conta",
@@ -322,6 +642,16 @@
       "title": "INSS começa a receber pedidos de salário-paternidade",
       "url": "https://www.poder360.com.br/poder-economia/inss-comeca-a-receber-pedidos-de-salario-paternidade/",
       "date": "2027-01-01T20:22:03+00:00",
+      "date_kind": "published",
+      "related": [],
+      "evidence": "candidate_only"
+    },
+    {
+      "module": "N1",
+      "source": "Agencia Brasil geral",
+      "title": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+      "date": "2027-01-01T20:20:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -4879,20 +5209,6 @@
           "url": "https://www.sanfordherald.com/news/national/healthcare-advocates-say-transparency-reform-law-huge-win-for-american-families/article_884e1231-08a2-5805-8b20-3641bde766e9.html",
           "date": "2026-12-31T23:00:00+00:00",
           "date_kind": "indexed"
-        },
-        {
-          "source": "hometownregister.com",
-          "title": "Healthcare advocates say transparency reform law  huge win for American families  ",
-          "url": "https://www.hometownregister.com/news/national/healthcare-advocates-say-transparency-reform-law-huge-win-for-american-families/article_4f3e572e-6abd-5c2c-94c6-89cdfe23959a.html",
-          "date": "2026-12-31T21:30:00+00:00",
-          "date_kind": "indexed"
-        },
-        {
-          "source": "mykxlg.com",
-          "title": "Healthcare advocates say transparency reform law  huge win for American families  ",
-          "url": "https://www.mykxlg.com/news/national/healthcare-advocates-say-transparency-reform-law-huge-win-for-american-families/article_7fc5409e-2a6d-5af5-bd91-c379ea36b4fa.html",
-          "date": "2026-12-31T21:30:00+00:00",
-          "date_kind": "indexed"
         }
       ],
       "evidence": "candidate_only"
@@ -4908,341 +5224,11 @@
       "evidence": "candidate_only"
     },
     {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
-      "date": "2026-12-31T22:50:16+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-      "date": "2026-12-31T22:48:10+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
-      "url": "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/",
-      "date": "2026-12-31T22:42:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
-      "url": "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
-      "date": "2026-12-31T22:42:24+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Santos vai manter contrato de Diógenes ativo até o fim com pagamentos à família",
-      "url": "https://www.infomoney.com.br/esportes/santos-vai-manter-contrato-de-diogenes-ativo-ate-o-fim-com-pagamentos-a-familia/",
-      "date": "2026-12-31T22:37:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "Trump taps EPA chief Zeldin as acting US envoy to UN, replacing Mike Waltz",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
-      "date": "2026-12-31T22:28:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "date": "2026-12-31T22:27:48+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Guardian World",
-      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-      "date": "2026-12-31T22:14:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
-      "url": "https://www.poder360.com.br/poder-economia/renda-fixa-lidera-investimentos-em-2026-e-bitcoin-fica-em-ultimo/",
-      "date": "2026-12-31T22:11:44+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
-      "url": "https://www.infomoney.com.br/mundo/inteligencia-dos-eua-nao-constatou-que-cuba-tenha-misseis-citados-por-trump/",
-      "date": "2026-12-31T22:09:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
-      "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
-      "date": "2026-12-31T22:02:03+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
-      "date": "2026-12-31T22:01:34+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
-      "url": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
-      "date": "2026-12-31T22:00:18+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Daniel Vorcaro recebe alta e retorna à Papudinha",
-      "url": "https://www.poder360.com.br/poder-saude/daniel-vorcaro-recebe-alta-e-retorna-a-papudinha/",
-      "date": "2026-12-31T21:56:25+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "France 24",
-      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-      "date": "2026-12-31T21:51:20+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-      "date": "2026-12-31T21:46:27+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "José Guimarães tem doador 100% compatível para tratar anemia",
-      "url": "https://www.poder360.com.br/poder-saude/jose-guimaraes-tem-doador-100-compativel-para-tratar-anemia/",
-      "date": "2026-12-31T21:37:22+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Clientes fiéis se afastam da Gucci, mas controladora mantém apoio ao CEO",
-      "url": "https://www.infomoney.com.br/business/clientes-fieis-se-afastam-da-gucci-mas-controladora-mantem-apoio-ao-ceo/",
-      "date": "2026-12-31T21:34:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-      "url": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
-      "date": "2026-12-31T21:30:26+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "India is happy to manufacture for the West – but it won’t cut China out",
-      "url": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
-      "date": "2026-12-31T21:30:08+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "date": "2026-12-31T21:17:56+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "SCMP",
-      "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-      "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-      "date": "2026-12-31T21:15:29+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Fernanda Machiavelli comemora permanência no governo Lula",
-      "url": "https://www.poder360.com.br/poder-gente/fernanda-machiavelli-comemora-permanencia-no-governo-lula/",
-      "date": "2026-12-31T21:11:46+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "França suspende emissão de documentos on-line após ataque cibernético",
-      "url": "https://www.poder360.com.br/poder-tech/franca-suspende-emissao-de-documentos-on-line-apos-ataque-cibernetico/",
-      "date": "2026-12-31T21:11:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "BBC World",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-      "date": "2026-12-31T21:09:02+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N3",
-      "source": "InfoMoney",
-      "title": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
-      "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
-      "date": "2026-12-31T21:08:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "Jorge Viana promete não retroceder na política ambiental de Marina",
-      "url": "https://www.poder360.com.br/poder-governo/jorge-viana-promete-nao-retroceder-na-politica-ambiental-de-marina/",
-      "date": "2026-12-31T21:02:19+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "DW",
-      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
-      "date": "2026-12-31T21:01:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N6",
-      "source": "BBC Science",
-      "title": "BBC Inside Science",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
-      "date": "2026-12-31T21:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
       "module": "E",
       "source": "Folha opiniao",
       "title": "Feliz Ano Novo pelando",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/suzanaherculanohouzel/2026/12/feliz-ano-novo-pelando.shtml",
       "date": "2026-12-31T21:00:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "helenair.com",
-      "title": "Granite County Medical Center joins One Sky Health system",
-      "url": "https://helenair.com/news/state-regional/business/article_30ad13a8-cfa0-5404-b2d5-53b2a2206793.html",
-      "date": "2026-12-31T21:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N5",
-      "source": "tribuneindia.com",
-      "title": "PGI Rs 490 - crore satellite centre in Ferozepur starts OPD services",
-      "url": "https://www.tribuneindia.com/news/punjab/pgis-rs-490-crore-satellite-centre-in-ferozepur-starts-opd-services/",
-      "date": "2026-12-31T21:00:00+00:00",
-      "date_kind": "indexed",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N1",
-      "source": "Poder360",
-      "title": "EUA investigam advogada chinesa suspeita de espionar diplomatas",
-      "url": "https://www.poder360.com.br/poder-internacional/eua-investigam-advogada-chinesa-suspeita-de-espionar-diplomatas/",
-      "date": "2026-12-31T20:59:41+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "N2",
-      "source": "Al Jazeera",
-      "title": "Lula excludes former environment minister from new cabinet",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "date": "2026-12-31T20:56:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
@@ -5733,16 +5719,6 @@
       "title": "Guerras de Trump são laboratório para o futuro das agressões americanas",
       "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/guerras-de-trump-sao-laboratorio-para-o-futuro-das-agressoes-americanas.shtml",
       "date": "2026-12-29T23:53:00+00:00",
-      "date_kind": "published",
-      "related": [],
-      "evidence": "candidate_only"
-    },
-    {
-      "module": "E",
-      "source": "Folha opiniao",
-      "title": "Os esquemas do Brasil ao longo das Copas do Mundo",
-      "url": "https://redir.folha.com.br/redir/online/opiniao/rss091/*https://www1.folha.uol.com.br/colunas/tostao/2026/12/os-esquemas-do-brasil-ao-longo-das-copas-do-mundo.shtml",
-      "date": "2026-12-29T22:05:00+00:00",
       "date_kind": "published",
       "related": [],
       "evidence": "candidate_only"
